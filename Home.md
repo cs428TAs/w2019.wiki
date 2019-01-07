@@ -22,7 +22,7 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[sample project]]                       | 0
+1   | [[Joseph's Proposal Example]]                       | 1
 
 
 Notes
