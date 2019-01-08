@@ -9,3 +9,6 @@ Proposed software to use:
 - Postgres database
 - Chai/Mocha for testing
 - Pixi.js for HTML game engine
+
+# Interested Individuals
+Jeff Reimschussel
