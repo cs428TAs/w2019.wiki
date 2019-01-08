@@ -27,6 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Game server base]]                              | 1
 1   | [[Simple Poll: Android App and Server]]                              | 1
 1   | [[Dr. Text]]                              | 1
+2   | [[RelativeFinder Rewrite]]                              | 2
 
 Notes
 
