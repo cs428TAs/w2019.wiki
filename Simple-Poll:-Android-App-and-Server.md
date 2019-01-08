@@ -2,4 +2,10 @@ Create an android app that allows users to create a question and post it to all 
 
 The vote is sent to a central server that keeps track of questions and their respective votes. Upon voting, the user will be directed to a third screen that is updated in real time to display the results in a bar graph format. The user can then close the app or stay to survey the results of the poll.
 
+Proposed software to use:
+
+Java for the server (Because why not?)
+socket.io for the client/server interaction
+Java for Android App (XML for the graphics)
+
 -- David Corbitt
