@@ -6,7 +6,7 @@ Proposed software to use:
 - Node.js for the server
 - socket.io for the client/server interaction
 - React.js for client UI
-- Postgres database
+- MySQL database
 - Chai/Mocha for testing
 - Pixi.js for HTML game engine
 
