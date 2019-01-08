@@ -4,8 +4,8 @@ The vote is sent to a central server that keeps track of questions and their res
 
 Proposed software to use:
 
-Java for the server (Because why not?)
-socket.io for the client/server interaction
-Java for Android App (XML for the graphics)
+ - Java for the server (Because why not?)
+ - socket.io for the client/server interaction
+ - Java for Android App (XML for the graphics)
 
 -- David Corbitt
