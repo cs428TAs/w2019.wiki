@@ -10,5 +10,5 @@ Proposed software to use:
 - Chai/Mocha for testing
 - Pixi.js for HTML game engine
 
-# Interested Individuals
+## Interested Individuals
 Jeff Reimschussel
