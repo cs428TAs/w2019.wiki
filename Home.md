@@ -25,7 +25,7 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 1   | [[Joseph's Proposal Example]]                       | 1
 2   | [[Frasgird: Defying the Endtimes (Game)]]                       | 1
-3   | [[Game server base]]                              | 1
+3   | [[Game server base]]                              | 2
 4   | [[Simple Poll: Android App and Server]]                              | 1
 5   | [[Dr. Text]]                              | 1
 6   | [[RelativeFinder Rewrite]]                              | 2
