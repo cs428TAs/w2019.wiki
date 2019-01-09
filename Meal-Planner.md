@@ -12,3 +12,4 @@ Some features might include:
 
 ## Interested Individuals
 1. Noah Berry
+2. Daniel Bluhm
