@@ -9,3 +9,6 @@ Some features might include:
 * The ability to modify meals or ingredients.
 * The ability to include custom meals.
 * The ability to mark meals as "favorites" or as "dislikes," to influence the frequency with which they will appear in the future.
+
+## Interested Individuals
+1. Noah Berry
