@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Joseph's Proposal Example]]                       | 1
-2   | [[Frasgird: Defying the Endtimes (Game)]]                       | 0
+2   | [[Frasgird: Defying the Endtimes (Game)]]                       | 1
 3   | [[Game server base]]                              | 1
 4   | [[Simple Poll: Android App and Server]]                              | 1
 5   | [[Dr. Text]]                              | 1
