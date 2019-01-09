@@ -1,10 +1,10 @@
-<Description>
+Description
 
 Technologies:
 * C# (basically Java with a few differences)
 * Unity
 
-Key Features:
+## # Key Features:
 * Simple Enemy AI
 * Physics Systems
 * Collision Detection
@@ -14,7 +14,7 @@ Key Features:
 * Interact-able Objects (walls, water, etc.)
 * 8-bit inspired art style
 
-Interesting Individuals:
+Interesting/Interested Individuals:
 * Dallin Frank
 * James Wasson
 * Eric Fletcher
