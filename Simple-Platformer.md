@@ -1,5 +1,13 @@
 <Description>
 
-<Key Features and Technology>
+Technologies:
+Unity
+C# (basically Java with a few differences)
 
-<Interesting Individuals>
+Key Features:
+
+
+Interesting Individuals:
+Dallin Frank
+James Wasson
+Eric Fletcher
