@@ -12,3 +12,4 @@ Proposed software to use:
 
 ## Interested Individuals
 1. Jeff Reimschussel
+2. Connor Grimm
