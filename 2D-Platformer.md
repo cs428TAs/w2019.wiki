@@ -1,10 +1,15 @@
 ## Description
 
+Build a simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV
+
 ## Technologies
 * C# (basically Java with a few differences)
 * Unity
 
 ## Key Features
+
+The following are possible features of the end product:
+
 * Simple Enemy AI
 * Physics Systems
 * Collision Detection
