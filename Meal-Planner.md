@@ -5,6 +5,8 @@ Some features might include:
 * Modifying meals and meal plans to meet dietary goals (weight loss, muscle growth, ...).
 * Including a nutrition tracker, allowing users to input 
 * Integrating with Wal-Mart/Smith's grocery pickup service, to make shopping as easy as possible.
+* Tracks expiration dates of groceries and prompts the user to use them before they expire.
+* Allows meal plan flexibility.  If a user needs to change their original meal plan, suggests replacement meals.
 * Using an external API to gather recipes to present to the user.
 * The ability to modify meals or ingredients.
 * The ability to include custom meals.
