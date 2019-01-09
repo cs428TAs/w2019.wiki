@@ -9,11 +9,12 @@ This wiki hosts our Kickstarters. After the projects have either been "funded" o
 ## Proposed Projects
 
 ### Instructions
-1. Create a new page from the wiki menu.<sup>1</sup>
-1. Post information regarding your project.
-1. Edit this page.
-1. Add a new line at the bottom of the numbered list with your idea.<sup>2</sup>
-1. Link the entry mentioned in step 4 to the page created in steps 1-2.<sup>3</sup>
+1. Create a new page by clicking on the New Page button up and to the right.
+1. Set the title of your new page to your project name, and entered on the main body more detail.
+1. Click the 'Save Page' button at the bottom of your new page.
+1. Come back to this page and click on the 'Edit Page' button up and to the right.
+1. Add a new line at the bottom of the numbered list with your idea.<sup>1</sup>
+1. Link the entry mentioned in step 4 to the page created in steps 1-2.<sup>2</sup>
 
 After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
@@ -29,15 +30,13 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Dr. Text]]                              | 1
 6   | [[RelativeFinder Rewrite]]                              | 2
 7   | [[Meal Planner]]                              | 2
-7   | [[MusAngel: Song Editor]]                              | 1
+8   | [[MusAngel: Song Editor]]                              | 1
 
 Notes
 
-1 You may wish to copy the proposal example. You will need a list of interested individuals at the bottom of the page.
+1 Please keep the example line at the bottom of the list, update its number.
 
-2 Please keep the example line at the bottom of the list, update its number.
-
-3 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/jmh010).
+2 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/jmh010).
 
 ## Final Projects
 *#* | Project                                                 | # of individuals on team
