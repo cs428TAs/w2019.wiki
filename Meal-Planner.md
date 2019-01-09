@@ -3,11 +3,11 @@ I don't mind cooking, but I hate planning what to cook in advance.  I'd like to 
 Some features might include:
 * Excluding or modifying meals that contain ingredients that the user can't eat (food allergies) or simply doesn't like.
 * Modifying meals and meal plans to meet dietary goals (weight loss, muscle growth, ...).
-* Including a nutrition tracker, allowing users to input 
-* Integrating with Wal-Mart/Smith's grocery pickup service, to make shopping as easy as possible.
+* A nutrition tracker
+* Integration with Wal-Mart/Smith's grocery pickup service, to make shopping as easy as possible.
 * Tracks expiration dates of groceries and prompts the user to use them before they expire.
 * Allows meal plan flexibility.  If a user needs to change their original meal plan, suggests replacement meals.
-* Using an external API to gather recipes to present to the user.
+* Use of an external API to gather recipes to present to the user.
 * The ability to modify meals or ingredients.
 * The ability to include custom meals.
 * The ability to mark meals as "favorites" or as "dislikes," to influence the frequency with which they will appear in the future.
