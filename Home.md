@@ -28,6 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Simple Poll: Android App and Server]]                              | 1
 5   | [[Dr. Text]]                              | 1
 6   | [[RelativeFinder Rewrite]]                              | 2
+7   | [[Meal Planner]]                              | 2
 
 Notes
 
