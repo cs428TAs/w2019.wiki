@@ -27,3 +27,4 @@ The following are possible features of the end product:
 * Chip Denton
 * Jordan Alton
 * Ethan Rowe
+* Claire Gammon
