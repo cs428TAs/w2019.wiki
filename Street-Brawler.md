@@ -6,7 +6,7 @@ Build a simple, 2D fighting game inspired by Street Fighter and Mortal Kombat.
 
 The following are possible features of the end product:
 
-* Character Animations
+* Character Animations (possibly using claymation)
 * Audio
 * Particle Effects
 * Collision Detection
