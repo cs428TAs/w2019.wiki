@@ -11,5 +11,4 @@ Proposed software to use:
 - Pixi.js for HTML game engine
 
 ## Interested Individuals
-1. Jeff Reimschussel
-2. Connor Grimm
+1. Connor Grimm
