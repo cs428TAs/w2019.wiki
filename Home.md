@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[RelativeFinder Rewrite]]                              | 2
 7   | [[Meal Planner]]                              | 2
 8   | [[MusAngel: Song Editor]]                              | 1
-9   | [[2D-Platformer]]                             | 3
+9   | [[2D-Platformer]]                             | 5
 
 Notes
 
