@@ -32,6 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Meal Planner]]                              | 2
 8   | [[MusAngel: Song Editor]]                              | 1
 9   | [[2D-Platformer]]                             | 5
+10  | [[Street Brawler]] | 1
 
 Notes
 
