@@ -32,7 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[MusAngel: Song Editor]]                         | 2
 8   | [[2D-Platformer]]                                 | 12
 9   | [[Street Brawler]]                                | 2
-10  | [[Survival of the Fittest]]                       | 4
+10  | [[Survival of the Fittest]]                       | 6
 11  | [[Unreal FPS]]                                    | 4
 12  | [[Art Stroll Map App]]                            | 2
 13  | [[Receipt Keeper Mobile App]]                     | 1
