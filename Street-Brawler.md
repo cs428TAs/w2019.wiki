@@ -2,10 +2,6 @@
 
 Build a simple, 2D fighting game inspired by Street Fighter and Mortal Kombat.
 
-## Technologies
-* HTML, Javascript, CSS
-* Web Browser (Chrome, specifically)
-
 ## Key Features
 
 The following are possible features of the end product:
