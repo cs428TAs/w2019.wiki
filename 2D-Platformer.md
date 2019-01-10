@@ -30,3 +30,4 @@ The following are possible features of the end product:
 * Claire Gammon
 * Jordan Henstrom
 * Michael Peterson
+* Kylie Wolfe
