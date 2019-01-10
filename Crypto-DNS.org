@@ -1,0 +1,64 @@
+* What crypto DNS is
+  A name system that replaces:
+  1. Name registrars
+  2. Username + password account management
+** How it works
+   A crypto currency and name exchange. The currency is for enticement
+   of miners and the security of the system. 
+
+   This system works the same way bitcoin does unless otherwise stated.
+
+   What is traded?
+   1. currency
+   2. global unique name + associated public key
+      The public key changes on exchange to the desired key of the
+      receiver/payee. 
+*** How names get created
+    When a miner is mining for a block the block must contain a new global
+    unique name. That name is a newly created name that then belongs
+    to the miner.
+** How it replaces DNS and certificates
+   Nodes keep the authoritative state of which public key owns each
+   name, but they do not keep track of A or AAAA records (though they
+   could). 
+
+   Names are associated with ip addresses through a signed AAAA
+   record. The signature comes from the private key associated with
+   the global unique name. Newer signed AAAA records replace and
+   invalidate older signed records. 
+** How it replaces Usernames + Passwords
+   Treat the global unique name as the username and its associated
+   public key as the authorative signer/encrypter (or more likely the
+   signer/authorizer of sub keys given authority by this master key).
+
+   Your browser, when making an account on a site, signs a message
+   with your username associated key, encrypts it using the site's
+   public key, then sends it.
+*** How personal keys are moved to different devices
+    [[keybase.io][Keybase]] does a great job with key storeage and device
+    authorization. A similar system for crypto DNS works well. 
+
+    Similar to 2-factor authorization. If you have your key on your
+    laptop and want your phone to be authorized your phone first
+    requests the key. The laptop receives
+    this request and showes it to the user. They confirm or deny the
+    request. If confirmed the laptop will make keys that authorize the
+    phone and send them to it.
+* Tech the team will use
+  I figure that the team will use the most well known tech of the
+  members as was suggested by Webster, though everyone will
+  probably have to learn some tech.
+** Languages
+   - Racket
+   - Javascript
+   - C/C++
+   - Python
+   - (probably more, edit in if interested)
+** Other Stuff
+   - Docker
+   - Node.js
+   - React [Native]
+   - (probably more, edit in if interested)
+* Interested Individuals
+  1. Joel Stoker
+  2. 
