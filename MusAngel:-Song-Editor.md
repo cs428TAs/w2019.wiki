@@ -10,3 +10,4 @@ Produce a song editing software software that will take a song in mp3 format (po
 # **Interested Individuals**
 
 * Ezra Clark
+* Joel Stoker
