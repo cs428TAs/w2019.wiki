@@ -13,6 +13,7 @@ Provo Art Stroll happens on the first Friday of every month (6-9pm). Local busin
 * Automatic punchcard with geofences
 * Integrate Instagram/Facebook API's
 * Art purchasing system (might be hard..)
+* Any other cool ideas
 
 ## Interested Individuals
 * Tylor Bayer
