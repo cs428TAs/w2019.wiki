@@ -26,3 +26,4 @@ The following are possible features of the end product:
 * Thomas Niedfeldt
 * Chip Denton
 * Jordan Alton
+* Ethan Rowe
