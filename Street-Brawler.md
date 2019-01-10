@@ -15,3 +15,6 @@ The following are possible features of the end product:
 * Reward system based on health and landing hits
 * Basic single-player story mode
 * 2-player mode
+
+## Interested Individuals
+* Jeffrey Hutchings
