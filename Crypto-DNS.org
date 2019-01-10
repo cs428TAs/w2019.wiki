@@ -35,7 +35,7 @@
    with your username associated key, encrypts it using the site's
    public key, then sends it.
 *** How personal keys are moved to different devices
-    [[keybase.io][Keybase]] does a great job with key storeage and device
+    [[http://keybase.io][Keybase]] does a great job with key storeage and device
     authorization. A similar system for crypto DNS works well. 
 
     Similar to 2-factor authorization. If you have your key on your
