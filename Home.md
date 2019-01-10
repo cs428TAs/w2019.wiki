@@ -23,20 +23,20 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird: Defying the Endtimes (Game)]]                       | 1
+1   | [[Frasgird: Defying the Endtimes (Game)]]         | 1
 2   | [[Game server base]]                              | 2
-3   | [[Simple Poll: Android App and Server]]                              | 1
-4   | [[Dr. Text]]                              | 1
-5   | [[RelativeFinder Rewrite]]                              | 2
-6   | [[Meal Planner]]                              | 4
-7   | [[MusAngel: Song Editor]]                              | 1
-8   | [[2D-Platformer]]                             | 8
-9   | [[Street Brawler]] | 2
-10  | [[Survival of the Fittest]]                        | 3
-11  | [[Unreal FPS]]                        | 4
-12  | [[Art Stroll Map App]]                        | 2
-13  | [[Joseph's Proposal Example]]                       | 1
-14  | [[Receipt Keeper Mobile App]] |1
+3   | [[Simple Poll: Android App and Server]]           | 1
+4   | [[Dr. Text]]                                      | 1
+5   | [[RelativeFinder Rewrite]]                        | 2
+6   | [[Meal Planner]]                                  | 4
+7   | [[MusAngel: Song Editor]]                         | 1
+8   | [[2D-Platformer]]                                 | 8
+9   | [[Street Brawler]]                                | 2
+10  | [[Survival of the Fittest]]                       | 3
+11  | [[Unreal FPS]]                                    | 4
+12  | [[Art Stroll Map App]]                            | 2
+13  | [[Receipt Keeper Mobile App]]                     | 1
+14  | [[Joseph's Proposal Example]]                     | 1
 
 Notes
 
