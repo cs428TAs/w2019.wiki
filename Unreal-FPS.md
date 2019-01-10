@@ -7,7 +7,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 * Character with Animated movement(s)
 * Gameplay HUD
 * Bullet and collision detection
-* Online Network System working with multiple simultaneous users
+* Online Network System working with multiple simultaneous users (Apparently Unreal makes this very easy, but haven't done it myself)
 * Other general gameplay principles
 
 ## Extra Features (if time allows)
