@@ -16,3 +16,6 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 * Chat System
 * Other Levels
 * and I'm sure you guys can come up with a lot more!
+
+## Interested Individuals
+* Mason Coram
