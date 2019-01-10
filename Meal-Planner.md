@@ -20,3 +20,4 @@ Some features might include:
 5. Turner Barzee
 6. Taylor Nelson
 7. Claire Gammon
+8. Breanna Pace
