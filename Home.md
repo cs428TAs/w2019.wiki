@@ -37,6 +37,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[Art Stroll Map App]]                            | 2
 13  | [[Receipt Keeper Mobile App]]                     | 1
 14  | [[Joseph's Proposal Example]]                     | 1
+15  | [[Crypto DNS]]                                    | 1
 
 Notes
 
