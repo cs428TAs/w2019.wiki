@@ -19,3 +19,4 @@ Some features might include:
 4. Thomas Niedfeldt
 5. Turner Barzee
 6. Taylor Nelson
+7. Claire Gammon
