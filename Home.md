@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[2D-Platformer]]                                 | 12
 9   | [[Street Brawler]]                                | 2
 10  | [[Survival of the Fittest]]                       | 6
-11  | [[Unreal FPS]]                                    | 4
+11  | [[Unreal FPS]]                                    | 6
 12  | [[Art Stroll Map App]]                            | 3
 13  | [[Receipt Keeper Mobile App]]                     | 1
 14  | [[Joseph's Proposal Example]]                     | 1
