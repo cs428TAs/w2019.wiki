@@ -30,9 +30,9 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[RelativeFinder Rewrite]]                              | 2
 6   | [[Meal Planner]]                              | 4
 7   | [[MusAngel: Song Editor]]                              | 1
-8   | [[2D-Platformer]]                             | 5
+8   | [[2D-Platformer]]                             | 6
 9   | [[Street Brawler]] | 1
-10  | [[Survival of the Fittest]]                        | 2
+10  | [[Survival of the Fittest]]                        | 3
 11  | [[Unreal FPS]]                        | 1
 12  | [[Joseph's Proposal Example]]                       | 1
 
