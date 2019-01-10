@@ -18,3 +18,4 @@ Provo Art Stroll happens on the first Friday of every month (6-9pm). Local busin
 ## Interested Individuals
 * Tylor Bayer
 * Claire Gammon
+* Breanna Pace
