@@ -23,3 +23,4 @@ The following are possible features of the end product:
 * Dallin Frank
 * James Wasson
 * Eric Fletcher
+* Thomas Niedfeldt
