@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[2D-Platformer]]                             | 6
 9   | [[Street Brawler]] | 1
 10  | [[Survival of the Fittest]]                        | 3
-11  | [[Unreal FPS]]                        | 1
+11  | [[Unreal FPS]]                        | 2
 12  | [[Joseph's Proposal Example]]                       | 1
 
 Notes
