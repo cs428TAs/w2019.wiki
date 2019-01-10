@@ -9,15 +9,15 @@
    Orwellian nightmare of the social credit system, and others already
    in similar or worse situations.
 ** How shutdown and censorship is prevented
-   [[ipfs.io][IPFS]] has a good enough system to act as a backing for the
+   [[http://ipfs.io][IPFS]] has a good enough system to act as a backing for the
    database/delivery (though I think it
    needs a way to incentivise hosting and delivery through
    micropayments (this could be enabled through the lightning
-   network)), and a system similar to [[keybase.io][Keybase]] for targeted encryption
+   network)), and a system similar to [[http://keybase.io][Keybase]] for targeted encryption
    to specific people or changable teams could be used for private
    posts/messages.
 
-   [[ipfs.io][IPFS]] does decentralized storage and delivery of datablocks. Each
+   [[http://ipfs.io][IPFS]] does decentralized storage and delivery of datablocks. Each
    user's computer could store posts/messages for others, and deliver
    those to other computers requesting it.
 ** It is 2 systems
@@ -31,7 +31,7 @@
   members as was suggested by Webster, though everyone will probably
   have to learn some tech.
 
-  Both [[ipfs.io][IPFS]] and [[keybase.io][Keybase]] are open source. I think this project will
+  Both [[http://ipfs.io][IPFS]] and [[http://keybase.io][Keybase]] are open source. I think this project will
   leverage at least ideas from them if not code also.
 ** Languages
    - Racket
