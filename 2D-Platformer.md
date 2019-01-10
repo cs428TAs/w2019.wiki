@@ -28,3 +28,4 @@ The following are possible features of the end product:
 * Jordan Alton
 * Ethan Rowe
 * Claire Gammon
+* Jordan Henstrom
