@@ -20,3 +20,4 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 ## Interested Individuals
 * Mason Coram
 * Jordan Alton
+* Turner Barzee
