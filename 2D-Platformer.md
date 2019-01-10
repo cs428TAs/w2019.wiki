@@ -24,3 +24,4 @@ The following are possible features of the end product:
 * James Wasson
 * Eric Fletcher
 * Thomas Niedfeldt
+* Chip Denton
