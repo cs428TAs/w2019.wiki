@@ -18,3 +18,4 @@ Some features might include:
 3. Kara Swindler
 4. Thomas Niedfeldt
 5. Turner Barzee
+6. Taylor Nelson
