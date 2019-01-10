@@ -38,6 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Receipt Keeper Mobile App]]                     | 1
 14  | [[Joseph's Proposal Example]]                     | 1
 15  | [[Crypto DNS]]                                    | 1
+16  | [[F Speech]]                                      | 1
 
 Notes
 
