@@ -1,4 +1,4 @@
-* What crypto DNS is
+* What Crypto DNS is
   A name system that replaces:
   1. Name registrars
   2. Username + password account management
