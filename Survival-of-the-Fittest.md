@@ -6,6 +6,8 @@ Depending on the amount of people on the team and the specific skills they have 
 
 The game would likely be a 2d top-down game where the creatures move around and interact with their environment. After enough time the player would be given opportunities to influence the evolution of their creature. All creatures would act according to some simple parameters like hunger, aggression, thirst, etc. If we have time, we could even make the creatures learn what to avoid, and where resources are.
 
+The language/engine is still up in the air, and would be something that most group members are familiar with
+
 # What would we learn?
 There are a lot of important programming and teamwork principles that would be required for this to work.
 * Genetic algorithms and machine-learning
@@ -24,5 +26,5 @@ We would need people to work on the following
 # Remarks
 This is actually a project I've had in mind for a few years so I have a lot of ideas to get us started in many of these areas, but these ideas still need a lot of refinement. This wouldn't be a very easy project, but it would be a lot of fun and offers a lot of room to grow. The goal is to create something that looks good on resumes. I think that this is a good project because it offers enough depth to have something to work on over the whole semester, but isn't so hard that we couldn't finish it.
 
-# People Interested
+# Interested Individuals
 * Ryan Brown
