@@ -36,6 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Unreal FPS]]                        | 4
 12  | [[Art Stroll Map App]]                        | 1
 13  | [[Joseph's Proposal Example]]                       | 1
+14  | [[Receipt Keeper Mobile App]]
 
 Notes
 
