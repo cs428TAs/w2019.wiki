@@ -20,3 +20,4 @@ The following are possible features of the end product:
 * Jeffrey Hutchings
 * Turner Barzee
 * Ethan Rowe
+* Breanna Pace
