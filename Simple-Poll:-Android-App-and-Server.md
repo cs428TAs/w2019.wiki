@@ -9,3 +9,9 @@ Proposed software to use:
  - Java for Android App (XML for the graphics)
 
 -- David Corbitt
+
+# **Interested Individuals**
+
+* David Corbitt
+* Parker Bronson
+* Ben Alexander
