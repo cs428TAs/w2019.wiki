@@ -24,3 +24,4 @@ Some features might include:
 9. Parker Bronson
 10. Ben Alexander
 11. Drake Wade
+12. Connor Grimm
