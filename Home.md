@@ -39,7 +39,7 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Joseph's Proposal Example]]                     | 1
 15  | [[Crypto DNS]]                                    | 1
 16  | [[F Speech]]                                      | 1
-17  | [[Unity Game]]                                    | 2
+17  | [[Unity Game]]                                    | 3
 18  | [[Fantasy Sports League Manager]]                 | 3
 19  | [[Django App anyone?]]                            | 1
 20  | [[CS 428 Group Project Ideas App]]        | 1
