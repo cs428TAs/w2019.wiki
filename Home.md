@@ -41,6 +41,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[F Speech]]                                      | 1
 17  | [[Unity Game]]                                    | 2
 18  | [[Fantasy Sports League Manager]]                 | 2
+19  | [[Django App anyone?]]                            | 1
 
 Notes
 
