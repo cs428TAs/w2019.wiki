@@ -16,3 +16,4 @@ Currently there are several platforms for book exchanges, none of which are thei
 
 # Interested
 * Jake Tyler (owner)
+* Eden Knudson
