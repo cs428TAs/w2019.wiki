@@ -15,3 +15,4 @@ Proposed software to use:
 * David Corbitt
 * Parker Bronson
 * Ben Alexander
+* Nicole Gottfredson
