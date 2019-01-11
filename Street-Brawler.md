@@ -22,3 +22,4 @@ The following are possible features of the end product:
 * Ethan Rowe
 * Breanna Pace
 * Tyler Stephens
+* Chip Denton
