@@ -21,3 +21,4 @@ The following are possible features of the end product:
 * Turner Barzee
 * Ethan Rowe
 * Breanna Pace
+* Tyler Stephens
