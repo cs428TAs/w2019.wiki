@@ -34,3 +34,4 @@ The following are possible features of the end product:
 * Breanna Pace
 * Mason Coram
 * Tyler Stephens
+* Michael Rhodes
