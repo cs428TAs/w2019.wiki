@@ -4,10 +4,12 @@ There's a lot of people on the 2D platformer which is planning to use Unity as w
 
 # Possible Ideas
 _Please add other ideas here if you have them_
-* 
+* My game was just about Spongebob finding ingredients for Krabby Patties. We could take that or another character and make a game around that world.
 
+# Technologies
 C# (very easy to pick up, it's similar to Java)
 Unity (pretty easy to learn, simpler than Unreal, there's a ton of tutorials on YouTube, etc.)
+
 
 # Interested People
 * Breanna Pace
