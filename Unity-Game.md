@@ -7,8 +7,9 @@ _Please add other ideas here if you have them_
 * My game was just about Spongebob finding ingredients for Krabby Patties. We could take that or another character and make a game around that world.
 
 # Technologies
-C# (very easy to pick up, it's similar to Java)
-Unity (pretty easy to learn, simpler than Unreal, there's a ton of tutorials on YouTube, etc.)
+* C# (very easy to pick up, it's similar to Java)
+* Unity (pretty easy to learn, simpler than Unreal, there's a ton of tutorials on YouTube, etc.)
+* Maya, for custom 3D models. There's a free version for students, and I can teach you to do simple things on it if you're interested. Or if you know how already that would be a big help!
 
 
 # Interested People
