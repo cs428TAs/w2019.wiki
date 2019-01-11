@@ -32,7 +32,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[MusAngel: Song Editor]]                         | 2
 8   | [[2D-Platformer]]                                 | 13
 9   | [[Street Brawler]]                                | 4
-10  | [[Survival of the Fittest]]                       | 7
+10  | [[Survival of the Fittest]]                       | 8
 11  | [[Unreal FPS]]                                    | 6
 12  | [[Art Stroll Map App]]                            | 3
 13  | [[Receipt Keeper Mobile App]]                     | 1
@@ -42,6 +42,7 @@ After the deadline for proposals are in, students will put their names on lists 
 17  | [[Unity Game]]                                    | 2
 18  | [[Fantasy Sports League Manager]]                 | 3
 19  | [[Django App anyone?]]                            | 1
+20  | [[CS 428 Group Project Ideas App]]        | 1
 
 Notes
 
