@@ -21,3 +21,4 @@ Some features might include:
 6. Taylor Nelson
 7. Claire Gammon
 8. Breanna Pace
+9. Parker Bronson
