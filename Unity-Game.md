@@ -1,0 +1,16 @@
+# Reason
+I made a very small Unity game for 455 fall semester, but I didn't have time to have very complicated mechanics or multiple levels, etc. I don't have an idea for what the game should be about, but I want to work with Unity more. Add ideas under the "Possible Ideas" section below if you have some!
+There's a lot of people on the 2D platformer which is planning to use Unity as well, so I thought I'd make another page for a second Unity project. Unity is easy to pick up, so I think a semester long team project would be a great opportunity for making a decently impressive game (for undergrads at least).
+
+# Possible Ideas
+_Please add other ideas here if you have them_
+* 
+* 
+
+# Technologies
+C# (very easy to pick up, it's similar to Java)
+Unity (pretty easy to learn, simpler than Unreal, there's a ton of tutorials on YouTube, etc.)
+
+# Interested People
+* Breanna Pace
+* 
