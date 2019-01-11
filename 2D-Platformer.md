@@ -32,3 +32,4 @@ The following are possible features of the end product:
 * Michael Peterson
 * Kylie Wolfe
 * Breanna Pace
+* Mason Coram
