@@ -26,3 +26,4 @@ Some features might include:
 10. Ben Alexander
 11. Drake Wade
 12. Connor Grimm
+13. Nicole Gottfredson
