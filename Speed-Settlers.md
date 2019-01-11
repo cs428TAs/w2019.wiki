@@ -18,7 +18,7 @@ Author:
 Ryan Remer
 
 Development:
-Android App
-Java Server
+Android App,
+Java Server,
 Flat file or SQL Database
 (similar to CS340)
