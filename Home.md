@@ -36,14 +36,15 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Unreal FPS]]                                    | 6
 12  | [[Art Stroll Map App]]                            | 3
 13  | [[Receipt Keeper Mobile App]]                     | 1
-14  | [[Joseph's Proposal Example]]                     | 1
-15  | [[Crypto DNS]]                                    | 1
-16  | [[F Speech]]                                      | 1
-17  | [[Unity Game]]                                    | 3
-18  | [[Fantasy Sports League Manager]]                 | 3
-19  | [[Django App anyone?]]                            | 1
-20  | [[CS 428 Group Project Ideas App]]                | 1
-21  | [[Speed Settlers]]                                | 1
+14  | [[Crypto DNS]]                                    | 1
+15  | [[F Speech]]                                      | 1
+16  | [[Unity Game]]                                    | 3
+17  | [[Fantasy Sports League Manager]]                 | 3
+18  | [[Django App anyone?]]                            | 1
+19  | [[CS 428 Group Project Ideas App]]                | 1
+20  | [[Speed Settlers]]                                | 1
+21  | [[Book Exchange App]]                             | 1
+22  | [[Joseph's Proposal Example]]                     | 1
 
 Notes
 
