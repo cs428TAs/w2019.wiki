@@ -22,3 +22,6 @@ Android App,
 Java Server,
 Flat file or SQL Database
 (similar to CS340)
+
+# Interested
+* Ryan Remer
