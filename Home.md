@@ -40,6 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[Crypto DNS]]                                    | 1
 16  | [[F Speech]]                                      | 1
 17  | [[Unity Game]]                                    | 1
+18  | [[Fantasy Sports League Manager]]                 | 2
 
 Notes
 
