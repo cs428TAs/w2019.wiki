@@ -16,4 +16,4 @@ _Please add other ideas here if you have them._
 # Interested People
 * Breanna Pace
 * Chip Denton
-* Kylie Wolfe (as long as we use Blender for 3D models ;) )
+* Kylie Wolfe (I can help with 3d models if I can use Blender )
