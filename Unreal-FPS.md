@@ -19,6 +19,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 
 ## Interested Individuals
 * Mason Coram
+* Connor Grimm
 * Jordan Alton
 * Turner Barzee
 * Tylor Bayer
