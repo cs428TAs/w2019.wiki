@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Game server base]]                              | 2
 3   | [[Simple Poll: Android App and Server]]           | 1
 4   | [[Dr. Text]]                                      | 1
-5   | [[RelativeFinder Rewrite]]                        | 2
+5   | [[RelativeFinder Rewrite]]                        | 3
 6   | [[Meal Planner]]                                  | 10
 7   | [[MusAngel: Song Editor]]                         | 3
 8   | [[2D-Platformer]]                                 | 14
