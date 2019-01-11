@@ -15,4 +15,5 @@ _Please add other ideas here if you have them._
 
 # Interested People
 * Breanna Pace
+* Chip Denton
 * 
