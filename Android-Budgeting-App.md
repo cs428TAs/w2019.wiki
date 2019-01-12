@@ -11,10 +11,12 @@ I have been thinking about making a budgeting app that will allow users to fully
 
 ## Technologies
 
-* Java
-* C/Python
-* possibly Kotlin
+# Android App
+* Java/Kotlin
 * SQL Lite
+
+Server
+* C, Python, Java, or any other language you are comfortable with.
 
 ## Interested Individuals
 
