@@ -44,7 +44,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[CS 428 Group Project Ideas App]]                | 1
 20  | [[Speed Settlers]]                                | 2
 21  | [[Book Exchange App]]                             | 3
-22  | [[Android Budgeting App]]                     | 3
+22  | [[Android Budgeting App]]                     | 4
 23  | [[Joseph's Proposal Example]]                     | 1
 24  | [[Compa Chaos 2]]                                 | 2
 25  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 1
