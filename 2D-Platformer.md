@@ -35,3 +35,4 @@ The following are possible features of the end product:
 * Mason Coram
 * Tyler Stephens
 * Michael Rhodes
+* Derik Jensen
