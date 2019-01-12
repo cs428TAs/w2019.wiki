@@ -10,3 +10,4 @@ The posts are in reverse chronological order, so you may want to go to the oldes
 1. Ethan Rowe
 2. Joel Stoker
 3. David Owen
+4. Derik Jensen
