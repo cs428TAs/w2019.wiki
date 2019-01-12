@@ -18,3 +18,4 @@ Currently there are several platforms for book exchanges, none of which are thei
 * Jake Tyler (owner)
 * Eden Knudson
 3. Devon Howard
+4. Aaron McArthur
