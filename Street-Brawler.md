@@ -23,3 +23,4 @@ The following are possible features of the end product:
 * Breanna Pace
 * Tyler Stephens
 * Chip Denton
+* Emmett Turley
