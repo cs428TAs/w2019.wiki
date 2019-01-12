@@ -22,3 +22,4 @@ I have been thinking about making a budgeting app that will allow users to fully
 
 * Torstein Collett
 2. Devon Howard
+3. Enoch Stewart
