@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird: Defying the Endtimes (Game)]]         | 3
+1   | [[Frasgird: Defying the Endtimes (Game)]]         | 4
 2   | [[Game server base]]                              | 3
 3   | [[Simple Poll: Android App and Server]]           | 2
 4   | [[Dr. Text]]                                      | 1
