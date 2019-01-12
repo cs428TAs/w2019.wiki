@@ -13,3 +13,4 @@ Proposed software to use:
 ## Interested Individuals
 1. Connor Grimm
 2. Kylie Wolfe
+3. Emmett Turley
