@@ -46,6 +46,7 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Book Exchange App]]                             | 3
 22  | [[Android Budgeting App]]                     | 3
 23  | [[Joseph's Proposal Example]]                     | 1
+24  | [[Compa Chaos 2]]                                 | 2
 
 Notes
 
