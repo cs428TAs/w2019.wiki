@@ -43,7 +43,7 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Django App anyone?]]                            | 1
 19  | [[CS 428 Group Project Ideas App]]                | 1
 20  | [[Speed Settlers]]                                | 2
-21  | [[Book Exchange App]]                             | 2
+21  | [[Book Exchange App]]                             | 3
 22  | [[Android Budgeting App]]                     | 1
 23  | [[Joseph's Proposal Example]]                     | 1
 
