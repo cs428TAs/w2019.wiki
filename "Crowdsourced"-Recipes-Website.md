@@ -1,0 +1,5 @@
+When I find recipes online, there are often people in the comments section who have made their own version of the recipe. Sometimes recipes need just a simple tweak, but sometimes there are some serious modifications that make the recipes so much better.
+
+Many recipes are developed over many years with many chefs continually working on the right combination of ingredients. Likewise, some recipes have been handed down from generations. These recipes are the product of much collaboration and refinement. New recipes don't always have this same refinement and can't be compared similarly.
+
+I think it would be cool to have a web app where people could go online and "fork" recipes to make their own versions of recipes (much like forking a git repository). This kind of interaction and collaboration would be cool especially for those with food allergies or special diets. For example, there are so many 5-star gluten free or vegan restaurants, but it is much harder to find those recipes since not as many people are making those kinds of dishes.
