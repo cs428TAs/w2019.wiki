@@ -41,10 +41,10 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Unity Game]]                                    | 4
 17  | [[Fantasy Sports League Manager]]                 | 4
 18  | [[Django App anyone?]]                            | 1
-19  | [[CS 428 Group Project Ideas App]]                | 1
+19  | [[CS 428 Group Project Ideas App]]                | 3
 20  | [[Speed Settlers]]                                | 3
-21  | [[Book Exchange App]]                             | 3
-22  | [[Android Budgeting App]]                     | 4
+21  | [[Book Exchange App]]                             | 5
+22  | [[Android Budgeting App]]                         | 4
 23  | [[Joseph's Proposal Example]]                     | 1
 24  | [[Compa Chaos 2]]                                 | 2
 25  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 1
