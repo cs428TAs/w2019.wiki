@@ -9,6 +9,7 @@ Orderly is a much needed SaaS product idea that will solve this pain point by in
 
 ## Proposed Technologies/tools
 * node.js
+* Postgres DB
 * Postman
 * React.js for UI (though this is flexible)
 
