@@ -3,6 +3,7 @@ Build an android app to that helps you build exercise habit streaks.
 
 # Technologies
 Kotlin - Android
+
 Node.js - backend
 
 # Key features
