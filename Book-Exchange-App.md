@@ -19,3 +19,4 @@ Currently there are several platforms for book exchanges, none of which are thei
 * Eden Knudson
 3. Devon Howard
 4. Aaron McArthur
+5. Cyrus Gatrell
