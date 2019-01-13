@@ -16,3 +16,4 @@ I'm pretty open to what technologies we'd use. I'm most familiar with Java so I'
 * Art Macias
 * Lindsey Steinhorst
 * Austin Tebbs
+* Emily Morrow
