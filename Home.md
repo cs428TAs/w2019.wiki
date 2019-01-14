@@ -36,7 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Unreal FPS]]                                    | 8
 12  | [[Art Stroll Map App]]                            | 4
 13  | [[Receipt Keeper Mobile App]]                     | 1
-14  | [[Crypto DNS]]                                    | 1
+14  | [[Crypto DNS]]                                    | 2
 15  | [[F Speech]]                                      | 1
 16  | [[Unity Game]]                                    | 5
 17  | [[Fantasy Sports League Manager]]                 | 8
