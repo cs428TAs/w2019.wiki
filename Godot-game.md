@@ -8,3 +8,4 @@ Tyler Apsley<br>
 Carter McBride<br>
 Michael Richards<br>
 DJ Simpson<br>
+Brandon Vance <br>
