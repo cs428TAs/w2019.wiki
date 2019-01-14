@@ -18,3 +18,4 @@ _Please add other ideas here if you have them._
 * Chip Denton
 * Kylie Wolfe (I can help with 3d models if I can use Blender )
 * Emmett Turley
+* Samuel Nuttall
