@@ -43,3 +43,4 @@ The following are possible features of the end product:
 * Samuel Nuttall
 * Lance James
 * Brandon Vance
+* Jeff Tingey
