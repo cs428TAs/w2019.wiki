@@ -48,7 +48,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[Compa Chaos 2]]                                 | 2
 24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 2
 25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 3
-26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 1
+26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
 27  | [[StoryGen]]                         | 1
 28  | [[Joseph's Proposal Example]]                     | 1
 
