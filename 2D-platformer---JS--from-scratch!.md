@@ -23,3 +23,4 @@ I want to work on a game in the end and thought this could be a fun option. Real
 
 # Interested Individuals
 * Brandon Vance
+* Joel Stoker
