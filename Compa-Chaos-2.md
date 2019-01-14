@@ -19,3 +19,4 @@ Levels and varying conditions for those levels
 ## Interested people
 - Joseph Newman
 - Derik Jensen
+- Jeff Tingey
