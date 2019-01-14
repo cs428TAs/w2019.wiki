@@ -18,3 +18,4 @@ I'm pretty open to what technologies we'd use. I'm most familiar with Java so I'
 * Austin Tebbs
 * Emily Morrow
 * Madeline Brown
+* Alexander Gillie
