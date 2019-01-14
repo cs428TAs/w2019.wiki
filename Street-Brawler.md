@@ -24,3 +24,4 @@ The following are possible features of the end product:
 * Tyler Stephens
 * Chip Denton
 * Emmett Turley
+* Samuel Nuttall
