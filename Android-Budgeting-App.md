@@ -20,8 +20,9 @@ I have been thinking about making a budgeting app that will allow users to fully
 
 ## Interested Individuals
 
-* Torstein Collett
+1. Torstein Collett
 2. Devon Howard
 3. Enoch Stewart
 4. Michael Richards
 5. Matthew Martindale
+6. Breanna Pace
