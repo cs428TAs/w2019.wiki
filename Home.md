@@ -40,7 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[F Speech]]                                      | 1
 16  | [[Unity Game]]                                    | 6
 17  | [[Fantasy Sports League Manager]]                 | 8
-18  | [[Django App anyone?]]                            | 1
+18  | [[Django App anyone?]]                            | 2
 19  | [[CS 428 Group Project Ideas App]]                | 3
 20  | [[Speed Settlers]]                                | 3
 21  | [[Book Exchange App]]                             | 8
