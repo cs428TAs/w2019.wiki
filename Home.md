@@ -50,7 +50,7 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 3
 26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
 27  | [[StoryGen]]                         | 1
-29  | [[King of the Hill]]                              | 4
+29  | [[Godot game]]                              | 4
 30  | [[Dungeon Crawler]]                              | 1
 31  | [[Joseph's Proposal Example]]                     | 1
 
