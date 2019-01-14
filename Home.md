@@ -51,7 +51,7 @@ After the deadline for proposals are in, students will put their names on lists 
 26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
 27  | [[StoryGen]]                         | 2
 29  | [[Godot game]]                              | 5
-30  | [[Dungeon Crawler]]                              | 4
+30  | [[Dungeon Crawler]]                              | 5
 31  | [[2D-platformer---JS--from-scratch!]]                     | 2
 32  | [[Joseph's Proposal Example]]                     | 1
 
