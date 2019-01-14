@@ -52,7 +52,7 @@ After the deadline for proposals are in, students will put their names on lists 
 27  | [[StoryGen]]                         | 1
 29  | [[Godot game]]                              | 4
 30  | [[Dungeon Crawler]]                              | 2
-31  | [[2D-platformer---JS--from-scratch!]]                     | 1
+31  | [[2D-platformer---JS--from-scratch!]]                     | 2
 32  | [[Joseph's Proposal Example]]                     | 1
 
 
