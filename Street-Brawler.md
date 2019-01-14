@@ -25,3 +25,4 @@ The following are possible features of the end product:
 * Chip Denton
 * Emmett Turley
 * Samuel Nuttall
+* Jeff Tingey
