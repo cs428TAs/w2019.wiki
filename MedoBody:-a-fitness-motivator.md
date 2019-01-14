@@ -13,3 +13,5 @@ Node.js - backend
 * Social media component - see your friends build exercise habits
 
 # Interesting/Interested Individuals
+1. Andre Carrera
+2. Ben Kingsley
