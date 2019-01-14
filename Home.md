@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Receipt Keeper Mobile App]]                     | 1
 14  | [[Crypto DNS]]                                    | 1
 15  | [[F Speech]]                                      | 1
-16  | [[Unity Game]]                                    | 4
+16  | [[Unity Game]]                                    | 5
 17  | [[Fantasy Sports League Manager]]                 | 7
 18  | [[Django App anyone?]]                            | 1
 19  | [[CS 428 Group Project Ideas App]]                | 3
