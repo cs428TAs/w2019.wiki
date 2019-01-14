@@ -6,3 +6,4 @@ I don't really care what we build, I just want to use Django. :)
 
 ## Interested 
 - Tyler Stephens
+- Brandon Vance
