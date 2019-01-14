@@ -44,3 +44,4 @@ The following are possible features of the end product:
 * Lance James
 * Brandon Vance
 * Jeff Tingey
+* Jason McAllister
