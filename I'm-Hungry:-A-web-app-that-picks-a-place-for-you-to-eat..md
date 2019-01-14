@@ -30,3 +30,4 @@ People who are interested:
 
 1. Mitchell Foote 
 2. Ben Kingsley
+3. Breanna Pace (but web programming experience is only from CS 260)
