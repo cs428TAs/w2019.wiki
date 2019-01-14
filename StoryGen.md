@@ -18,3 +18,4 @@ Really, though, it could possibly be used to generate any kind of content.
 
 ### People Interested
 * Ben Kingsley
+* Joel Stoker (prefer not Java though)
