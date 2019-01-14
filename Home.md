@@ -49,7 +49,7 @@ After the deadline for proposals are in, students will put their names on lists 
 24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 2
 25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 3
 26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
-27  | [[StoryGen]]                         | 1
+27  | [[StoryGen]]                         | 2
 29  | [[Godot game]]                              | 4
 30  | [[Dungeon Crawler]]                              | 3
 31  | [[2D-platformer---JS--from-scratch!]]                     | 2
