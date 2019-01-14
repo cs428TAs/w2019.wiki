@@ -22,4 +22,5 @@ _Please add other ideas here if you have them._
 * Samuel Nuttall
 * Brandon Vance
 * Jeff Tingey
+* Jordan Henstrom
 * Andrew Tangren
