@@ -26,14 +26,14 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Frasgird: Defying the Endtimes (Game)]]         | 7
 2   | [[Game server base]]                              | 3
 3   | [[Simple Poll: Android App and Server]]           | 2
-4   | [[Dr. Text]]                                      | 2
+4   | [[Dr. Text]]                                      | 4
 5   | [[RelativeFinder Rewrite]]                        | 3
 6   | [[Meal Planner]]                                  | 17
 7   | [[MusAngel: Song Editor]]                         | 3
 8   | [[2D-Platformer]]                                 | 24
-9   | [[Street Brawler]]                                | 8
+9   | [[Street Brawler]]                                | 10
 10  | [[Survival of the Fittest]]                       | 10
-11  | [[Unreal FPS]]                                    | 5
+11  | [[Unreal FPS]]                                    | 10
 12  | [[Art Stroll Map App]]                            | 4
 13  | [[Receipt Keeper Mobile App]]                     | 1
 14  | [[Crypto DNS]]                                    | 2
