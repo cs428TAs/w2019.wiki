@@ -20,3 +20,4 @@ _Please add other ideas here if you have them._
 * Emmett Turley
 * Samuel Nuttall
 * Brandon Vance
+* Jeff Tingey
