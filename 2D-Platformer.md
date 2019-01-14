@@ -46,3 +46,4 @@ The following are possible features of the end product:
 * Jeff Tingey
 * Jason McAllister
 * Nathan Geronimo
+* Jacob Seely
