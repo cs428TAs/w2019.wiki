@@ -23,3 +23,4 @@ If you're also in CS 405 this semester and would like to work on this, please DM
 * Gaven Finch
 * Andrew Tangren (My job for a few years now has been web development with the latest Angular, I have strong interest in 
                   developing my React. Very strong interest in this one)
+* Drake Wade
