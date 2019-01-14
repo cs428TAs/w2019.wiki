@@ -44,7 +44,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[CS 428 Group Project Ideas App]]                | 3
 20  | [[Speed Settlers]]                                | 4
 21  | [[Book Exchange App]]                             | 11
-22  | [[Android Budgeting App]]                         | 5
+22  | [[Android Budgeting App]]                         | 6
 23  | [[Compa Chaos 2]]                                 | 2
 24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 3
 25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 4
