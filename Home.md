@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Frasgird: Defying the Endtimes (Game)]]         | 7
 2   | [[Game server base]]                              | 3
 3   | [[Simple Poll: Android App and Server]]           | 2
-4   | [[Dr. Text]]                                      | 1
+4   | [[Dr. Text]]                                      | 2
 5   | [[RelativeFinder Rewrite]]                        | 3
 6   | [[Meal Planner]]                                  | 15
 7   | [[MusAngel: Song Editor]]                         | 3
@@ -43,7 +43,7 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Django App anyone?]]                            | 2
 19  | [[CS 428 Group Project Ideas App]]                | 3
 20  | [[Speed Settlers]]                                | 3
-21  | [[Book Exchange App]]                             | 8
+21  | [[Book Exchange App]]                             | 9
 22  | [[Android Budgeting App]]                         | 5
 23  | [[Compa Chaos 2]]                                 | 2
 24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 2
