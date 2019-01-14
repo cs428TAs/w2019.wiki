@@ -47,7 +47,7 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Android Budgeting App]]                         | 5
 23  | [[Compa Chaos 2]]                                 | 2
 24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 2
-25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 3
+25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 4
 26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
 27  | [[StoryGen]]                         | 2
 29  | [[Godot game]]                              | 4
