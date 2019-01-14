@@ -6,7 +6,7 @@ There's a lot of people on the 2D platformer which is planning to use Unity as w
 # Possible Ideas
 _Please add other ideas here if you have them._
 * My game was just about Spongebob finding ingredients for Krabby Patties. We could take that or another character and make a game around that world.
-* 3D collectathon/platformer where you play as a bird
+* 3D collectathon/platformer where you play as a bird (maybe collect worms or something to bring back to the nest, avoid predators, etc)
 
 # Technologies
 * C# (very easy to pick up, it's similar to Java)
