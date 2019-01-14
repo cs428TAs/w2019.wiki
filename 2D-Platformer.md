@@ -45,3 +45,4 @@ The following are possible features of the end product:
 * Brandon Vance
 * Jeff Tingey
 * Jason McAllister
+* Nathan Geronimo
