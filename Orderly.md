@@ -20,3 +20,4 @@ If you're also in CS 405 this semester and would like to work on this, please DM
 * Peter Strein
 * Ben Kingsley
 * Joel Stoker
+* Gaven Finch
