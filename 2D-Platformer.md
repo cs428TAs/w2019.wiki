@@ -38,5 +38,6 @@ The following are possible features of the end product:
 * Derik Jensen
 * Joseph Koetting
 * Aaron McArthur
+* Alan Ames
 * Matthew Martindale
 * Samuel Nuttall
