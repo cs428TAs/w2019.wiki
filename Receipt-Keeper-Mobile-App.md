@@ -6,3 +6,4 @@ The app will use AWS Rekognition to read text from images to organize, search, a
 
 **Endorsers:**
 Tel Dyer
+Drake Wade
