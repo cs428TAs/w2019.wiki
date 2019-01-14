@@ -41,3 +41,4 @@ The following are possible features of the end product:
 * Alan Ames
 * Matthew Martindale
 * Samuel Nuttall
+* Lance James
