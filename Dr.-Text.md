@@ -20,6 +20,6 @@ If you are interested in joining the Dr. Text team, please leave your name below
 interested in it and I'm hoping you will be too.
 
 ### Leave your name below here
-Josh Downs
-Tel Dyer
-David Corbitt
+* Josh Downs
+* Tel Dyer
+* David Corbitt
