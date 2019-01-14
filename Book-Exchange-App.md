@@ -23,3 +23,4 @@ Currently there are several platforms for book exchanges, none of which are thei
 6. Matthew Martindale
 7. Mason Coram
 8. Alan Ames
+* Turner Barzee
