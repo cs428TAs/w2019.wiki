@@ -27,3 +27,4 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 * Breanna Pace
 * Matthew Martindale
 * Andrew Tangren
+* Nathan Geronimo
