@@ -39,3 +39,4 @@ The following are possible features of the end product:
 * Joseph Koetting
 * Aaron McArthur
 * Matthew Martindale
+* Samuel Nuttall
