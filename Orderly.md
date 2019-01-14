@@ -17,10 +17,7 @@ Orderly is a much needed SaaS product idea that will solve this pain point by in
 ## Interested Individuals
 If you're also in CS 405 this semester and would like to work on this, please DM me (Jaxon Keeler) on slack
 * Jaxon Keeler
-* Peter Strein
-* Ben Kingsley
-* Joel Stoker
-* Gaven Finch
-* Andrew Tangren (My job for a few years now has been web development with the latest Angular, I have strong interest in 
-                  developing my React. Very strong interest in this one)
-* Drake Wade
+* Andre Carrera
+* Andrew Tangren
+* Josh Downs
+* Ezra Clark
