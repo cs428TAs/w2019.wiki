@@ -12,3 +12,4 @@ Produce a song editing software software that will take a song in mp3 format (po
 * Ezra Clark
 * Joel Stoker
 * Tyler Stephens
+* Jacob Seely
