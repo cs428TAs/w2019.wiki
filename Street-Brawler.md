@@ -26,3 +26,4 @@ The following are possible features of the end product:
 * Emmett Turley
 * Samuel Nuttall
 * Jeff Tingey
+* Nathan Geronimo
