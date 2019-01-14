@@ -14,6 +14,7 @@ Some features might include:
 * The ability to mark meals as "favorites" or as "dislikes," to influence the frequency with which they will appear in the future.
 
 ## Interested Individuals
+0. Gaven Finch
 1. Noah Berry
 2. Daniel Bluhm
 3. Kara Swindler
