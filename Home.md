@@ -30,9 +30,9 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[RelativeFinder Rewrite]]                        | 3
 6   | [[Meal Planner]]                                  | 15
 7   | [[MusAngel: Song Editor]]                         | 3
-8   | [[2D-Platformer]]                                 | 20
+8   | [[2D-Platformer]]                                 | 21
 9   | [[Street Brawler]]                                | 8
-10  | [[Survival of the Fittest]]                       | 8
+10  | [[Survival of the Fittest]]                       | 9
 11  | [[Unreal FPS]]                                    | 8
 12  | [[Art Stroll Map App]]                            | 4
 13  | [[Receipt Keeper Mobile App]]                     | 1
@@ -43,7 +43,7 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Django App anyone?]]                            | 1
 19  | [[CS 428 Group Project Ideas App]]                | 3
 20  | [[Speed Settlers]]                                | 3
-21  | [[Book Exchange App]]                             | 7
+21  | [[Book Exchange App]]                             | 8
 22  | [[Android Budgeting App]]                         | 5
 23  | [[Compa Chaos 2]]                                 | 2
 24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 2
