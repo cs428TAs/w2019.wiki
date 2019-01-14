@@ -20,3 +20,5 @@ Levels and varying conditions for those levels
 - Joseph Newman
 - Derik Jensen
 - Jeff Tingey
+- Emmett Turley
+- Jason McAllister
