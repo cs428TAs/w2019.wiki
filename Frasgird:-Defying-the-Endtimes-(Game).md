@@ -12,5 +12,6 @@ The posts are in reverse chronological order, so you may want to go to the oldes
 3. David Owen
 4. Derik Jensen
 5. Aaron McArthur
-5. Joseph Newman
-6. Brandon Vance
+6. Joseph Newman
+7. Brandon Vance
+8. Andrew Tangren
