@@ -16,14 +16,8 @@ The following are possible features of the end product:
 * Basic single-player story mode
 * 2-player mode
 
-## Interested Individuals
+## Team
 * Jeffrey Hutchings
 * Turner Barzee
 * Ethan Rowe
-* Breanna Pace
-* Tyler Stephens
-* Chip Denton
-* Emmett Turley
-* Samuel Nuttall
-* Jeff Tingey
 * Nathan Geronimo
