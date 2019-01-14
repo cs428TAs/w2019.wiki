@@ -15,8 +15,8 @@ Currently there are several platforms for book exchanges, none of which are thei
 * Java server
 
 # Interested
-* Jake Tyler (owner)
-* Eden Knudson
+1. Jake Tyler (owner)
+2. Eden Knudson
 3. Devon Howard
 4. Aaron McArthur
 5. Cyrus Gatrell
