@@ -42,7 +42,7 @@ After the deadline for proposals are in, students will put their names on lists 
 17  | [[Fantasy Sports League Manager]]                 | 8
 18  | [[Django App anyone?]]                            | 2
 19  | [[CS 428 Group Project Ideas App]]                | 3
-20  | [[Speed Settlers]]                                | 3
+20  | [[Speed Settlers]]                                | 4
 21  | [[Book Exchange App]]                             | 9
 22  | [[Android Budgeting App]]                         | 5
 23  | [[Compa Chaos 2]]                                 | 2
@@ -50,8 +50,8 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 4
 26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
 27  | [[StoryGen]]                         | 2
-29  | [[Godot game]]                              | 4
-30  | [[Dungeon Crawler]]                              | 3
+29  | [[Godot game]]                              | 5
+30  | [[Dungeon Crawler]]                              | 4
 31  | [[2D-platformer---JS--from-scratch!]]                     | 2
 32  | [[Joseph's Proposal Example]]                     | 1
 
