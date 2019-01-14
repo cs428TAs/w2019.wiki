@@ -25,3 +25,4 @@ Currently there are several platforms for book exchanges, none of which are thei
 8. Alan Ames
 9. Turner Barzee
 10. GavenFinch
+11. Tel Dyer
