@@ -3,9 +3,7 @@ Two years ago for a gamejam, a friend and I made a 2D top-down game called [Comp
 Of course, we'd want to restart from scratch, since the original code is very messy and we haven't touched it for two years.
 
 ## Technology
-[Löve2D](https://love2d.org/) - a Lua game framework (the original game was written in this)
-
-[MonoGame](http://www.monogame.net/) - a C# game framework
+[Löve2D](https://love2d.org/) - a Lua game framework
 
 ## Key Features
 Fog of War (hiding what can't be seen)
