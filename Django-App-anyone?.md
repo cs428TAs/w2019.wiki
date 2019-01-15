@@ -4,7 +4,8 @@ Python is growing in popularity and Django is an awesome framework, I've built s
 
 I don't really care what we build, I just want to use Django. :)
 
-## Interested 
+## Formalized Team Members
 - Tyler Stephens
-- Brandon Vance
+- Connor Grimm
+- Hector Murillo
 - Carter Sloan
