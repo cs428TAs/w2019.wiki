@@ -20,4 +20,3 @@ If you're also in CS 405 this semester and would like to work on this, please DM
 * Andre Carrera
 * Andrew Tangren
 * Josh Downs
-* Ezra Clark
