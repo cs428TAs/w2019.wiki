@@ -19,7 +19,7 @@ This wiki hosts our Kickstarters. After the projects have either been "funded" o
 After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
 ### Links to Proposed Projects
-
+https://github.com/cs428TAs/w2019/wiki/_new
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Meal Planner]]                                  | 17
 7   | [[MusAngel: Song Editor]]                         | 3
 8   | [[2D-Platformer]]                                 | 24
-9   | [[Street Brawler]]                                | 10
+9   | [[Street Brawler]]                                | 4
 10  | [[Survival of the Fittest]]                       | 10
 11  | [[Unreal FPS]]                                    | 10
 12  | [[Art Stroll Map App]]                            | 4
@@ -67,6 +67,5 @@ Notes
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
 1   | [dummy]    | 0
-
 
 
