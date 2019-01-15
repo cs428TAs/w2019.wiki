@@ -66,6 +66,6 @@ Notes
 ## Final Projects
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
-1   | [dummy]    | 0
+1   | [2D Platformer 1](https://github.com/musitive/StudiousDisco)    | 5
 
 
