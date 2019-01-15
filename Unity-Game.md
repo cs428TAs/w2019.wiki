@@ -12,7 +12,7 @@ _Please add other ideas here if you have them._
 * C# (very easy to pick up, it's similar to Java)
 * Unity (pretty easy to learn, simpler than Unreal, there's a ton of tutorials on YouTube, etc.)
 * Maya, for custom 3D models. There's a free version for students, and I can teach you to do simple things on it if you're interested. Or if you know how already that would be a big help!
-* or Blender for 3D models (assuming it exports easily)
+* or Blender for 3D models (assuming it exports easily which it definitely does :) )
 
 # Interested People
 * Breanna Pace
