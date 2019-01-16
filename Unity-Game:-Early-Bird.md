@@ -7,7 +7,6 @@
 * collect worms for points/to progress
 * levels in the wilderness or in a city/town
 
-
 # Team Members
 * Breanna Pace
 * Kylie Wolfe
@@ -19,3 +18,5 @@
 * C#
 * Unity
 * Blender for 3D models
+
+Private repo wiki: https://github.com/kwolfe2/Early-Bird/wiki
