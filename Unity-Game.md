@@ -16,11 +16,7 @@ _Please add other ideas here if you have them._
 
 # Interested People
 * Breanna Pace
-* Chip Denton
-* Kylie Wolfe (I can help with 3d models if I can use Blender )
-* Emmett Turley
+* Kylie Wolfe
 * Samuel Nuttall
-* Brandon Vance
-* Jeff Tingey
 * Jordan Henstrom
-* Andrew Tangren
+* Sam McGhee
