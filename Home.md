@@ -38,7 +38,7 @@ https://github.com/cs428TAs/w2019/wiki/_new
 13  | [[Receipt Keeper Mobile App]]                     | 1
 14  | [[Crypto DNS]]                                    | 2
 15  | [[F Speech]]                                      | 1
-16  | [[Unity Game: Early Bird]]                        | 6
+16  | [[Unity Game: Early Bird]]                        | 5
 17  | [[Fantasy Sports League Manager]]                 | 9
 18  | [[Django App anyone?]]                            | 2
 19  | [[CS 428 Group Project Ideas App]]                | 3
