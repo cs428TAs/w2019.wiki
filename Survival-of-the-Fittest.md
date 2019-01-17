@@ -26,14 +26,10 @@ We would need people to work on the following
 # Remarks
 This is actually a project I've had in mind for a few years so I have a lot of ideas to get us started in many of these areas, but these ideas still need a lot of refinement. This wouldn't be a very easy project, but it would be a lot of fun and offers a lot of room to grow. The goal is to create something that looks good on resumes. I think that this is a good project because it offers enough depth to have something to work on over the whole semester, but isn't so hard that we couldn't finish it.
 
-# Interested Individuals
+# Individuals on the Team
 * Ryan Brown
 * Kavika Faleumu
-* Jordan Alton
 * Alan Ames
-* Jordan Henstrom
-* Kylie Wolfe
-* Breanna Pace
 * Brian Robinson
 * Tyler Stephens
-* Lance James
+* Ryan Remer
