@@ -10,8 +10,8 @@ Some features might include:
 * The ability to mark meals as "favorites" or as "dislikes," to influence the frequency with which they will appear in the future.
 
 Technologies:
-# Mongo Database
-# Android app (Android Studio)
+* Mongo Database
+* Android app (Android Studio)
 
 ## Team Members
 0. Gaven Finch
