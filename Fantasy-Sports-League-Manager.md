@@ -12,7 +12,6 @@ I'm pretty open to what technologies we'd use. I'm most familiar with Java so I'
 # Interested People
 * Ben Alexander
 * Parker Bronson
-* Drake Wade
 * Art Macias
 * Lindsey Steinhorst
 * Austin Tebbs
