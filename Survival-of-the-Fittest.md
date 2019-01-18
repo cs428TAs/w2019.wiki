@@ -6,7 +6,7 @@ Depending on the amount of people on the team and the specific skills they have 
 
 The game would likely be a 2d top-down game where the creatures move around and interact with their environment. After enough time the player would be given opportunities to influence the evolution of their creature. All creatures would act according to some simple parameters like hunger, aggression, thirst, etc. If we have time, we could even make the creatures learn what to avoid, and where resources are.
 
-The language/engine is still up in the air, and would be something that most group members are familiar with
+The language/engine we will be using is Pygame.
 
 # What would we learn?
 There are a lot of important programming and teamwork principles that would be required for this to work.
