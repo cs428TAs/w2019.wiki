@@ -67,6 +67,6 @@ Notes
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
 1   | [2D Platformer 1](https://github.com/musitive/StudiousDisco/wiki)    | 5
-2.  | [Working Title: "Mayham"](https://github.com/cs428TAs/w2019/wiki/Working-Title-"Mayham")    
+2   | [Working Title: "Mayham"](https://github.com/cs428TAs/w2019/wiki/Working-Title-"Mayham")    
 | 6
 
