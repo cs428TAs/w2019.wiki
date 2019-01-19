@@ -1,5 +1,6 @@
 # Concept
 Early Bird will be a 3D platformer where you play as a young robin, just learning how to fly. The level(s) will be Mario 64/Mario Odyssey style, where there are large worlds to explore. In exploring you search for and collect worms. You will be able to double jump/flap once while in the air, as well as glide. The camera will be 3rd person fixed behind the bird. 
+
 *[Some concept art](https://drive.google.com/open?id=1jbHqTfCA8snz7j19nz28FDSYd59_qr2i)
 
 ## Brainstorm 1/16
