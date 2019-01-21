@@ -14,7 +14,8 @@ The following are features of the end product:
 
 * Claymation
 * Fighting Character AI
-* 1-player and 2-player modes
+* 1-player - Human fights a series of AI opponents
+* 2-player - 2 Human players fight each other
 * Fun sound effects and music
 
 ## Optimistic Features
