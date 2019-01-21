@@ -19,7 +19,7 @@ The following are features of the end product:
 
 ## Optimistic Features
 
-The following are being considered for additional features, depending on the completion of Key Features:
+The following may be added, depending on the completion of Key Features:
 
 * Overworld - Interact with game with character that walks around and encounters enemies to fight. A story may be developed.
 * Fighting Character AI difficulty setting
