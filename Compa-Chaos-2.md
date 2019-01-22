@@ -3,18 +3,39 @@ Two years ago for a gamejam, a friend and I made a 2D top-down game called [Comp
 Of course, we'd want to restart from scratch, since the original code is very messy and we haven't touched it for two years.
 
 ## Technology
-[Löve2D](https://love2d.org/) - a Lua game framework
+[Löve2D](https://love2d.org/) - a Lua game framework (use version 11.2)  
+[Tiled Map Editor](https://www.mapeditor.org) - A very useful program that will help us design, implement, and export levels to be used in-game.
+
+## [Repository](https://github.com/greenstack/cc2)
 
 ## Key Features
 Fog of War (hiding what can't be seen)
 
-Companion running to a location out of the player's line of sight
+Companion 
+ - Periodically runs to a location out of the player's line of sight
+ - Can be "bribed" with ice cream (his favorite treat) to reset/lengthen his "escape timer"
+ - Potentially afflicted with some kind of condition to modify behavior.
 
-Contacting random people on the street
+People on the street
+ - Spawn at defined locations, despawn at the same places
+ - Need a minimal amount of AI to control their movement from place to place
+ - Need to be able to be contacted (should prioritize those who haven't been contacted)
 
 Levels and varying conditions for those levels
+ - Weather conditions (could affect both companion's and NPCs' behaviors/spawn rates/lifetime)
+ - Amount of contacts required for the day
+ - Amount of time available to complete the level
+ - Loaded from some kind of encoding (probably another Lua file with a table containing the level data)
+ - Info for collision detection (primarily for buildings and walls in the world)
+ - Location(s) of the shop(s) in the level where the player can purchase ice cream for the companion
 
-## Interested people
+Game/Player Data
+ - A stat that keeps track of how well you're keeping an eye on your companion (if it drops to zero, it's game over)
+ - Which level the player is on
+ - How much money the player has
+ - A small inventory (primarily to check if the player has ice cream to give to the companion; could be extended to include missionary materials)
+
+## Team Members
 - Joseph Newman
 - Derik Jensen
 - Jeff Tingey
