@@ -1,5 +1,5 @@
 # Description
-Our goals are to:
+Our goals as a group are to:
 * Make a simulation game where you can design a creature, giving it traits and abilities where the goal is to see how long you can survive
 * Create a campaign/story mode with different environments where the goal would be to make a creature that balances the ecosystem, avoids a cataclysmic event, or survives for a given time
 
