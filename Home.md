@@ -71,3 +71,4 @@ Notes
 3   | [Fantasy Sports League Manager](https://github.com/cs428TAs/w2019/wiki/Fantasy-League-Sports-Manager) | 8
 4   | [2D Platformer 2](https://github.com/cs428TAs/w2019/wiki/2D-Platformer-2)| 6
 5   | [[Book Exchange App]] | 6
+6   | [[Survival of the Fittest]] | 6
