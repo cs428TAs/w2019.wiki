@@ -12,5 +12,5 @@ We will be making the game in Python using Pygame.
 * Kavika Faleumu
 * Alan Ames
 * Brian Robinson
-* Tyler Stephens
+* Thomas Niedfeldt
 * Ryan Remer
