@@ -1,21 +1,15 @@
- This is an idea I have for an android app that allows someone to randomly generate content using token expansion. An application for this could be, possibly, inspiration to an RPG GM who's coming up with content on the fly, or a player making their character. 
+StoryGen is a token expansion system. It takes as input an "ad lib"
+style text and its output is the same text with each token replaced
+with a valid word from that token's expansion list.
 
-Really, though, it could possibly be used to generate any kind of content.
+It can be used for many applications: creation of D&D characters,
+assist with character or setting creation for story writers, and even
+meta-programming.
 
 # Technology
-* Java
-* HTML
-* CSS
-* Android
+* python
 
-## Key Features
-* Generation language based on Token expansion
-* Pre-"programmed" content
-
-
-
-
-
-### People Interested
+# Team
 * Ben Kingsley
-* Joel Stoker (prefer not Java though)
+* Joel Stoker
+* Wilson Fearn
