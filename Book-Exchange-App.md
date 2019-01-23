@@ -1,7 +1,7 @@
 # Project Description
 > An updated/refined/expanded description of what you're trying to build. Not your requirements; just a one- or at most two-paragraph summary
 
-We are going to build a book exchange application that allows students to post textbooks they want to see, and other students can see the books that are listed and compare their prices with online store prices such as Amazon. This app would function similarly to [the current BYU Book Exchange website](bookexchange.byu.edu), but be designed for mobile. Textbooks can be searched for by course, ISBN, name and author, etc. These features will be redesigned so that the app has a good user experience when on mobile.
+We are going to build a book exchange application that allows students to post textbooks they want to see, and other students can see the books that are listed and compare their prices with online store prices such as Amazon. This app would function similarly to [the current BYU Book Exchange website](http://bookexchange.byu.edu), but be designed for mobile. Textbooks can be searched for by course, ISBN, name and author, etc. These features will be redesigned so that the app has a good user experience when on mobile.
 
 Additional functionality would include messaging within the app so buyers and sellers can contact each other without having to put personal contact information online. Also, a buyer and seller would be able to mark a place on a map to meet up so the location is clear. These features will ultimately help make the process of buying and selling books go more smoothly.
 
