@@ -7,3 +7,12 @@ RF needs a rewrite, so it needs to be organized, planned, and accomplished.
 * Backend: Node.js and PostgreSQL
 * Deployment: AWS (EC2, S3, ElasticBeanstalk, RDS)
 
+### Group Members
+***
+
+* Chris Arnold
+* David Corbitt
+* Andrew Tangren
+* Ryan Mortensen
+* Nicole Gottfredson
+
