@@ -42,18 +42,17 @@ https://github.com/cs428TAs/w2019/wiki/_new
 17  | [[Fantasy Sports League Manager]]                 | 9
 18  | [[Django App anyone?]]                            | 2
 19  | [[CS 428 Group Project Ideas App]]                | 3
-20  | [[Speed Settlers]]                                | 4
-21  | [[Book Exchange App Idea]]                             | 11
-22  | [[Android Budgeting App]]                         | 6
-23  | [[Compa Chaos 2]]                                 | 2
-24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 5
-25  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 4
-26  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
-27  | [[StoryGen]]                         | 2
-29  | [[Working Title "Mayham"]]                              | 6
-30  | [[Dungeon Crawler]]                              | 6
-31  | [[2D-platformer---JS--from-scratch!]]                     | 2
-32  | [[Joseph's Proposal Example]]                     | 1
+20  | [[Book Exchange App Idea]]                             | 11
+21  | [[Android Budgeting App]]                         | 6
+22  | [[Compa Chaos 2]]                                 | 2
+23  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 5
+24  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 4
+25  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
+26  | [[StoryGen]]                         | 2
+27  | [[Working Title "Mayham"]]                              | 6
+28  | [[Dungeon Crawler]]                              | 6
+29  | [[2D-platformer---JS--from-scratch!]]                     | 2
+30  | [[Joseph's Proposal Example]]                     | 1
 
 
 
