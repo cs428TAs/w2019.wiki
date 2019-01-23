@@ -1,5 +1,10 @@
 ## Description
-TBD
+* Fun 2D platformer.
+* Basic character animations
+* Dynamically changing map/levels
+* Jumping capability
+* Collision Detection
+* Enemies
 
 ## Technologies
 * C#
