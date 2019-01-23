@@ -43,7 +43,7 @@ https://github.com/cs428TAs/w2019/wiki/_new
 18  | [[Django App anyone?]]                            | 2
 19  | [[CS 428 Group Project Ideas App]]                | 3
 20  | [[Speed Settlers]]                                | 4
-21  | [[Book Exchange App]]                             | 11
+21  | [[Book Exchange App Idea]]                             | 11
 22  | [[Android Budgeting App]]                         | 6
 23  | [[Compa Chaos 2]]                                 | 2
 24  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 5
@@ -70,4 +70,4 @@ Notes
 2   | [Working Title: "Mayham"](https://github.com/cs428TAs/w2019/wiki/Working-Title-"Mayham") | 6
 3   | [Fantasy Sports League Manager](https://github.com/cs428TAs/w2019/wiki/Fantasy-League-Sports-Manager) | 8
 4   | [2D Platformer 2](https://github.com/cs428TAs/w2019/wiki/2D-Platformer-2)| 6
-5   | [[Book Exchange App Final]] | 6
+5   | [[Book Exchange App]] | 6
