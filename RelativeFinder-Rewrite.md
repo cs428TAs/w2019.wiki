@@ -1,4 +1,4 @@
-RF needs a rewrite, so it needs to be organized, planned, and accomplished. 
+Relative Finder is a website that allows users to see their relationships with famous people included in the site based on the information in FamilySearch. The purpose of this rewrite is mainly to streamline the important features of the site including creating, editing, and requesting new members for the groups built in to as well as created by users so that they are more accessible for users. In addition to streamlining the important features of the site, we would like to include new features such as a messaging feature that will allow for users to communicate with each other so that they can more easily join groups that are interesting to them. 
 
 ### Technologies
 ***
