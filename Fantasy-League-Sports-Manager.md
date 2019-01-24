@@ -18,7 +18,7 @@ The most involved portion of this project will be writing the algorithms that wi
 - Swift/iOS front end
 - Java backend
 
-# [Repository Link](https://github.com/benlewisalex/FantasyLeagueManager))
+# [Repository Link](https://github.com/benlewisalex/FantasyLeagueManager)
 
 # Team Members
 - Alexander Gillie
