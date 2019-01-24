@@ -1,3 +1,4 @@
+# Meal Planner
 I don't mind cooking, but I hate planning what to cook in advance.  I'd like to make an app that will plan your meals for you, with cooking instructions and all, and then present you with a shopping list so you know exactly what you need to buy on your trip to the store.  
 
 Some features might include:
@@ -12,10 +13,12 @@ Some features might include:
 Technologies:
 * Mongo Database
 * Android app (Android Studio)
+* Java backend
+* Wal-Mart API
 
 ## Team Members
-0. Gaven Finch
-1. Noah Berry
-2. Kara Swindler
-3. Drake Wade
-4. Reid Bundy
+1. Gaven Finch
+2. Noah Berry
+3. Kara Swindler
+4. Drake Wade
+5. Reid Bundy
