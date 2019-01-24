@@ -1,3 +1,5 @@
+# [Org Chart](https://www.lucidchart.com/publicSegments/view/53353d14-26bb-4e58-a3b4-722017016e25)
+
 # Description
 This will be an application that can interface with a user's Fantasy Sports account and manage all player transactions to maximize a user's chance to score the most points. For the scope of this class, we will focus on a Yahoo Fantasy NBA League, although we hope to create something that we can eventually extend to other Fantasy Sports applications and sports.
 
