@@ -22,3 +22,4 @@ Additional functionality would include messaging within the app so buyers and se
 * Mitchell Foote
 * Cyrus Gatrell
 * Devon Howard
+* Claire Gammon
