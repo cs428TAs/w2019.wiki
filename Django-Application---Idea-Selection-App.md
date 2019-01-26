@@ -1,5 +1,3 @@
-#Django Application - Idea Selection App
-
 ## Basic Idea 
 This app will help people narrow down and choose an idea or ideas from a larger list. This is hard for people for a few reasons:
 1. There are too many ideas to choose just a few of the best ones.
