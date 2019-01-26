@@ -11,6 +11,7 @@ Our app will solve these problems by:
 2. Pop descriptions/ expandable ideas for easy access and quick review.
 3. Narrow N ideas down to X ideas.
 4. Discussions for each app.
+5. Easy creation and editing of ideas.
 
 ## Technologies
 Django Python Framework (Rest API server)
