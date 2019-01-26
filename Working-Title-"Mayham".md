@@ -2,7 +2,7 @@
 
 The game is a "king of the hill" style game. The goal of each character is to spend the most time in the key zone. It will be a 2D platforming style. Each character has 3 basic actions (outside of movement): jumping, punching, and boosting. The key area will move around randomly. Platforms will be placed around the stage to allow for maneuvering.
 
-For a theme, we are developing the idea of "sci-fi barn animals". The apocalypse has happened and the only survivors are farm animals. They are fighting to be accepted into the tractor beam. They are cyborg-type (which makes them more maneuverable.
+For a theme, we are developing the idea of "sci-fi barn animals". The apocalypse has happened and the only survivors are farm animals. They are fighting to be accepted into the tractor beam. They are cyborg-type (which makes them more maneuverable).
 
 # Technologies
 
