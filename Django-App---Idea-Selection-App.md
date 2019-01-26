@@ -6,6 +6,12 @@ This app will help people narrow down and choose an idea or ideas from a larger 
 4. It's hard to handle tiebreaker
 5. There is no idea that is appealing to some people.
 
+Our app will solve these problems by:
+1. Selection via rounds (timed or untimed).
+2. Pop descriptions/ expandable ideas for easy access and quick review.
+3. Narrow N ideas down to X ideas.
+4. Discussions for each app.
+
 ## Technologies
 Django Python Framework (Rest API server)
 React (Frontend)
