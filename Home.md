@@ -74,3 +74,4 @@ Notes
 7   | [[Meal Planner]] | 5
 8   | [[2D Platformer 3!!!]] | 5
 9   | [[Unity Game: Early Bird]] | 5
+10  | [[Django App:]] | 4
