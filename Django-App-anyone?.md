@@ -1,8 +1,17 @@
-Is anyone interested in using or learning *Django Python* to build a web app? 
+#Django Application - Idea Selection App
 
-Python is growing in popularity and Django is an awesome framework, I've built several apps using it. Django handles the front end and the backend, it's really pretty slick.
+## Basic Idea 
+This app will help people narrow down and choose an idea or ideas from a larger list. This is hard for people for a few reasons:
+1. There are too many ideas to choose just a few of the best ones.
+2. People do not have enough information about ideas.
+3. Sometimes it ok to have multiple results (you don't need just the best one)
+4. It's hard to handle tiebreaker
+5. There is no idea that is appealing to some people.
 
-I don't really care what we build, I just want to use Django. :)
+## Technologies
+Django Python Framework (Rest API server)
+React (Frontend)
+Amazon AWS (Hosting)
 
 ## Formalized Team Members
 - Tyler Stephens
