@@ -14,9 +14,9 @@ Our app will solve these problems by:
 5. Easy creation and editing of ideas.
 
 ## Technologies
-Django Python Framework (Rest API server)
-React (Frontend)
-Amazon AWS (Hosting)
+- Django Python Framework (Rest API server)
+- React (Frontend)
+- Amazon AWS (Hosting)
 
 ## Formalized Team Members
 - Tyler Stephens
