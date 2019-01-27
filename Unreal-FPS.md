@@ -8,7 +8,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 * Gameplay HUD
 * Bullet and collision detection
 * Online Network System working with multiple simultaneous users (Tylor Bayer)
-* Other general gameplay principles
+* Other general gameplay principles (Matt Martindale)
 
 ## Extra Features (if time allows)
 * Weapons to choose from
