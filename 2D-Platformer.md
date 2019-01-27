@@ -1,3 +1,7 @@
+# IMPORTANT
+
+Updated wiki can be found on the [wiki for the project repository](https://github.com/musitive/StudiousDisco/wiki).
+
 ## Description
 
 Build a simple, 2D-platformer inspired by Super Mario Bros, Megaman, VVVVVV
