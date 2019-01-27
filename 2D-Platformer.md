@@ -1,6 +1,6 @@
 # IMPORTANT
 
-Updated wiki can be found on the [wiki for the project repository](https://github.com/musitive/StudiousDisco/wiki).
+Updated information can be found on the [wiki for the project repository](https://github.com/musitive/StudiousDisco/wiki).
 
 ## Description
 
