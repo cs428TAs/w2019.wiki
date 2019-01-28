@@ -13,6 +13,30 @@ Our app will solve these problems by:
 4. Discussions for each app.
 5. Easy creation and editing of ideas.
 
+
+
+## Team Organization
+
+![](https://github.com/tylerstephens814/darwin/blob/master/Organization%20Diagram.pdf)
+
+Chief Architect/Django Specialist (Tyler Stephens)
+- Final decision on feature inclusion
+- Designing harmony between UI and backend functionality
+- Determines appropriate Django usage
+
+Product Manager/UI UX Apprentice (Connor Grimm)
+- Decides which tools to best coordinate team work e.g. Huboard/Trello
+- Takes the lead in team status reports and assignment follow ups
+- Assists in the design and implementation of the Front end
+
+Lord of UI/UX (Carter Sloan)
+- Final say on Front end look and feel
+- Coordinates with the Chief Architect on what is needed for backend functionality
+
+Lead Backend Engineer (Hector Murillo)
+- Coordinates with the Chief Architect when implementing the backend
+- Implements Django specifications
+
 ## Technologies
 - Django Python Framework (Rest API server)
 - React (Frontend)
