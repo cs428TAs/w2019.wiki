@@ -17,7 +17,7 @@ Our app will solve these problems by:
 
 ## Team Organization
 
-![](https://github.com/tylerstephens814/darwin/blob/master/Organization%20Diagram.pdf)
+[Org Chart](https://www.lucidchart.com/documents/view/930b6d9f-94dc-4e6a-80f4-3eacb342f3f1/0)
 
 Chief Architect/Django Specialist (Tyler Stephens)
 - Final decision on feature inclusion
