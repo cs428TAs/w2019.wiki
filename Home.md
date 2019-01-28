@@ -41,19 +41,7 @@ https://github.com/cs428TAs/w2019/wiki/_new
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-7   | [[MusAngel: Song Editor]]                         | 3
-12  | [[Art Stroll Map App]]                            | 4
-13  | [[Receipt Keeper Mobile App]]                     | 1
-14  | [[Crypto DNS]]                                    | 2
-15  | [[F Speech]]                                      | 1
-20  | [[Book Exchange App Idea]]                             | 11
-22  | [[Compa Chaos 2]]                                 | 2
-23  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 5
-
-
-27  | [[Working Title "Mayham"]]                              | 6
-29  | [[2D-platformer---JS--from-scratch!]]                     | 2
-30  | [[Joseph's Proposal Example]]                     | 1
+1  | [[Joseph's Proposal Example]]                     | 1
 
 
 
