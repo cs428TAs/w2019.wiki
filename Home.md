@@ -6,6 +6,10 @@ Welcome to the CS 428 w2019 wiki!
 
 This wiki hosts our Kickstarters. Below are the links to each project's Github page.
 
+[1/28 - 1140 MST] Still missing from the list below:
+-- Django
+-- StoryGen
+
 ## Final Projects
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
