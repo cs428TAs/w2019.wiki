@@ -24,7 +24,7 @@ Chief Architect/Django Specialist (Tyler Stephens)
 - Designing harmony between UI and backend functionality
 - Determines appropriate Django usage
 
-Product Manager/UI UX Apprentice (Connor Grimm)
+Project Manager/UI UX Apprentice (Connor Grimm)
 - Decides which tools to best coordinate team work e.g. Huboard/Trello
 - Takes the lead in team status reports and assignment follow ups
 - Assists in the design and implementation of the Front end
