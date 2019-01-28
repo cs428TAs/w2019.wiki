@@ -22,6 +22,7 @@ This wiki hosts our Kickstarters. Below are the links to each project's Github p
 11  | [[Compa Chaos 2]] | 6
 12  | [[Orderly]] | 3
 13  | [[Street Brawler]]                                | 4
+14  | [[RelativeFinder Rewrite]]                        | 3
 
 ## Proposed Projects
 
@@ -40,34 +41,17 @@ https://github.com/cs428TAs/w2019/wiki/_new
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird: Defying the Endtimes (Game)]]         | 7
-2   | [[Game server base]]                              | 3
-3   | [[Simple Poll: Android App and Server]]           | 2
-4   | [[Dr. Text]]                                      | 4
-5   | [[RelativeFinder Rewrite]]                        | 3
-6   | [[Meal Planner]]                                  | 17
 7   | [[MusAngel: Song Editor]]                         | 3
-8   | [[2D-Platformer]]                                 | 24
-9   | [[Street Brawler]]                                | 4
-10  | [[Survival of the Fittest]]                       | 10
-11  | [[Unreal FPS]]                                    | 10
 12  | [[Art Stroll Map App]]                            | 4
 13  | [[Receipt Keeper Mobile App]]                     | 1
 14  | [[Crypto DNS]]                                    | 2
 15  | [[F Speech]]                                      | 1
-16  | [[Unity Game: Early Bird]]                        | 5
-17  | [[Fantasy Sports League Manager]]                 | 9
-18  | [[Django App anyone?]]                            | 2
-19  | [[CS 428 Group Project Ideas App]]                | 3
 20  | [[Book Exchange App Idea]]                             | 11
-21  | [[Android Budgeting App]]                         | 6
 22  | [[Compa Chaos 2]]                                 | 2
 23  | [[I'm Hungry: A web app that picks a place for you to eat.]] | 5
-24  | [Orderly - Compensation Included! 💰💰💰](https://github.com/cs428TAs/w2019/wiki/Orderly)                                | 4
-25  | [Medobody fitness app](https://github.com/cs428TAs/w2019/wiki/MedoBody:-a-fitness-motivator)                                 | 2
-26  | [[StoryGen]]                         | 2
+
+
 27  | [[Working Title "Mayham"]]                              | 6
-28  | [[Dungeon Crawler]]                              | 6
 29  | [[2D-platformer---JS--from-scratch!]]                     | 2
 30  | [[Joseph's Proposal Example]]                     | 1
 
