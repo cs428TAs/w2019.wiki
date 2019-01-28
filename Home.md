@@ -20,9 +20,9 @@ This wiki hosts our Kickstarters. Below are the links to each project's Github p
 9   | [[Unity Game: Early Bird]] | 5
 10  | [[Unreal FPS]]                                    | 4
 11  | [[Compa Chaos 2]]                                 | 7
-12  | [[Orderly]] | 3
+12  | [[Orderly]] | 4
 13  | [[Street Brawler]]                                | 4
-14  | [[RelativeFinder Rewrite]]                        | 3
+14  | [[RelativeFinder Rewrite]]                        | 4
 
 ## Proposed Projects
 
