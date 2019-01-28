@@ -27,6 +27,7 @@ This wiki hosts our Kickstarters. Below are the links to each project's Github p
 12  | [[Orderly]] | 4
 13  | [[Street Brawler]]                                | 4
 14  | [[RelativeFinder Rewrite]]                        | 4
+15  | [StoryGen] (https://github.com/cs428TAs/w2019/wiki/StoryGen) | 3
 
 ## Proposed Projects
 
