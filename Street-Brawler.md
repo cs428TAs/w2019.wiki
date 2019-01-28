@@ -26,3 +26,5 @@ The following may be added, depending on the completion of Key Features:
 * Fighting Character AI difficulty setting
 * Improved sound effects, music, and UI
 * Complex gamepad commands for additional moves
+* Unlockable Characters
+* Platform fighting mode
