@@ -38,7 +38,6 @@ Game/Player Data
 ## Team Members
 - Joseph Newman
 - Derik Jensen
-- Jeff Tingey
 - Emmett Turley
 - Jason McAllister
 - David Owen
