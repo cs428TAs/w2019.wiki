@@ -2,6 +2,10 @@ Two years ago for a gamejam, a friend and I made a 2D top-down game called [Comp
 
 Of course, we'd want to restart from scratch, since the original code is very messy and we haven't touched it for two years.
 
+## Org Chart
+![](https://drive.google.com/open?id=12skQScAvUODPR9foK0L5NkwFUFhpUNGD)
+
+
 ## Technology
 [Löve2D](https://love2d.org/) - a Lua game framework (use version 11.2)  
 [Tiled Map Editor](https://www.mapeditor.org) - A very useful program that will help us design, implement, and export levels to be used in-game.
