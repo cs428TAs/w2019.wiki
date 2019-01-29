@@ -19,3 +19,4 @@
 * Eric Fletcher
 
 ## Group Roles
+* Joseph Koetting - Chief Architect
