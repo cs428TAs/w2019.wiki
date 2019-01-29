@@ -17,6 +17,3 @@
 * Aaron McArthur
 * Jacob Seely
 * Eric Fletcher
-
-## Group Roles
-* Joseph Koetting - Chief Architect
