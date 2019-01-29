@@ -1,3 +1,7 @@
+## Deliverables
+Organization : https://github.com/cs428TAs/w2019/wiki/Organization-Chart-and-Role-Requirements
+
+
 ## Description
 * Fun 2D platformer.
 * Basic character animations
