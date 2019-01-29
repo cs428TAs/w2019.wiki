@@ -1,5 +1,5 @@
 ## Deliverables
-Organization : https://github.com/cs428TAs/w2019/wiki/Organization-Chart-and-Role-Requirements
+1. Organization = "https://github.com/cs428TAs/w2019/wiki/Organization-Chart-and-Role-Requirements"
 
 
 ## Description
