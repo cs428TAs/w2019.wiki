@@ -29,4 +29,7 @@ The following may be added, depending on the completion of Key Features:
 * Unlockable Characters
 * Platform fighting mode
 
-Organization Chart: https://docs.google.com/drawings/d/1I_WdyCcOLPZgqXoCyBsfPlZS3oVM65R3Vhuj6KN9Kqw/edit?usp=sharing
+
+## Deliverables
+Organization Chart 
+https://docs.google.com/drawings/d/1I_WdyCcOLPZgqXoCyBsfPlZS3oVM65R3Vhuj6KN9Kqw/edit?usp=sharing
