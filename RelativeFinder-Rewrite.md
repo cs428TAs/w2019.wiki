@@ -27,8 +27,8 @@ The RelativeFinder Rewrite website is divided into five subsections. The Managem
 
 Chief Architect (Chris):
 * Final decision on code changes
-* Supervising and assisting other developers
-* Ensuring organization-wide understanding of the project
+* Supervise and assisting other developers
+* Ensure organization-wide understanding of the project
 
 Project Manager (Ryan):
 * Assist in the definition of project scope and objectives
@@ -39,8 +39,8 @@ Project Manager (Ryan):
 
 Public Relations (PR) (Ryan):
 * Answer the support emails from users
-* Maintaining and updating information on the organisation's website and social media sites
-* Preparing and supervising the production of publicity brochures, handouts, and direct mail leaflet 
+* Maintain and updating information on the organisation's website and social media sites
+* Prepare and supervising the production of publicity brochures, handouts, and direct mail leaflet 
 * Consult with the project manager and chief architect to implement features that users would like to see
 
 Front-end lead/UX/UI (Andrew):
@@ -49,14 +49,14 @@ Front-end lead/UX/UI (Andrew):
 * Show data in a visually pleasing manner that makes sense to users
 
 Quality Assurance (QA) (Nicole):
-* Testing/finding bugs
-* Documenting found issues
-* Reviewing working product and making suggestions
-* Helping front-end and UX/UI where needed
+* Test/find bugs
+* Document found issues
+* Review working product and making suggestions
+* Help front-end and UX/UI where needed
 * Ensure good code quality
 
 Database Whisperer (DBW) (David):
-* Optimization of backend
+* Optimize the backend response speed
 * Increase backend security
 * Work on backend in general
 
