@@ -18,5 +18,48 @@ Relative Finder is a website that allows users to see their relationships with f
 
 ### Deliverable 2
 ***
-Link: https://drive.google.com/file/d/10JKJoC9IMHcXj1baCjExkjvKtguz5U88/view?usp=sharing
+Org Chart: https://drive.google.com/file/d/10JKJoC9IMHcXj1baCjExkjvKtguz5U88/view?usp=sharing
+
+Role Descriptions
+***
+
+The RelativeFinder Rewrite website is divided into five subsections. The Management team includes the Chief Architect (Chris) and Project Manager (Ryan). The PR team (Ryan) is responsible for assuring the quality of our brand and to report on costumer satisfaction of the product. The Quality Assurance team (Nicole) is responsible for assuring the quality of our user experience. The Front End team (Andrew) is responsible for designing and implementing new features. The Back End team (David) is responsible for ensuring secure and efficient transactions between the back end and database.
+
+
+
+Chief Architect (Chris):
+* Final decision on code changes
+* Supervising and assisting other developers
+* Ensuring organization-wide understanding of the project
+
+Project Manager (Ryan):
+* Assist in the definition of project scope and objectives
+* Manage changes to the project scope and project schedule using appropriate verification techniques
+* Perform other related duties as assigned
+* Track project performance, specifically to analyze the successful completion of short and long-term goals
+* Measure project performance using appropriate tools and techniques
+
+Public Relations (PR) (Ryan):
+* Answer the support emails from users
+* Maintaining and updating information on the organisation's website and social media sites
+* preparing and supervising the production of publicity brochures, handouts, and direct mail leaflet 
+* Consult with the project manager and chief architect to implement features that users would like to see
+
+Front-end lead/UX/UI (Andrew):
+* Help develop a responsive/mobile version of the site
+* Ensure consistent design across pages
+* Show data in a visually pleasing manner that makes sense to users
+
+Quality Assurance (QA) (Nicole):
+* Testing/finding bugs
+* Documenting found issues
+* Reviewing working product and making suggestions
+* Helping front-end and UX/UI where needed
+* Ensure good code quality
+
+Database Whisperer (DBW) (David):
+* Optimization of backend
+* Increase backend security
+* Work on backend in general
+
 
