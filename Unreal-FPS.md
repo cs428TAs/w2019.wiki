@@ -5,6 +5,9 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 ### Chief Architect (Mason Coram)
 ### Quality Assurance Engineer (Matthew Martindale)
 ### Level Designer (Torstein Collett)
+* Responsible for designing multiple levels
+* Reports to the Project manager and the Chief Architect
+* 
 ## Required Tasks
 * Designing Menus, Options, Title Screen, etc.
 * Level Design (Torstein Collett)
