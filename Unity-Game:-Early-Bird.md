@@ -1,5 +1,5 @@
 # Deliverables - Feb 3
-* [Org chart](https://drive.google.com/file/d/14b2Xi524KaXhsFJV7cROR7cwxf4-toKd/view?usp=sharing)
+* [Org chart](https://drive.google.com/file/d/1uEWFXkXnKA46m0h4lGr7I1y-r1yaZ_M2/view?usp=sharing)
 * [Role document](https://docs.google.com/document/d/1TnlW8vMUUF-nMuqpYybikkYnjcAS45CZKeTXcc9MXZM/edit?usp=sharing)
 * [Status report #1](https://docs.google.com/spreadsheets/d/1MjR2hg23ThDgjBccisxgCuYjOGXa630ktQRo0iSDVSY/edit?usp=sharing)
 
