@@ -4,7 +4,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 ### Project Manager (Tyler Bayer)
 ### Chief Architect (Mason Coram)
 ### Quality Assurance Engineer (Matthew Martindale)
-### Landscape Architect (Torstein Collett)
+### Level Designer (Torstein Collett)
 ## Required Tasks
 * Designing Menus, Options, Title Screen, etc.
 * Level Design (Torstein Collett)
