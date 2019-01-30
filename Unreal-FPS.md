@@ -1,6 +1,10 @@
 ## Description
 A simple online First-Person Shooter made with Unreal Engine. Designed to be fast-paced, can include game modes such as Deathmatch, Capture Point, Arena, etc. The goal is to keep the idea simple enough to finish within a semester.
-
+## Team Organization 
+### Chief Architect (Mason Coram)
+### Project Manager (Tyler Bayer)
+### Quality Assurance Engineer (Matthew Martindale)
+### Landscape Architect (Torstein Collett)
 ## Required Tasks
 * Designing Menus, Options, Title Screen, etc.
 * Level Design (Torstein Collett)
