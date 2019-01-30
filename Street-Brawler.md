@@ -28,3 +28,5 @@ The following may be added, depending on the completion of Key Features:
 * Complex gamepad commands for additional moves
 * Unlockable Characters
 * Platform fighting mode
+
+Organization Chart: https://docs.google.com/drawings/d/1I_WdyCcOLPZgqXoCyBsfPlZS3oVM65R3Vhuj6KN9Kqw/edit?usp=sharing
