@@ -40,7 +40,7 @@ Project Manager (Ryan):
 Public Relations (PR) (Ryan):
 * Answer the support emails from users
 * Maintaining and updating information on the organisation's website and social media sites
-* preparing and supervising the production of publicity brochures, handouts, and direct mail leaflet 
+* Preparing and supervising the production of publicity brochures, handouts, and direct mail leaflet 
 * Consult with the project manager and chief architect to implement features that users would like to see
 
 Front-end lead/UX/UI (Andrew):
