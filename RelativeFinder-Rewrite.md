@@ -16,3 +16,7 @@ Relative Finder is a website that allows users to see their relationships with f
 * Ryan Mortensen
 * Nicole Gottfredson
 
+### Deliverable 2
+***
+Link: https://drive.google.com/file/d/10JKJoC9IMHcXj1baCjExkjvKtguz5U88/view?usp=sharing
+
