@@ -49,9 +49,9 @@ Front-end lead/UX/UI (Andrew):
 * Show data in a visually pleasing manner that makes sense to users
 
 Quality Assurance (QA) (Nicole):
-* Test/find bugs
+* Test and find bugs
 * Document found issues
-* Review working product and making suggestions
+* Review working product and make suggestions
 * Help front-end and UX/UI where needed
 * Ensure good code quality
 
