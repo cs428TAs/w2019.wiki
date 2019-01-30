@@ -7,7 +7,7 @@ A simple online First-Person Shooter made with Unreal Engine. Designed to be fas
 ### Level Designer (Torstein Collett)
 * Responsible for designing multiple levels
 * Reports to the Project manager and the Chief Architect
-* 
+* Make sure user interaction with the game works smoothly
 ## Required Tasks
 * Designing Menus, Options, Title Screen, etc.
 * Level Design (Torstein Collett)
