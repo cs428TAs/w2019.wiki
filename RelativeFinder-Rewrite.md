@@ -23,7 +23,7 @@ Org Chart: https://drive.google.com/file/d/10JKJoC9IMHcXj1baCjExkjvKtguz5U88/vie
 #### Role Descriptions
 
 
-The RelativeFinder Rewrite website is divided into five subsections. The Management team includes the Chief Architect (Chris) and Project Manager (Ryan). The PR team (Ryan) is responsible for assuring the quality of our brand and to report on costumer satisfaction of the product. The Quality Assurance team (Nicole) is responsible for assuring the quality of our user experience. The Front End team (Andrew) is responsible for designing and implementing new features. The Back End team (David) is responsible for ensuring secure and efficient transactions between the back end and database.
+The RelativeFinder Rewrite website is divided into five subsections. The Management team includes the Chief Architect (Chris) and Project Manager (Ryan). The PR team (Ryan) is responsible for assuring the quality of our brand and to report on customer satisfaction of the product. The Quality Assurance team (Nicole) is responsible for assuring the quality of our user experience. The Front End team (Andrew) is responsible for designing and implementing new features. The Back End team (David) is responsible for ensuring secure and efficient transactions between the back end and database.
 
 Chief Architect (Chris):
 * Final decision on code changes
