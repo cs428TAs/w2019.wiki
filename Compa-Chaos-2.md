@@ -5,6 +5,21 @@ Of course, we'd want to restart from scratch, since the original code is very me
 ## Org Chart
 ![](http://bit.ly/2B9DX3n)
 
+**Project Manager**
+The Project Manager’s role is to manage the temporal organization of the team. This means handling issue/task assignment, organizing issues into specific categories, figuring out when to hold meetings and defining the goals of those meetings, setting up and scheduling milestones, writing weekly team reports, and retrieving any necessary resources and assets. He can assist wherever necessary as well.
+
+**Chief Architect (God of Plant)**
+The Chief Architect’s job is to ensure that code adheres to a coding standard and that code fits in with the other components of the project. He approves changes to the architecture and ensures the integrity of the codebase. He will assist in engineering the code, and with the project manager, will ensure that the vision we have for Compa Chaos 2 will be achieved.
+
+**Graphics Guru**
+The Graphics Guru’s primary task is to implement the graphical components of Compa Chaos 2, from the rendering pipeline to the user interface.
+
+**Vice Emperor of QA**
+The Vice Emperor of QA does his best to break the game so that whoever is responsible for the component can repair it. As with all other roles, he may assist developing the codebase wherever necessary.
+
+**Engineering Wizards**
+The backend engineers help resolve issues with game logic, working on algorithms as needed, implementing the architecture, helping develop AI behavior, and the other crucial components of the game.
+
 ## Technology
 [Löve2D](https://love2d.org/) - a Lua game framework (use version 11.2)  
 [Tiled Map Editor](https://www.mapeditor.org) - A very useful program that will help us design, implement, and export levels to be used in-game.
