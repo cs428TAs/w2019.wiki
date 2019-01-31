@@ -1,5 +1,4 @@
-* Syntax Definition
-  - ~[syntax]~ :: [definition]
+* Syntax Definitions
   - ~;~ :: Denotes a comment, it will ignore the rest of the line after the '~;~'
   - ~[text]~ :: A token definition, the following lines after it
                 define its possible phrases. Every time the definition
@@ -15,12 +14,11 @@
                  it finds one.
   - ~<text>~ :: A token, it will be replaced by a random phrase pulled
                 from its definition.
-  -  :: 
+  - =~text= :: A label, applied to the phrase that follows. This can
+               be used tag and organize phrases and, most importantly,
+               direct the path of story generation when coupled with
+               label constraint lists.
 
-;
-; ~text
-; A label, applied to the phrase that follows. This can be used tag and organize phrases and, most importantly,
-; direct the path of story generation when coupled with label constraint lists.
 ;
 ; %value
 ; A phrase chance tag. It sets a phrase's chance of being chosen to the given value (which can be a decimal).
