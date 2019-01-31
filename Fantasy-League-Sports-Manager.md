@@ -16,6 +16,16 @@ The most involved portion of this project will be writing the algorithms that wi
 - Conceptual Algorithms
 - Implementation of Algorithms
 
+# Roles
+- Project Manager - Madeline Brown
+- Chief Architect - Alexander Gillie
+- Head of UX/UI - Emily Morrow
+- Front End Developer - Austin Tebbs
+- Head of Infrastructure - Arturo Macias
+- Back End Developer - Lindsey Steinhorst
+- Algorithm Designer - Benjamin Alexander
+- External API Manager - Parker Bronson
+
 # Technologies
 - Swift/iOS front end
 - Java backend
