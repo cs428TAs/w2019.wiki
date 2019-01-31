@@ -6,10 +6,7 @@ It can be used for many applications: creation of D&D characters,
 assist with character or setting creation for story writers, and even
 meta-programming.
 
-# Technology
-* python
-
-# Team
-* Ben Kingsley
-* Joel Stoker
-* Wilson Fearn
+  - [[https:StoryGen-Organization-Chart-and-Role-Requirements][Org
+    Chart and Role Requirements]]
+  - Architecture
+  - 
