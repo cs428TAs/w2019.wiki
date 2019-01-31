@@ -9,15 +9,6 @@ The most involved portion of this project will be writing the algorithms that wi
 
 # [Repository Link](https://github.com/benlewisalex/FantasyLeagueManager)
 
-# Subsystems
-- Database
-- UI
-- Yahoo API
-- Hosting/Infrastructure
-- External Data Sources
-- Conceptual Algorithms
-- Implementation of Algorithms
-
 # [Org Chart](https://www.lucidchart.com/publicSegments/view/53353d14-26bb-4e58-a3b4-722017016e25)
 
 # Roles
@@ -48,6 +39,15 @@ The most involved portion of this project will be writing the algorithms that wi
   * Interface with external API sources to provide parameters to algorithms
 
 - **External API Manager - Parker Bronson**
+
+# Subsystems
+- Database
+- UI
+- Yahoo API
+- Hosting/Infrastructure
+- External Data Sources
+- Conceptual Algorithms
+- Implementation of Algorithms
 
 # Technologies
 - Swift/iOS front end
