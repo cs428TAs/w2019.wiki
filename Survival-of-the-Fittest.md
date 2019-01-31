@@ -60,8 +60,8 @@ The Shape Shaman is the UX/UI designer
 * Balance changes (abilities, passives, weather, etc.)
 * Controls
 
-## Code Chimp(Alan Ames)
-The Code Chimp is a generic developer.
+## Code Caster(Alan Ames)
+The Code Caster is a generic developer.
 ### Responsibilities
 * Implement everything
 * Try to find something to work on
