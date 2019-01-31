@@ -5,6 +5,12 @@ with a valid word from that token's expansion list.
 It can be used for many applications: creation of D&D characters,
 assist with character or setting creation for story writers, and even
 meta-programming.
+* Team
+  - Ben
+  - Joel
+  - Wilson
+
+* Wiki
 
   - [[https:StoryGen-Organization-Chart-and-Role-Requirements][Org
     Chart and Role Requirements]]
