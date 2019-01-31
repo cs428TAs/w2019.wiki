@@ -25,6 +25,9 @@ The most involved portion of this project will be writing the algorithms that wi
 - **Chief Architect - Alexander Gillie**
 
 - **Head of UX/UI - Emily Morrow**
+  * Evaluate user requirements, in collaboration with product managers and engineers
+  * Illustrate design ideas using wireframes 
+  * Conduct user studies to determine if changes need to be made to the user interface
 
 - **Front end Developer - Austin Tebbs**
 
