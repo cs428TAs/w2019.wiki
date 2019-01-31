@@ -4,17 +4,19 @@
   - ~[text]~ :: A token definition, the following lines after it
                 define its possible phrases. Every time the definition
                 is polled, it will return a different random result.
+  - ~![text]~ :: A static token definition. Every occurance of this
+                 token will contain the same phrase and the same
+                 expansion of that phrase, as opposed to a random one
+                 each time. Keep in mind that due to the nature of
+                 static definitions, if a static token self-references
+                 in any of its phrase expansions anywhere, it will
+                 result in an infinite loop. The generator will try to
+                 detect static token loops beforehand and error out if
+                 it finds one.
+  - ~<text>~ :: A token, it will be replaced by a random phrase pulled
+                from its definition.
+  -  :: 
 
-
-; ![text]
-; A static token definition. Every occurance of this token will contain the
-; same phrase and the same expansion of that phrase, as opposed to a random one each time.
-; Keep in mind that due to the nature of static definitions, if a static token self-references
-; in any of its phrase expansions anywhere, it will result in an infinite loop. The generator
-; will try to detect static token loops beforehand and error out if it finds one.
-;
-; <text>
-; A token, it will be replaced by a random phrase pulled from its definition.
 ;
 ; ~text
 ; A label, applied to the phrase that follows. This can be used tag and organize phrases and, most importantly,
