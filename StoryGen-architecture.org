@@ -1,10 +1,11 @@
-~;~ Denotes a comment, it will ignore the rest of the line after the '~;~'
+* Syntax Definition
+  - ~[syntax]~ :: [definition]
+  - ~;~ :: Denotes a comment, it will ignore the rest of the line after the '~;~'
+  - ~[text]~ :: A token definition, the following lines after it
+                define its possible phrases. Every time the definition
+                is polled, it will return a different random result.
 
-;
-; [text]
-; A token definition, the following lines after it define its possible phrases.
-; Every time the definition is polled, it will return a different random result.
-;
+
 ; ![text]
 ; A static token definition. Every occurance of this token will contain the
 ; same phrase and the same expansion of that phrase, as opposed to a random one each time.
