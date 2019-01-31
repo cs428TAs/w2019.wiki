@@ -9,6 +9,8 @@ We will be making the game in Python using Pygame.
 
 # Roles
 
+![Org Chart](https://students.cs.byu.edu/~tcnied/SurvivalOrgChart.png)
+
 Above is the diagram of roles. The Project Manager and Chief Architect plan out the project. The two Developers will implement the plan. The Developers will then take the implemented design to the QA and UX/UI Designer for Feedback on their implementations. Below are the specifics of each role.
 
 ## Digital Despot (Thomas Niedfeldt)
