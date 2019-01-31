@@ -26,3 +26,5 @@
 * Front End (Joel)
   - Make webpage for interaction
 * Back End (Wilson, Ben)
+  - Make python based token expander
+  - Implement template language
