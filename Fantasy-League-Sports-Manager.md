@@ -22,6 +22,9 @@ The most involved portion of this project will be writing the algorithms that wi
 - Head of UX/UI - Emily Morrow
 - Front End Developer - Austin Tebbs
 - Head of Infrastructure - Arturo Macias
+  * Deploy AWS services needed to Host Application
+  * Set up Database Tables and software need to run Application (node, git, etc.)
+  * Maintain DB and Api services that access Database.
 - Back End Developer - Lindsey Steinhorst
 - Algorithm Designer - Benjamin Alexander
 - External API Manager - Parker Bronson
