@@ -40,7 +40,7 @@
   - ~{text1 text2 text3}~ :: A label constraint list. This list should
        be placed after a token definition declaration and is added to
        that token definition (it can be placed on the same line as the
-       definition after the closing ']' or on subsequent
+       definition after the closing '~]~' or on subsequent
        lines). Multiple constraint lists can be added to the same
        token. During normal generation, one label will be randomly
        'chosen' from each constraint list and the labels in that list
@@ -50,20 +50,20 @@
        the chosen phrase expansion will inherit the blacklist,
        proliferating this effect to all children of this token.
 
-  - ~{!}~ :: The '!' symbol placed in a lable list (regardless of
+  - ~{!}~ :: The '~!~' symbol placed in a lable list (regardless of
            whether other labels are present) deletes the label
            constraints associated with this token. Used in the case of
            recursion or other token expansion where you may want to
            ignore the label constraints.
 
   - ~<test : label1 label2>~ :: A token with pre-defined constraint
-       list selections. If any of the labels presented after the ':'
+       list selections. If any of the labels presented after the '~:~'
        are in any constraint lists associated with the token
        definition, those labels will be chosen 100% of the time
        instead of a label out of the constraint list being chosen
-       randomly. This can help if you want a <character> token to be
+       randomly. This can help if you want a ~<character>~ token to be
        randomly male or female most of the time, but in a specific
-       instance you can force it to be male with <character : male>
+       instance you can force it to be male with ~<character : male>~
        (assuming you've labeled your phrases and built a constraint
        list accordingly).
 
@@ -95,5 +95,5 @@
            the middle or other bracketed syntaxes
 
   - ~`~ :: An escape character allowing the use of reserved symbols,
-           (such as "/" or "*"), in a normal phrase.
+           (such as "~/~" or "~*~"), in a normal phrase.
 
