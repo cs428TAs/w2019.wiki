@@ -22,7 +22,7 @@
     and keep the project on schedule
   - Meeting Notes
 * Quality Assurance (Wilson)
-  - Testing when group beleieves they have production ready code
+  - Testing when group believes they have production ready code
 * Front End (Joel)
   - Make webpage for interaction
 * Back End (Wilson, Ben)
