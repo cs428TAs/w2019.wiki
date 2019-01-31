@@ -18,26 +18,29 @@
                be used tag and organize phrases and, most importantly,
                direct the path of story generation when coupled with
                label constraint lists.
+  - ~%value~ :: A phrase chance tag. It sets a phrase's chance of
+                being chosen to the given value (which can be a
+                decimal). Any phrases not given a chance tag will
+                automatically be given equal chance with whatever
+                percent chance is left over. In other words, if there
+                are 3 phrases and phrase 1 is given a 20% chance,
+                phrase 2 and phrase 3 split the 80% that is left over,
+                resulting in each having a 40% chance. If phrases
+                given chance tags add up to more than 100% or if all
+                phrases are given chance tags and the chances don't
+                add up to exactly 100%, story generation will give an error.
+  - ~{text1 text2 text3}~ :: A label constraint list. This list should
+       be placed after a token definition declaration and is added to
+       that token definition (it can be placed on the same line as the
+       definition after the closing ']' or on subsequent
+       lines). Multiple constraint lists can be added to the same
+       token. During normal generation, one label will be randomly
+       'chosen' from each constraint list and the labels in that list
+       will be added to a label blacklist. None of the phrases chosen
+       by the token definition can contain any blacklisted labels,
+       i.e., they are excluded. Furthermore, token words contained in
+       the chosen phrase expansion will inherit the blacklist, proliferating this effect to all children of this token.
 
-;
-; %value
-; A phrase chance tag. It sets a phrase's chance of being chosen to the given value (which can be a decimal).
-; Any phrases not given a chance tag will automatically be given equal chance with whatever percent chance is
-; left over. In other words, if there are 3 phrases and phrase 1 is given a 20% chance, phrase 2 and phrase 3
-; split the 80% that is left over, resulting in each having a 40% chance. If phrases given chance tags add up
-; to more than 100% or if all phrases are given chance tags and the chances don't add up to exactly 100%,
-; story generation will give an error.
-;
-; {text1 text2 text3}
-; A label constraint list. This list should be placed after a token definition declaration
-; and is added to that token definition (it can be placed on the same line as the definition
-; after the closing ']' or on subsequent lines). Multiple constraint lists can be added to the same
-; token. During normal generation, one label will be randomly 'chosen' from each constraint list and
-; the labels in that list will be added to a label blacklist. None of the phrases chosen
-; by the token definition can contain any blacklisted labels, i.e., they are excluded.
-; Furthermore, token words contained in the chosen phrase expansion will inherit the blacklist,
-; proliferating this effect to all children of this token.
-;
 ; {!}
 ; The '!' symbol placed in a lable list (regardless of whether other labels are present)
 ; deletes the label constraints associated with this token.
