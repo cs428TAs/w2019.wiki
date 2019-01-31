@@ -1,11 +1,13 @@
-# [Org Chart](https://www.lucidchart.com/publicSegments/view/53353d14-26bb-4e58-a3b4-722017016e25)
-
 # Description
 This will be an application that can interface with a user's Fantasy Sports account and manage all player transactions to maximize a user's chance to score the most points. For the scope of this class, we will focus on a Yahoo Fantasy NBA League, although we hope to create something that we can eventually extend to other Fantasy Sports applications and sports.
 
 Our application will allow the user to indicate the level of aggressiveness with which trades should be considered. It will also probably alert the user before a particular trade is made, so that the user has the option to accept or reject the trade.
 
 The most involved portion of this project will be writing the algorithms that will determine "correct" trade techniques. As such, a large portion of our team will be dedicated towards conceptualizing and implementing those algorithms.
+
+# [Status Reports](https://docs.google.com/spreadsheets/d/1G_-N5x0dHFu2eFPDoAg8Fs-m-tS9T4PK8k9VXMcwyo4/edit?usp=sharing)
+
+# [Org Chart](https://www.lucidchart.com/publicSegments/view/53353d14-26bb-4e58-a3b4-722017016e25)
 
 # Subsystems
 - Database
