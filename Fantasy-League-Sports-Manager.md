@@ -17,30 +17,30 @@ The most involved portion of this project will be writing the algorithms that wi
 - Implementation of Algorithms
 
 # Roles
-- Project Manager - Madeline Brown
+- **Project Manager - Madeline Brown**
   * Plan and define project goals and activity sequence
   * Create schedules and follow up on their success
   * Monitor and report progress
 
-- Chief Architect - Alexander Gillie
+- **Chief Architect - Alexander Gillie**
 
-- Head of UX/UI - Emily Morrow
+- **Head of UX/UI - Emily Morrow**
 
-- Front end Developer - Austin Tebbs
+- **Front end Developer - Austin Tebbs**
 
-- Head of Infrastructure - Arturo Macias
+- **Head of Infrastructure - Arturo Macias**
   * Deploy AWS services needed to Host Application
   * Set up Database Tables and software need to run Application (node, git, etc.)
   * Maintain DB and Api services that access Database.
 
-- Backend Developer - Lindsey Steinhorst
+- **Backend Developer - Lindsey Steinhorst**
 
-- Algorithm Designer - Benjamin Alexander
+- **Algorithm Designer - Benjamin Alexander**
   * Conceptually determine algorithms that will aid in the program's decision making
   * Implement the algorithms in code
   * Interface with external API sources to provide parameters to algorithms
 
-- External API Manager - Parker Bronson
+- **External API Manager - Parker Bronson**
 
 # Technologies
 - Swift/iOS front end
