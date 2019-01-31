@@ -15,7 +15,14 @@
 #+END_SRC
 
 * Chief Architect (Ben)
-
+  - Final word on design decisions
+  - Responsible for creating coherent design across all features
 * Project Manager (Joel)
-
+  - Responsible to work with Chief Architect to prioritize features
+    and keep the project on schedule
+  - Meeting Notes
 * Quality Assurance (Wilson)
+  - Testing when groups beleieve they have production ready code
+* Front End (Joel)
+  - Make webpage for interaction
+* Back End (Wilson, Ben)
