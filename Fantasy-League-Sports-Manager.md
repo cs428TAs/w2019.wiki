@@ -27,6 +27,9 @@ The most involved portion of this project will be writing the algorithms that wi
   * Maintain DB and Api services that access Database.
 - Back End Developer - Lindsey Steinhorst
 - Algorithm Designer - Benjamin Alexander
+  * Conceptually determine proper algorithms that will aid in the program's decision making
+  * Implement the algorithms in code
+  * Interface with external API sources to provide parameters to algorithms
 - External API Manager - Parker Bronson
 
 # Technologies
