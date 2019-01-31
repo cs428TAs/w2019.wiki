@@ -6,7 +6,7 @@
                 define its possible phrases. Every time the definition
                 is polled, it will return a different random result.
 
-  - ~![text]~ :: A static token definition. Every occurance of this
+  - ~![text]~ :: A static token definition. Every occurrance of this
                  token will contain the same phrase and the same
                  expansion of that phrase, as opposed to a random one
                  each time. Keep in mind that due to the nature of
@@ -50,7 +50,7 @@
        the chosen phrase expansion will inherit the blacklist,
        proliferating this effect to all children of this token.
 
-  - ~{!}~ :: The '~!~' symbol placed in a lable list (regardless of
+  - ~{!}~ :: The '~!~' symbol placed in a label list (regardless of
            whether other labels are present) deletes the label
            constraints associated with this token. Used in the case of
            recursion or other token expansion where you may want to
@@ -92,7 +92,7 @@
 
   - ~/~ :: Will continue the current phrase on the next line, in case
            your phrase is huge. It cannot break label prompt lists in
-           the middle or other bracketed syntaxes
+           the middle or other bracketed tokens
 
   - ~`~ :: An escape character allowing the use of reserved symbols,
            (such as "~/~" or "~*~"), in a normal phrase.
