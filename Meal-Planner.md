@@ -23,3 +23,20 @@ Technologies:
 4. Drake Wade
 5. Reid Bundy
 6. Allison Bellows
+
+##Organization chart and positions
+Chief Architect/QA (Reid): 
+* Responsible for the state of master branch on git
+* Final say on design decisions
+* Communicated with program manager and both front end and back end teams
+
+Project Manager & Backend Engineer (Drake):
+* Manage team productivity and set and track deadlines
+* Coordinate team hourly reporting and task management
+* Analyze project progress and assess issues; make plans to resolve any roadblocks
+* Dashingly handsome
+
+UI/UX & Configuration Manager (Noah):
+* Responsible for helping with UI/UX
+* Establish and maintain consistency of a product's performance, functional, and physical attributes with its requirements, design, and operational information
+* Handle communication between the Client front end and Server back end
