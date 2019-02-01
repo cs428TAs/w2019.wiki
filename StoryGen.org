@@ -15,4 +15,4 @@ meta-programming.
   - [[https:StoryGen-Organization-Chart-and-Role-Requirements][Org
     Chart and Role Requirements]]
   - [[https:StoryGen-architecture][Architecture]]
-  - Assigned Work
+  - [[https:StoryGen-Assigned-Work][Assigned Work]]
