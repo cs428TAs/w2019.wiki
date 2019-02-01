@@ -42,4 +42,5 @@ UI/UX & Configuration Manager (Noah):
 * Establish and maintain consistency of a product's performance, functional, and physical attributes with its requirements, design, and operational information
 * Handle communication between the Client front end and Server back end
 
+## Status Report
 https://cs428-w19.slack.com/files/UF5THUN78/FFWE86WNB/2.02_report.xlsx
