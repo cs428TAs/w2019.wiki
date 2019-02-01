@@ -13,21 +13,21 @@ Chief Architect (Joseph Koetting)
 * Communicates directly with each team and with the PM
 
 (Chip Denton)
-*
-*
-*
+* 
+* 
+* 
 
 (Eric Fletcher)
-*
-*
-*
+* 
+* 
+* 
 
 (Jacob Seely)
-*
-*
-*
+* 
+* 
+* 
 
 (Aaron McArthur)
-*
-*
-*
+* 
+* 
+* 
