@@ -26,8 +26,6 @@ Technologies:
 
 ## Organization chart and positions
 
-![](https://www.lucidchart.com/documents/edit/928a6aa7-3b16-46ed-adf0-c59d17a4ab78/0?shared=true&)
-
 Chief Architect/QA (Reid): 
 * Responsible for the state of master branch on git
 * Final say on design decisions
