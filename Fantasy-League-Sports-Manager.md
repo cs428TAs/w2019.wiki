@@ -25,6 +25,9 @@ The most involved portion of this project will be writing the algorithms that wi
   * Conduct user studies to determine if changes need to be made to the user interface
 
 - **Front end Developer - Austin Tebbs**
+  * Collaborate with Head of UX/UI to ensure optimal user experience
+  * Implement UML/diagrams given in Swift.
+  * Determine if reasonable to implement both a web front end and iOS app.
 
 - **Head of Infrastructure - Arturo Macias**
   * Deploy AWS services needed to Host Application
