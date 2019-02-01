@@ -1,3 +1,5 @@
+![Org chart image](https://github.com/jeffting/js-platformer/blob/9080a581d77e0d1a4083111e8020c05fe5044839/Org%20Chart.png)
+
 # Role Descriptions and Responsibilities
 
 **Project Manager and Sound Designer - Enoch Stewart**
