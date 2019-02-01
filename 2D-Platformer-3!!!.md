@@ -16,3 +16,6 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 * Jeff Tingey
 * Michael Rhodes
 * Daniel Bluhm
+
+## Org Chart and Roles
+[Org Chart and Roles](https://github.com/cs428TAs/w2019/wiki/2-d-Platformer-3-Org-Chart-and-Role-Description)
