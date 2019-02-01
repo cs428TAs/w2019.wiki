@@ -1,5 +1,5 @@
 ## Deliverables
-1. Organization = https://github.com/cs428TAs/w2019/wiki/Organization-Chart-and-Role-Requirements
+1. Organization = https://github.com/cs428TAs/w2019/wiki/2D-Plat.-2-Organization-Chart-and-Role-Requirements
 
 
 ## Description
