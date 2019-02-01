@@ -26,6 +26,8 @@ Technologies:
 
 ## Organization chart and positions
 
+![](https://i.imgur.com/B3NxmHb.png)
+
 Chief Architect/QA (Reid): 
 * Responsible for the state of master branch on git
 * Final say on design decisions
@@ -41,6 +43,12 @@ UI/UX & Configuration Manager (Noah):
 * Responsible for helping with UI/UX
 * Establish and maintain consistency of a product's performance, functional, and physical attributes with its requirements, design, and operational information
 * Handle communication between the Client front end and Server back end
+
+Backend Engineer 3 (Allison)
+* Build and maintain Java server code, help design back-end systems for optimal performance
+* Manage API setup (Mongo, Wal-Mart API)
+* Build dev-ops systems to optimize deployment and testing
+* Survive off of the dew from a single gingko leaf and the energy of the universe
 
 ## Status Report
 https://cs428-w19.slack.com/files/UF5THUN78/FFWE86WNB/2.02_report.xlsx
