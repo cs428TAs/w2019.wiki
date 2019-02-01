@@ -39,6 +39,9 @@ The most involved portion of this project will be writing the algorithms that wi
   * Interface with external API sources to provide parameters to algorithms
 
 - **External API Manager - Parker Bronson**
+  * Implement facade to interface with external api's.
+  * Research Yahoo, ESPN, and other api capabilities.
+  * Develop decision-making algorithms depending on api's.
 
 # Subsystems
 - Database
