@@ -24,7 +24,8 @@ Technologies:
 5. Reid Bundy
 6. Allison Bellows
 
-##Organization chart and positions
+## Organization chart and positions
+
 Chief Architect/QA (Reid): 
 * Responsible for the state of master branch on git
 * Final say on design decisions
