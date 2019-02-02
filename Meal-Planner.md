@@ -50,5 +50,9 @@ Backend Engineer 3 (Allison)
 * Build dev-ops systems to optimize deployment and testing
 * Survive off of the dew from a single gingko leaf and the energy of the universe
 
+Backend 1 (Gaven)
+* Server-side upgrades
+* Database guru
+
 ## Status Report
 https://cs428-w19.slack.com/files/UF5THUN78/FFWE86WNB/2.02_report.xlsx
