@@ -24,4 +24,4 @@ Additional functionality would include messaging within the app so buyers and se
 * Tel Dyre (Database Specialist)
 * Cyrus Gatrell (QA)
 
-![](https://drive.google.com/open?id=1Xi9uZHnkvdgshXGz757MjYpg7ZtFGDdT)
+![please](https://drive.google.com/open?id=1Xi9uZHnkvdgshXGz757MjYpg7ZtFGDdT)
