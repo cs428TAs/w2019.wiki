@@ -2,7 +2,7 @@
 1. [Org Chart & Roles](https://github.com/cs428TAs/w2019/wiki/2D-Plat.-2-Organization-Chart-and-Role-Requirements)
 
 ### Status Reports
-1. Status Report 1 - https://docs.google.com/spreadsheets/d/1zgDfuEuKzqu0ImKi__9xF0gmC3jfMV8ZpXVZAaNSLTA/edit?usp=sharing
+1. [Status Report 1](https://docs.google.com/spreadsheets/d/1zgDfuEuKzqu0ImKi__9xF0gmC3jfMV8ZpXVZAaNSLTA/edit?usp=sharing)
 
 ## Description
 * Fun 2D platformer.
