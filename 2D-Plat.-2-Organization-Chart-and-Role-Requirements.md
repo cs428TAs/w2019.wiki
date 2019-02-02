@@ -12,10 +12,10 @@ Chief Architect (Joseph Koetting)
 * Responsible for creating coherent design across all features
 * Communicates directly with each team and with the PM
 
-(Chip Denton)
-* 
-* 
-* 
+Asset Manager (Chip Denton)
+* Responsible for making/finding all assets needed for the game (bgm, sprites, etc.)
+* Also helps team make decisions and helps work on any code that is falling behind
+* Communicates w/ everyone to make sure we have what they need and want. Will get final ok from Chief Architect on all assets.
 
 (Eric Fletcher)
 * 
