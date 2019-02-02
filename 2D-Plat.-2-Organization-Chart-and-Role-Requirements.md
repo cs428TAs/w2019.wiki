@@ -1,7 +1,6 @@
 view this page to get an idea of what we are looking for:
 https://github.com/lily514/book-app-428/wiki/Organization-Chart-and-Role-Requirements
 
-
 [Org Chart](https://www.lucidchart.com/documents/view/89dd1f91-7479-4841-a9a9-8296ce020a55/0)
 
 Project Manager/QA (Taylor Nelson):
@@ -29,7 +28,7 @@ World Builder (Jacob Seely)
 * 
 * 
 
-(Aaron McArthur)
-* 
-* 
-* 
+Developer (Aaron McArthur)
+* Responsible for the physics behind the world
+* Manages collisions between objects
+* Works on any other backend development
