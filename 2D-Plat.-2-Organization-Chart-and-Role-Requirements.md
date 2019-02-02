@@ -10,9 +10,9 @@ Project Manager/QA (Taylor Nelson):
 * Also responsible for Quality Assurance Testing when groups believe they have production ready code
 
 Chief Architect (Joseph Koetting)
-* Final word on design decisions
-* Responsible for creating coherent design across all features
-* Communicates directly with each team and with the PM
+* Final word on all design decisions
+* Responsible for making code uniform throughout the project
+* Communicates directly with all team members and solves problems with PM
 
 Asset Manager (Chip Denton)
 * Responsible for making/finding all assets needed for the game (bgm, sprites, etc.)
