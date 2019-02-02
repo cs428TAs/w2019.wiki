@@ -14,7 +14,7 @@ In charge of overseeing the programming. Has the master vision of how all the pi
 
 ## Game Designer
 
-In charge of the theme of the game. Determines the gameplay elements and balance, such as "how a match will go" and "how should the characters interact".
+In charge of the theme of the game. Determines the gameplay elements and balance, such as "how a match will go" and "how should the characters interact". The overall "gatekeeper" authority on whether or not something will work in the game.
 
 ## Master of Art, Animation, and Sound
 
