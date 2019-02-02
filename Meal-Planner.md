@@ -54,5 +54,10 @@ Backend 1 (Gaven)
 * Server-side upgrades
 * Database guru
 
+Front-end Engineer (Kara)
+* Design and implement the UI/UX
+* Create and maintain the View and Presenter classes
+* Coordinate with Configuration Manager to integrate front-end and back-end functionality
+
 ## Status Report
 https://cs428-w19.slack.com/files/UF5THUN78/FFWE86WNB/2.02_report.xlsx
