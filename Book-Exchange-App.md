@@ -23,5 +23,3 @@ Additional functionality would include messaging within the app so buyers and se
 * Devon Howard (Server Designer)
 * Tel Dyre (Database Specialist)
 * Cyrus Gatrell (QA)
-
-![Organization Chart](https://gitlab.com/cs428-2019/book-exchange-app/raw/master/team/organization-chart.png)
