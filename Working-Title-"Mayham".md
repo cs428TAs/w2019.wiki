@@ -19,3 +19,7 @@ For a theme, we are developing the idea of "sci-fi barn animals". The apocalypse
 - Jordan Alton
 - Carter McBride
 - Ezra Clark
+
+# Status Reports
+
+1. [Jan  26 - Feb 1](https://docs.google.com/spreadsheets/d/1FxDvE7zFn4_H5iCDoJxh0rrYDWnv9K995UdsLRWJ1mE/edit#gid=1917584641)
