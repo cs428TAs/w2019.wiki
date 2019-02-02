@@ -9,7 +9,10 @@ For a theme, we are developing the idea of "sci-fi barn animals". The apocalypse
 - [Godot Game Engine](https://godotengine.org/)
 - [Clip Studio Paint](https://www.clipstudio.net/en)
 
-# [Repository Link](https://github.com/mayham-games/mayham)
+# [Links]
+
+- [Repository](https://github.com/mayham-games/mayham)
+- [Organizational Structure](https://github.com/cs428TAs/w2019/wiki/Mayham-Organization)
 
 # Team Members
 
