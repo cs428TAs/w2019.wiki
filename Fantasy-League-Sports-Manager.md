@@ -18,6 +18,9 @@ The most involved portion of this project will be writing the algorithms that wi
   * Monitor and report progress
 
 - **Chief Architect - Alexander Gillie**
+  * Lead decision making process in overall project architecture
+  * Divide overall architecture into subsystems with different teams assigned to each
+  * Ensure that each team is following the architecture plans as outlined
 
 - **Head of UX/UI - Emily Morrow**
   * Evaluate user requirements, in collaboration with product managers and engineers
@@ -35,6 +38,9 @@ The most involved portion of this project will be writing the algorithms that wi
   * Maintain DB and Api services that access Database.
 
 - **Backend Developer - Lindsey Steinhorst**
+  * Develop backend code to allow for communication between UI and our databases
+  * Assist in implementation of algorithms
+  * Assist in implementation of database communication methods
 
 - **Algorithm Designer - Benjamin Alexander**
   * Conceptually determine algorithms that will aid in the program's decision making
