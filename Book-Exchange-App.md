@@ -16,10 +16,10 @@ Additional functionality would include messaging within the app so buyers and se
 # Team Members
 > A list of all team members.
 
-* Jake Tyler
-* Eden Knudson
-* Tel Dyre
-* Mitchell Foote
-* Cyrus Gatrell
-* Devon Howard
-* Claire Gammon
+* Jake Tyler (Project Manager)
+* Mitchell Foote (Chief Architect)
+* Eden Knudson (UX Designer)
+* Claire Gammon (Model Specialist)
+* Devon Howard (Server Designer)
+* Tel Dyre (Database Specialist)
+* Cyrus Gatrell (QA)
