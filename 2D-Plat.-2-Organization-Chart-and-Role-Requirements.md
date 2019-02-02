@@ -18,15 +18,15 @@ Asset Manager (Chip Denton)
 * Also helps team make decisions and helps work on any code that is falling behind
 * Communicates w/ everyone to make sure we have what they need and want. Will get final ok from Chief Architect on all assets.
 
-Character Building (Eric Fletcher)
+Character Builder (Eric Fletcher)
 * Responsible for coding actions that the character does
 * Jumping mechanics, attacking, walking, running, etc
 * Fluid animation changes between character interactions
 
 World Builder (Jacob Seely)
-* 1
-* 2
-* 3
+* Designs overall world/level layouts, structure, and mechanics
+* Handles movements/changes in world (including obstacles and non-player characters)
+* Works with both Character Builder/Developer to handle interactions between world and character
 
 Developer (Aaron McArthur)
 * Manages collisions between objects
