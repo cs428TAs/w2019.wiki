@@ -1,6 +1,8 @@
 ## Deliverables
-1. Organization = https://github.com/cs428TAs/w2019/wiki/2D-Plat.-2-Organization-Chart-and-Role-Requirements
+1. [Org Chart & Roles](https://github.com/cs428TAs/w2019/wiki/2D-Plat.-2-Organization-Chart-and-Role-Requirements)
 
+### Status Reports
+1. Status Report 1
 
 ## Description
 * Fun 2D platformer.
