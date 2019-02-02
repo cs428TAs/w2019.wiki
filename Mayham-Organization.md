@@ -6,7 +6,7 @@
 
 ## Project Manager
 
-In charge of administrating the project. Determines what tasks need to be done that week and makes sure the project is on schedule.
+In charge of administrating the project. Determines what tasks need to be done that week and makes sure the project is on schedule, including cutting features if necessary.
 
 ## Chief Architect
 
