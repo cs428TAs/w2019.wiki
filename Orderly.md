@@ -42,3 +42,6 @@ there’s enough coverage, and the logic is being tested correctly.
 three. We will each discuss and partition out the project as necessary in order to complete it on
 time. As fellow brogrammers, we will be available to chat and discuss any obstacles we have in
 order to further the project as a whole. 
+
+## Latest Status Report
+https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428
