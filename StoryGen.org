@@ -16,3 +16,4 @@ meta-programming.
     Chart and Role Requirements]]
   - [[https:StoryGen-architecture][Architecture]]
   - [[https:StoryGen-Assigned-Work][Assigned Work]]
+  - [[https:StoryGen-Status-Reports][Status Reports]]
