@@ -23,3 +23,11 @@ Additional functionality would include messaging within the app so buyers and se
 * Devon Howard (Server Designer)
 * Tel Dyre (Database Specialist)
 * Cyrus Gatrell (QA)
+
+# Week 1
+
+### Weekly Report
+https://drive.google.com/file/d/1mqFtmABkGA6EBLxwPbPvF7UnMRW2lnFF/view?usp=sharing
+
+### Organization Chart
+https://drive.google.com/file/d/1Xi9uZHnkvdgshXGz757MjYpg7ZtFGDdT/view?usp=sharing
