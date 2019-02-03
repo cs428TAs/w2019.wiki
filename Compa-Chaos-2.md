@@ -3,7 +3,7 @@ Two years ago for a gamejam, a friend and I made a 2D top-down game called [Comp
 Of course, we'd want to restart from scratch, since the original code is very messy and we haven't touched it for two years.
 
 ## Weekly Reports
- - [2/2/19](https://drive.google.com/file/d/18BsQ-2S7DOivbuRzBeqhn1Hb6cV1ZzKT/view?usp=sharing)
+ - [2/2/19](https://docs.google.com/spreadsheets/d/1RQsW-Zk3O66VnF5JGLtd_L9FW1iOQicTy-livCU0vW0/edit?usp=sharing)
 
 ## Org Chart
 ![](http://bit.ly/2B9DX3n)
