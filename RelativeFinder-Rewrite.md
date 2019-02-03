@@ -29,7 +29,7 @@ The RelativeFinder Rewrite website is divided into five subsections. The Managem
 
 Chief Architect (Chris):
 * Final decision on code changes
-* Supervise and assisting other developers
+* Supervise and assist other developers
 * Ensure organization-wide understanding of the project
 
 Project Manager (Ryan):
@@ -41,8 +41,8 @@ Project Manager (Ryan):
 
 Public Relations (PR) (Ryan):
 * Answer the support emails from users
-* Maintain and updating information on the organisation's website and social media sites
-* Prepare and supervising the production of publicity brochures, handouts, and direct mail leaflet 
+* Maintain and update information on the organisation's website and social media sites
+* Prepare and supervise the production of publicity brochures, handouts, and direct mail leaflet 
 * Consult with the project manager and chief architect to implement features that users would like to see
 
 Front-end lead/UX/UI (Andrew):
