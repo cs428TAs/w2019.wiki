@@ -1,0 +1,18 @@
+* Team Assignments
+** front end
+  - webpage with hello world
+  - decide on language
+  - press generate
+  - display
+  - mock up website
+** back end
+   - language to send to front end
+   - language for requesting 
+** QA
+   - write tests
+
+* Unassigned works
+  expandable tokens
+
+  mock up website
+  design interaction langs
