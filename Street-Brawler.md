@@ -33,3 +33,8 @@ The following may be added, depending on the completion of Key Features:
 ## Deliverables
 Organization Chart 
 https://docs.google.com/drawings/d/1I_WdyCcOLPZgqXoCyBsfPlZS3oVM65R3Vhuj6KN9Kqw/edit?usp=sharing
+
+
+## Status Reports
+SR1
+https://docs.google.com/spreadsheets/d/1k2WAOsnQM9VzUwEBQgT3dAO0nnuGzonXYPZP-2U_H0E/edit?usp=sharing
