@@ -4,10 +4,22 @@ With the advent of crowd-sourced food delivery companies (Door Dash, Grub Hub, U
 ## Solution/Product Idea
 Orderly is a much needed SaaS product idea that will solve this pain point by interfacing with all of these different delivery services, consolidating and integrating all online orders into the existing POS systems. Our project, given time constraints, will largely be the backend of this product. If we make better time than expected, we'll also work on the front-end dashboard.
 
-## Organizational Chart
+
+## Proposed Technologies/tools
+* node.js
+* Postgres DB
+* Swagger
+* React.js for UI (though this is flexible)
+
+## Team
+* Jaxon Keeler
+* Andre Carrera
+* Josh Downs
+
+## 2/2 Deliverable: Organizational Chart
 ![](https://i.imgur.com/ejAc4R0.png)
 
-## Roles and Responsibilities
+## 2/2 Deliverable: Roles and Responsibilities
 **Project Manager** - The project manager (PM) manages the organization and direction of the
 team. If any arguments or disagreements come up, he will be an arbiter. Our PM will be in
 charge of making the large scale decisions and guiding the project to success. The PM will be
@@ -30,18 +42,3 @@ there’s enough coverage, and the logic is being tested correctly.
 three. We will each discuss and partition out the project as necessary in order to complete it on
 time. As fellow brogrammers, we will be available to chat and discuss any obstacles we have in
 order to further the project as a whole. 
-
-## PSA: You will be paid to work on this project!
-This project is real! If you end up on this group then not only will you get to build a cool project and get all of the learning benefits the class offers, but on top of it you'll also get paid to do your schoolwork. I'm pretty stoked about it :) Also, this can open the door to an internship/full-time position at an incredible start-up after this semester if you're interested 👍 
-
-## Proposed Technologies/tools
-* node.js
-* Postgres DB
-* Postman
-* React.js for UI (though this is flexible)
-
-
-## Team
-* Jaxon Keeler
-* Andre Carrera
-* Josh Downs
