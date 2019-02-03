@@ -23,7 +23,7 @@ This wiki hosts our Kickstarters. Below are the links to each project's Github p
 8   | [[2D Platformer 3!!!]] | 5
 9   | [[Unity Game: Early Bird]] | 5
 10  | [Unreal FPS](https://github.com/t3collett/CS428UnrealFPS/wiki)                                    | 4
-11  | [[Compa Chaos 2]]                                 | 7
+11  | [[Compa Chaos 2]]                                 | 6
 12  | [[Orderly]] | 3
 13  | [[Street Brawler]]                                | 4
 14  | [[RelativeFinder Rewrite]]                        | 5
