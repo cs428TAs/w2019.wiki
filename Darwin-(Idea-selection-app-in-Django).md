@@ -19,6 +19,8 @@ Our app will solve these problems by:
 
 [Org Chart](https://www.lucidchart.com/documents/view/930b6d9f-94dc-4e6a-80f4-3eacb342f3f1/0)
 
+[Status Report 1](https://docs.google.com/spreadsheets/d/17vy3TEoHyoX2lQ9lgkyS_Dng7t5wwKGqYGJx1vBWSRw/edit?usp=sharing)
+
 Chief Architect/Django Specialist (Tyler Stephens)
 - Final decision on feature inclusion
 - Designing harmony between UI and backend functionality
