@@ -7,6 +7,7 @@ Orderly is a much needed SaaS product idea that will solve this pain point by in
 ## Organizational Chart
 ![](https://i.imgur.com/ejAc4R0.png)
 
+## Roles and Responsibilities
 **Project Manager** - The project manager (PM) manages the organization and direction of the
 team. If any arguments or disagreements come up, he will be an arbiter. Our PM will be in
 charge of making the large scale decisions and guiding the project to success. The PM will be
