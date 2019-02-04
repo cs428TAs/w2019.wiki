@@ -1,6 +1,6 @@
 # Org Chart
 
-![Org Chart](https://i.ibb.co/7vSWRXG/org-chart.jpg)
+![Org Chart](https://i.ibb.co/KzSYHVX/Screen-Shot-2019-02-04-at-12-57-48-PM.png)
 
 # Roles
 
