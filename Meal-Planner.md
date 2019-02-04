@@ -60,4 +60,4 @@ Front-end Engineer (Kara)
 * Coordinate with Configuration Manager to integrate front-end and back-end functionality
 
 ## Status Report
-https://cs428-w19.slack.com/files/UF5THUN78/FFWE86WNB/2.02_report.xlsx
+Feb 2: https://drive.google.com/file/d/1AUIXP4W9p8oxT3NbCzA-maArNepoxKiM/view?usp=sharing
