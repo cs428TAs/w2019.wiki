@@ -34,6 +34,9 @@ The following may be added, depending on the completion of Key Features:
 Organization Chart 
 https://docs.google.com/drawings/d/1I_WdyCcOLPZgqXoCyBsfPlZS3oVM65R3Vhuj6KN9Kqw/edit?usp=sharing
 
+Role Specifications
+https://docs.google.com/document/d/1pVfFiq__VxhOMbqotQRI2X1lgKdc1my6ZUyAUpS7sQA
+
 
 ## Status Reports
 SR1
