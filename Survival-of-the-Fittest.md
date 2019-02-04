@@ -7,6 +7,9 @@ The game will be a 2d top-down game where the creatures move around and interact
 
 We will be making the game in Python using Pygame.
 
+# Weekly Status Reports
+- https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb2.xlsx
+
 # Roles
 
 ![Org Chart](https://students.cs.byu.edu/~tcnied/SurvivalOrgChart.png)
