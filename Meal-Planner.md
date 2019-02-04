@@ -62,3 +62,4 @@ Front-end Engineer (Kara)
 ## Status Reports
 * [Feb 2](https://drive.google.com/file/d/1AUIXP4W9p8oxT3NbCzA-maArNepoxKiM/view?usp=sharing)
 * [Feb 9](https://docs.google.com/spreadsheets/d/1-neH4ZgRRzY_CguiO-8QMmWOe4m15xekbJPo54m10Jk/edit?usp=sharing)
+* [Feb 16](https://docs.google.com/spreadsheets/d/1IkuGy5mt85RJLYgEaiVWuytK4GfknFORvEHKyFN1dco/edit?usp=sharing)
