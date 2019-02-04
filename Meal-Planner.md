@@ -66,5 +66,5 @@ Front-end Engineer (Kara)
 
 ## Deliverables
 * [Requirements Document](https://docs.google.com/document/d/19OHLxPy_A3QPsLKIe-EonFdUMOFBS2Ifce_7TVcnPVU/edit?usp=sharing)
-* [PERT Chart] ()
-* [Gantt Chart] ()
+* PERT Chart
+* Gantt Chart
