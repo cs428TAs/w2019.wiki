@@ -59,5 +59,6 @@ Front-end Engineer (Kara)
 * Create and maintain the View and Presenter classes
 * Coordinate with Configuration Manager to integrate front-end and back-end functionality
 
-## Status Report
-Feb 2: https://drive.google.com/file/d/1AUIXP4W9p8oxT3NbCzA-maArNepoxKiM/view?usp=sharing
+## Status Reports
+[Feb 2](https://drive.google.com/file/d/1AUIXP4W9p8oxT3NbCzA-maArNepoxKiM/view?usp=sharing)
+[Feb 9](https://docs.google.com/spreadsheets/d/1-neH4ZgRRzY_CguiO-8QMmWOe4m15xekbJPo54m10Jk/edit?usp=sharing)
