@@ -63,3 +63,8 @@ Front-end Engineer (Kara)
 * [Feb 2](https://docs.google.com/spreadsheets/d/1fPELo9aqeSLFKXVjtQ7nJmIrSpe0Bdta6wh3VKdEpYU/edit?usp=sharing)
 * [Feb 9](https://docs.google.com/spreadsheets/d/1-neH4ZgRRzY_CguiO-8QMmWOe4m15xekbJPo54m10Jk/edit?usp=sharing)
 * [Feb 16](https://docs.google.com/spreadsheets/d/1IkuGy5mt85RJLYgEaiVWuytK4GfknFORvEHKyFN1dco/edit?usp=sharing)
+
+## Deliverables
+* [Requirements Document] (https://docs.google.com/document/d/19OHLxPy_A3QPsLKIe-EonFdUMOFBS2Ifce_7TVcnPVU/edit?usp=sharing)
+* [PERT Chart] ()
+* [Gantt Chart] ()
