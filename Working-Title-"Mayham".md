@@ -13,6 +13,7 @@ For a theme, we are developing the idea of "sci-fi barn animals". The apocalypse
 
 - [Repository](https://github.com/mayham-games/mayham)
 - [Organizational Structure](https://github.com/cs428TAs/w2019/wiki/Mayham-Organization)
+- [Requirements](https://www.notion.so/carterpersonal/Requirements-bf22cc97d7ca473a9f891b65aa474c4a)
 
 # Team Members
 
