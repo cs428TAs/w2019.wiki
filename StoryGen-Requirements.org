@@ -13,13 +13,16 @@
     - what do you want to generate buttons
     - display the results in a readable format
 * maybe
-  - customized markoff chains
+  - customized Markov chains
   - custom lists to expand from
-  - drop down token selection
   - track expansions
   - max number iterations
 ** frontend
    - clickable expansions
+     Instead of showing the full expansion which would have details
+     for every generated person show a link instead to a expasnios
    - save/email results
+   - drop down token selection
+     Ability to choose the starting expansion token, e.g. event, story
 * do not do
   nothing for now
