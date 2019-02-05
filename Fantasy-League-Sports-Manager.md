@@ -6,7 +6,7 @@ Our application will allow the user to indicate the level of aggressiveness with
 The most involved portion of this project will be writing the algorithms that will determine "correct" trade techniques. As such, a large portion of our team will be dedicated towards conceptualizing and implementing those algorithms.
 
 # [Status Reports](https://docs.google.com/spreadsheets/d/1G_-N5x0dHFu2eFPDoAg8Fs-m-tS9T4PK8k9VXMcwyo4/edit?usp=sharing)
-
+- Each week's report is found in a separate tab on this Google Sheet
 # [Repository Link](https://github.com/benlewisalex/FantasyLeagueManager)
 
 # [Org Chart](https://www.lucidchart.com/publicSegments/view/53353d14-26bb-4e58-a3b4-722017016e25)
