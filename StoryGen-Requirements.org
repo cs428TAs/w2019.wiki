@@ -11,7 +11,7 @@
    - website
 *** user interface
     - what do you want to generate buttons
-    - display the results
+    - display the results in a readable format
 * maybe
   - customized markoff chains
   - custom lists to expand from
@@ -20,4 +20,5 @@
   - max number iterations
 ** frontend
    - clickable expansions
+   - save/email results
 * do not do
