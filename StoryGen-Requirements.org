@@ -6,11 +6,12 @@
 
 * Final Demo
 ** backend
-   - http and/or tcp interface
+   - http and/or tcp API
 ** frontend
    - website
 *** user interface
     - what do you want to generate buttons
+    - display the results
 * maybe
   - customized markoff chains
   - custom lists to expand from
