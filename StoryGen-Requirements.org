@@ -1,0 +1,23 @@
+* Requirements for Each Stage
+** Demo
+*** backend
+    - syntax expansion
+    - 1 template token expansion tree
+    - command line in out
+
+** Final Demo
+*** backend
+    - http and/or tcp interface
+*** frontend
+    - website
+**** user interface
+     - what do you want to generate buttons
+** maybe
+   - customized markoff chains
+   - custom lists to expand from
+   - drop down token selection
+   - track expansions
+   - max number iterations
+*** frontend
+    - clickable expansions
+** do not do
