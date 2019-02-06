@@ -62,4 +62,7 @@ Database Whisperer (DBW) (David):
 * Increase backend security
 * Work on backend in general
 
+### Deliverable 3
+Requirements doc: https://docs.google.com/document/d/10lXc-ILluxjbwXrrw_x17PAYrRiOcnJfjRTQKColqAo/edit?usp=sharing
+
 
