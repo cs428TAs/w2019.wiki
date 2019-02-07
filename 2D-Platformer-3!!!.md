@@ -22,3 +22,6 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 
 ## Team Status Reports
 [Status Report 1](https://drive.google.com/open?id=1Uj-kz2qDyLnsYwmeoEnNuV931iV60vKChwN1pGyw9Pk)
+
+## Specifications
+[Project Specifications](https://github.com/cs428TAs/w2019/wiki/2-d-Platformer-3-Specifications)
