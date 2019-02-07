@@ -10,7 +10,8 @@ We will be making the game in Python using Pygame.
 [Project Requirements](https://docs.google.com/document/d/1QHDGAvOFyCraud7YbBev8c1yE0XemHPsg5B4Jt_vhuU/edit?usp=sharing)
 
 # Weekly Status Reports
-- https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb2.xlsx
+- [Feb 2, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb2.xlsx)
+- [Feb 9, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb9.xlsx)
 
 # Roles
 
