@@ -11,6 +11,8 @@ The most involved portion of this project will be writing the algorithms that wi
 
 # [Org Chart](https://www.lucidchart.com/publicSegments/view/53353d14-26bb-4e58-a3b4-722017016e25)
 
+# [Requirements Document](https://docs.google.com/document/d/1_jugzd3_7gV5qeC-ByvavzzBzqJHtTQNq28cN9VXlsk/edit?usp=sharing)
+
 # Roles
 - **Project Manager - Madeline Brown**
   * Plan and define project goals and activity sequence
