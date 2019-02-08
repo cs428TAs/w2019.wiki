@@ -21,6 +21,8 @@ Our app will solve these problems by:
 
 [Status Report 1](https://docs.google.com/spreadsheets/d/17vy3TEoHyoX2lQ9lgkyS_Dng7t5wwKGqYGJx1vBWSRw/edit?usp=sharing)
 
+[Requirement Document](https://drive.google.com/open?id=1JSJgU-WPmgoC6t6Vg_WO91TKHGSnDvdQ)
+
 Chief Architect/Django Specialist (Tyler Stephens)
 - Final decision on feature inclusion
 - Designing harmony between UI and backend functionality
