@@ -20,7 +20,7 @@ Barebones app that displays list of parking spaces. Parking space can be selecte
 
 Iteration on app adding in some additional features from below (authentication, roles and a backend not dependent on Firebase). Would also like to sharpen UI and add support for reserving between specific times.
 
-# Additional Features (Potentially out of scope):
+# Additional Features (May be out of scope)
 
 Authentication and logging in to view others’ parking spaces
 Customers can reserve an available parking space
