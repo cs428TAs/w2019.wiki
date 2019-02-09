@@ -3,7 +3,7 @@
 2. [Requirements](https://github.com/cs428TAs/w2019/wiki/Requirements)
 
 ### Status Reports
-1. [Status Report 1](https://docs.google.com/spreadsheets/d/1zgDfuEuKzqu0ImKi__9xF0gmC3jfMV8ZpXVZAaNSLTA/edit?usp=sharing)
+1. [Status Report "All Status Reports Here"](https://docs.google.com/spreadsheets/d/1zgDfuEuKzqu0ImKi__9xF0gmC3jfMV8ZpXVZAaNSLTA/edit?usp=sharing)
 
 ## Description
 * Fun 2D platformer.
