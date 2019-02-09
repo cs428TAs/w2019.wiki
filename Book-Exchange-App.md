@@ -27,7 +27,7 @@ Additional functionality would include messaging within the app so buyers and se
 # Week 1
 
 ### Weekly Report
-https://drive.google.com/file/d/1mqFtmABkGA6EBLxwPbPvF7UnMRW2lnFF/view?usp=sharing
+https://docs.google.com/spreadsheets/d/1M6pXovJv_9BXn1___hLcwIrl8zQcBmqKCaF7Dag8THw/edit?usp=sharing
 
 ### Organization Chart
 https://drive.google.com/file/d/1Xi9uZHnkvdgshXGz757MjYpg7ZtFGDdT/view?usp=sharing
@@ -38,7 +38,7 @@ https://drive.google.com/file/d/1Xi9uZHnkvdgshXGz757MjYpg7ZtFGDdT/view?usp=shari
 # Week 2
 
 ### Weekly Report
-TODO
+https://docs.google.com/spreadsheets/d/1yiu9g_reLuL56yrjKOh3ydD5NDMj1HK00iUc6lAvADo/edit?usp=sharing
 
 ### Project Requirements
 [[Book Exchange App: Project Requirements]]
