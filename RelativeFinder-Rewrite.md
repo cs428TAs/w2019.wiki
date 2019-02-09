@@ -20,7 +20,7 @@ Relative Finder is a website that allows users to see their relationships with f
 ***
 Org Chart: https://drive.google.com/file/d/10JKJoC9IMHcXj1baCjExkjvKtguz5U88/view?usp=sharing
 
-Current Status Report: https://docs.google.com/spreadsheets/d/1M8Emz_GjNoZGTMgmlgjypdgG59Bk-JbCn5eW4PioPQA/edit?usp=sharing
+Current Status Report(Sheet 2): https://docs.google.com/spreadsheets/d/1M8Emz_GjNoZGTMgmlgjypdgG59Bk-JbCn5eW4PioPQA/edit?usp=sharing
 
 #### Role Descriptions
 
