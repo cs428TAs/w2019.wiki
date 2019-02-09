@@ -1,10 +1,10 @@
 # Core Requirements:
 
-* Users can view a list of available parking spaces
-* Sellers can add a new listing for a parking space using an "add" button found on the listings page
-* The "add" button brings up a form to specify photo, location, and price
-* Initially Users and Sellers will have the same read/write privileges until authentication and roles are added
-* Users can select a parking space and reserve it for a specified amount of time (given start and end time)
+* Users control a fully animated sprite
+* Users attempt to complete various levels with a initial "start location" and a "finish location"
+* Collision mechanics are present between all sprite objects
+* Level System were when one player completes a level, a new level is started
+* 
 * A listing has a picture of the spot, a title referencing its location, status and a price
 * Listing items preview location picture and price
 * Listing pictures can be uploaded from the phone’s camera
@@ -22,10 +22,6 @@ Iteration on app adding in some additional features from below (authentication, 
 
 # Additional Features (May be out of scope)
 
-Authentication and logging in to view others’ parking spaces
-Customers can reserve an available parking space
-Parking listings have a geolocation feature using Google Maps to pinpoint the location
-Customers can define their location
-Customers will be charged on a credit card/venmo/paypal account for parking spaces
-Customers can search for parking spaces near their location using Google Maps
-Sellers can upload picture of spot and add arrows and markup to explain where to park
+* A lives counter
+* A save file that remembers which level the player is on
+* Additional character sprites (for feminists who want to play as a girl)
