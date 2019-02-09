@@ -4,15 +4,14 @@
 * Users attempt to complete various levels with a initial "start location" and a "finish location"
 * Collision mechanics are present between all sprite objects
 * Level System were when one level is complete, a new level is started; Or go back and pick from the Level Select Menu
-* Previous levels can be revisited and change depending on what power-ups are currently unlocked
+* Previous levels can be revisited and can change depending on what power-ups are currently unlocked
 * Jump on or use a sword to defeat enemies
-*
-*
-*
+* Credits
 
 # First Demo
 
-- Barebones functionality with a sprite that can jump, a lackluster environment and collision detecting.
+- Barebones functionality with a sprite that can jump, a lackluster environment and collision detection.
+- Enemies
 - Credits
 
 # Final Demo
