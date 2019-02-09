@@ -5,20 +5,18 @@
 * Collision mechanics are present between all sprite objects
 * Level System were when one player completes a level, a new level is started
 * 
-* A listing has a picture of the spot, a title referencing its location, status and a price
-* Listing items preview location picture and price
-* Listing pictures can be uploaded from the phone’s camera
-* The app is accessible through iOS and Android
-* Listing statuses are updated in real-time so two users can’t book the same spot
-* Pop-up error dialogs will be used to communicate errors to users (double booking, server error)
+*
+*
+*
+*
 
 # First Demo
 
-Barebones functionality with a sprite that can jump, a lackluster environment and collision detecting.
+- Barebones functionality with a sprite that can jump, a lackluster environment and collision detecting.
 
 # Final Demo
 
-Iteration on app adding in some additional features from below (authentication, roles and a backend not dependent on Firebase). Would also like to sharpen UI and add support for reserving between specific times.
+-
 
 # Additional Features (May be out of scope)
 
