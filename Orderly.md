@@ -35,7 +35,7 @@ in charge of any integration testing that needs to occur.
 
 **Testing Steward** - The testing steward (TS) will oversee all test cases throughout the program
 to make sure they are both robust and flexible. Before a pull request is reviewed by the CA, the
-TS will be in charge of reviewing any test cases, altering any that are necessary,making sure
+TS will be in charge of reviewing any test cases, altering any that are necessary, making sure
 there’s enough coverage, and the logic is being tested correctly.
 
 **Resident Brogrammers** - One of us. We are all resident brogrammers as we have a team of
@@ -43,5 +43,8 @@ three. We will each discuss and partition out the project as necessary in order 
 time. As fellow brogrammers, we will be available to chat and discuss any obstacles we have in
 order to further the project as a whole. 
 
+## 2/9 Deliverable: Project Requirements
+
 ## Latest Status Report
+Please go to the appropriate sheet tab for the week.
 https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428
