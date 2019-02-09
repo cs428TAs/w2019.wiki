@@ -3,9 +3,9 @@
 * Users control a fully animated sprite
 * Users attempt to complete various levels with a initial "start location" and a "finish location"
 * Collision mechanics are present between all sprite objects
-* Level System were when one player completes a level, a new level is started
-* 
-*
+* Level System were when one level is complete, a new level is started; Or go back and pick from the Level Select Menu
+* Previous levels can be revisited and change depending on what power-ups are currently unlocked
+* Jump on or use a sword to defeat enemies
 *
 *
 *
@@ -13,10 +13,13 @@
 # First Demo
 
 - Barebones functionality with a sprite that can jump, a lackluster environment and collision detecting.
+- Credits
 
 # Final Demo
 
--
+- Functional Game with a few levels to choose from.
+- Final Boss.
+- Levels more fleshed out and nicer looking.
 
 # Additional Features (May be out of scope)
 
