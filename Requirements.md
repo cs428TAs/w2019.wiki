@@ -23,3 +23,13 @@
 * A lives counter
 * A save file that remembers which level the player is on
 * Additional character sprites (for feminists who want to play as a girl)
+* Enormous sword, temporary upgrade item
+* Mindless enemies, with unique features
+* Inter-level upgrades (ie damage, life, etc.)
+* Temporary upgrade items (ie invincible, invisible, bombs, etc)
+* Wall jump, slide, grab
+* Recharging life bar
+* Shield, to counter projectiles
+* Moving level components
+* Level elements (ie portals, trampolines, launchers, etc)
+* Anti gravity switch
