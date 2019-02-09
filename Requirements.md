@@ -12,7 +12,7 @@
 * Listing statuses are updated in real-time so two users can’t book the same spot
 * Pop-up error dialogs will be used to communicate errors to users (double booking, server error)
 
-# Bold 11/12
+# 11/12
 
 Barebones app that displays list of parking spaces. Parking space can be selected and reserved and unreserved. Parking spaces can also be added using a basic form. Any user can do all of the above.
 
