@@ -33,5 +33,12 @@ https://drive.google.com/file/d/1mqFtmABkGA6EBLxwPbPvF7UnMRW2lnFF/view?usp=shari
 https://drive.google.com/file/d/1Xi9uZHnkvdgshXGz757MjYpg7ZtFGDdT/view?usp=sharing
 
 ### Roles and Responsibilities
+[[Book Exchange App: Roles and Responsibilities]]
 
-[[Roles and Responsibilities]]
+# Week 2
+
+### Weekly Report
+TODO
+
+### Project Requirements
+[[Book Exchange App: Project Requirements]]
