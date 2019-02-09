@@ -13,7 +13,7 @@ This wiki hosts our Kickstarters. Below are the links to each project's Github p
 ## Final Projects
 *#* | Project                                                 | # of individuals on team
 ----|---------------------------------------------------------|----------------------------
-1   | [Studious Disco (Working Title for 2D Platformer 1)](https://github.com/musitive/StudiousDisco/wiki)    | 4
+1   | [Revengeance](https://github.com/musitive/Revengeance/wiki)    | 4
 2   | [Working Title: "Mayham"](https://github.com/cs428TAs/w2019/wiki/Working-Title-"Mayham") | 6
 3   | [Fantasy Sports League Manager](https://github.com/cs428TAs/w2019/wiki/Fantasy-League-Sports-Manager) | 8
 4   | [2D Platformer 2](https://github.com/cs428TAs/w2019/wiki/2D-Platformer-2)| 6
