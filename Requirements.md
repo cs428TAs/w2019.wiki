@@ -10,15 +10,20 @@
 
 # First Demo
 
-- Barebones functionality with a sprite that can jump, a lackluster environment and collision detection.
+- Functional but bare-bones game:
+- A sprite that can jump and use a sword
+- A lackluster environment and collision detection
+- Level Selection System
+- 2-3 levels to pick from 
 - Enemies
 - Credits
 
 # Final Demo
 
-- Functional Game with a few levels to choose from.
-- Final Boss.
-- Levels more fleshed out and nicer looking.
+- Functional Game with more substance:
+- a few more levels to choose from (3-5 total)
+- Final Boss
+- Levels more fleshed out and nicer looking
 
 # Additional Features (May be out of scope)
 
