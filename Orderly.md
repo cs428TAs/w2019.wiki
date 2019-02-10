@@ -48,4 +48,4 @@ order to further the project as a whole.
 
 ## Latest Status Report
 Please go to the appropriate sheet tab for the week.
-https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428
+[Status Reports](https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428)
