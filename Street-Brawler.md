@@ -37,7 +37,13 @@ https://docs.google.com/drawings/d/1I_WdyCcOLPZgqXoCyBsfPlZS3oVM65R3Vhuj6KN9Kqw/
 Role Specifications
 https://docs.google.com/document/d/1pVfFiq__VxhOMbqotQRI2X1lgKdc1my6ZUyAUpS7sQA
 
+Requirements Doc
+https://docs.google.com/document/d/16i2kQrB1EmSgD3W79ontzw6PvrJyb-XXdHyrcsUTwQI/edit?usp=sharing
+
 
 ## Status Reports
 SR1
 https://docs.google.com/spreadsheets/d/1k2WAOsnQM9VzUwEBQgT3dAO0nnuGzonXYPZP-2U_H0E/edit?usp=sharing
+
+SR2
+https://docs.google.com/spreadsheets/d/1PZCeUtrofH6NuyckMJqXuPtbEuyEh-fUDRRrsxlPxgI/edit?usp=sharing
