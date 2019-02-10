@@ -44,6 +44,7 @@ time. As fellow brogrammers, we will be available to chat and discuss any obstac
 order to further the project as a whole. 
 
 ## 2/9 Deliverable: Project Requirements
+[Project Requirements](https://docs.google.com/document/d/1b2m-xFUzi9NoL5cb1ihCWZvxzJzBhFRHODxSZiSvhkc/edit?usp=sharing)
 
 ## Latest Status Report
 Please go to the appropriate sheet tab for the week.
