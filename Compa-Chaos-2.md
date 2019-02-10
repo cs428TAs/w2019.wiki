@@ -6,6 +6,7 @@ Of course, we'd want to restart from scratch, since the original code is very me
 - [Requirements](https://docs.google.com/document/d/1KGUcvNyttym07OEpoA1ZkouQA3-fH4yzJhViqCxBf3E/edit?usp=sharing)
 
 ## Weekly Reports
+ - [2/9/19](https://drive.google.com/file/d/1dSkOZ8Xy1ysGKtkHfqwyNVCEU2_6OFRu/view?usp=sharing)
  - [2/2/19](https://docs.google.com/spreadsheets/d/1RQsW-Zk3O66VnF5JGLtd_L9FW1iOQicTy-livCU0vW0/edit?usp=sharing)
 
 ## Org Chart
