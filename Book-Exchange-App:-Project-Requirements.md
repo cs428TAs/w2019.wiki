@@ -3,10 +3,10 @@ The main points are the requirements, and the sub-points are user stories pertai
 Each of the requirements, user stories, and dates are subject to change.
 
 1. **Searching books for sale _(March 18th)_**
-   a. Books can be found with the following pieces of information: Title, Author, ISBN, Course
-   b. Student can compare prices of books being sold within the app
-   c. Student can compare prices of books with other stores (Amazon, BYU Store, RedShelf)
-   d. Student can filter books based on: 
+   1. Books can be found with the following pieces of information: Title, Author, ISBN, Course
+   1. Student can compare prices of books being sold within the app
+   1. Student can compare prices of books with other stores (Amazon, BYU Store, RedShelf)
+   1. Student can filter books based on: 
       1. price, 
       1. book condition, 
       1. location, 
