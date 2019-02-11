@@ -22,8 +22,8 @@ Each of the requirements, user stories, and dates are subject to change.
       iii. repost or delete their books\
 3. **Posting books for sale _(March 18th)_**\
    a. Student should be able to enter one of the pieces of information and the app autofills the remaining pieces\
-      1. First searches our app's database\
-      1. Then searches an external database\
+      i. First searches our app's database\
+      ii. Then searches an external database\
    b. Student is able to remove books they posted\
    c. Books are automatically removed one month from the post date\
    d. Student can repost the book at any time and it updates the post date\
@@ -32,12 +32,12 @@ Each of the requirements, user stories, and dates are subject to change.
    g. Student can write additional notes concerning the book\
    h. Student can add tags to describe their book ("comes with access code", "highlighted", custom tags by the user)\
    i. Student can set their location (BYU Campus, UVU Campus, some limited number of locations)\
-4. **Communicating within the app _(April 15th)_**
-   1. Buyer can start a conversation with a seller
-   1. A user can block another user for any reason from contacting them
-   1. A user can look at all of their conversations on one page
-   1. Buyer can see on the conversation pages the status of the book (whether it was sold or not)
-5. **Deciding where to meet to make the transfer _(April 15th)_**
-   1. Buyer or seller can mark a location on a map
-   1. Buyer or seller can save the location or copy it
-   1. Buyer or seller can share their location for a limited amount of time on the app
+4. **Communicating within the app _(April 15th)_**\
+   a. Buyer can start a conversation with a seller\
+   b. A user can block another user for any reason from contacting them\
+   c. A user can look at all of their conversations on one page\
+   d. Buyer can see on the conversation pages the status of the book (whether it was sold or not)\
+5. **Deciding where to meet to make the transfer _(April 15th)_**\
+   a. Buyer or seller can mark a location on a map\
+   b. Buyer or seller can save the location or copy it\
+   c. Buyer or seller can share their location for a limited amount of time on the app\
