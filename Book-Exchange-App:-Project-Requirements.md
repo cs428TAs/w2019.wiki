@@ -2,6 +2,16 @@ The main points are the requirements, and the sub-points are user stories pertai
 
 Each of the requirements, user stories, and dates are subject to change.
 
+1. **Searching books for sale _(March 18th)_**
+   1. Books can be found with the following pieces of information: Title, Author, ISBN, Course
+   1. Student can compare prices of books being sold within the app
+   1. Student can compare prices of books with other stores (Amazon, BYU Store, RedShelf)
+   1. Student can filter books based on: 
+      1. price, 
+      1. book condition, 
+      1. location, 
+      1. tags, and 
+      1. when the book was posted for sale.
 1. **Posting books for sale _(March 18th)_**
    1. Student should be able to enter one of the pieces of information and the app autofills the remaining pieces
       1. First searches our app's database
@@ -14,16 +24,6 @@ Each of the requirements, user stories, and dates are subject to change.
    1. Student can write additional notes concerning the book
    1. Student can add tags to describe their book ("comes with access code", "highlighted", custom tags by the user)
    1. Student can set their location (BYU Campus, UVU Campus, some limited number of locations)
-1. **Searching books for sale _(March 18th)_**
-   1. Books can be found with the following pieces of information: Title, Author, ISBN, Course
-   1. Student can compare prices of books being sold within the app
-   1. Student can compare prices of books with other stores (Amazon, BYU Store, RedShelf)
-   1. Student can filter books based on: 
-      1. price, 
-      1. book condition, 
-      1. location, 
-      1. tags, and 
-      1. when the book was posted for sale.
 1. **Authentication _(March 18th)_**
    1. Anyone with a Google account can log into the app
    1. Students can search for books without making an account
