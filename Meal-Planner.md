@@ -16,6 +16,15 @@ Technologies:
 * Java backend
 * Wal-Mart API
 
+## Status Reports
+1. [Feb 2](https://docs.google.com/spreadsheets/d/1fPELo9aqeSLFKXVjtQ7nJmIrSpe0Bdta6wh3VKdEpYU/edit?usp=sharing)
+2. [Feb 9](https://docs.google.com/spreadsheets/d/1-neH4ZgRRzY_CguiO-8QMmWOe4m15xekbJPo54m10Jk/edit?usp=sharing)
+3. [Feb 16](https://docs.google.com/spreadsheets/d/1IkuGy5mt85RJLYgEaiVWuytK4GfknFORvEHKyFN1dco/edit?usp=sharing)
+
+## Deliverables
+3. [Requirements Document](https://docs.google.com/document/d/19OHLxPy_A3QPsLKIe-EonFdUMOFBS2Ifce_7TVcnPVU/edit?usp=sharing)
+4. [PERT Chart](https://drive.google.com/file/d/1td6gNrv1uK55pESa9rB1y6aIgCFjbwsn/view?usp=sharing) & [Gantt Chart](https://docs.google.com/spreadsheets/d/1M-ToZceaM4qgrvNxyk8lKcxCzudKYHa101lDhdf1od8/edit?usp=sharing)
+
 ## Team Members
 1. Gaven Finch
 2. Noah Berry
@@ -58,12 +67,3 @@ Front-end Engineer (Kara)
 * Design and implement the UI/UX
 * Create and maintain the View and Presenter classes
 * Coordinate with Configuration Manager to integrate front-end and back-end functionality
-
-## Status Reports
-1. [Feb 2](https://docs.google.com/spreadsheets/d/1fPELo9aqeSLFKXVjtQ7nJmIrSpe0Bdta6wh3VKdEpYU/edit?usp=sharing)
-2. [Feb 9](https://docs.google.com/spreadsheets/d/1-neH4ZgRRzY_CguiO-8QMmWOe4m15xekbJPo54m10Jk/edit?usp=sharing)
-3. [Feb 16](https://docs.google.com/spreadsheets/d/1IkuGy5mt85RJLYgEaiVWuytK4GfknFORvEHKyFN1dco/edit?usp=sharing)
-
-## Deliverables
-3. [Requirements Document](https://docs.google.com/document/d/19OHLxPy_A3QPsLKIe-EonFdUMOFBS2Ifce_7TVcnPVU/edit?usp=sharing)
-4. [PERT Chart](https://drive.google.com/file/d/1td6gNrv1uK55pESa9rB1y6aIgCFjbwsn/view?usp=sharing) & [Gantt Chart](https://docs.google.com/spreadsheets/d/1M-ToZceaM4qgrvNxyk8lKcxCzudKYHa101lDhdf1od8/edit?usp=sharing)
