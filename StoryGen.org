@@ -14,6 +14,7 @@ meta-programming.
 
   - [[https:StoryGen-Organization-Chart-and-Role-Requirements][Org
     Chart and Role Requirements]]
+  - [[https:StoryGen-Pert-Charts][Pert Charts]]
   - [[https:StoryGen-architecture][Architecture]]
   - [[https:StoryGen-Assigned-Work][Assigned Work]]
   - [[https:StoryGen-Status-Reports][Status Reports]]
