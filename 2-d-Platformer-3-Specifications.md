@@ -29,3 +29,4 @@
 * Funky features (ex: everything stops when player is not moving, floor changes color when player steps over it, etc.)
 * Cutscenes / explanatory text/backstory
 * Customizable theme of game (ex: forest, space, etc.)
+* Game menu/loop and allow restart
