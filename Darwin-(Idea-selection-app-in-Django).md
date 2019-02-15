@@ -31,6 +31,8 @@ Our app will solve these problems by:
 
 [Frontend PERT Chart](https://www.lucidchart.com/invitations/accept/aa76b1ca-a30b-4ee3-9360-27aead85dc62)
 
+[Gantt Chart](https://docs.google.com/spreadsheets/d/1FGepf3I2NBhT-AtdUM6Ip23Fe4fBzKX6UD8SaUC7ol0/edit?usp=sharing)
+
 Chief Architect/Django Specialist (Tyler Stephens)
 - Final decision on feature inclusion
 - Designing harmony between UI and backend functionality
