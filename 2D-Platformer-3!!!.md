@@ -25,5 +25,7 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 
 [Status Report 2](https://docs.google.com/spreadsheets/d/1LCgf4QcLgg6jBCtciy_VTWNNArefQZ7jTCIoevMaPL0/edit?usp=sharing)
 
+[Status Report 3](https://docs.google.com/spreadsheets/d/1bJdrGedRzNDgkvHQaiwCpjXv6p7yhi5KUN3NZaT1X8s/edit?usp=sharing)
+
 ## Specifications
 [Project Specifications](https://github.com/cs428TAs/w2019/wiki/2-d-Platformer-3-Specifications)
