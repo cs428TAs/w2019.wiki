@@ -7,13 +7,14 @@ The most involved portion of this project will be writing the algorithms that wi
 
 # [Status Reports](https://docs.google.com/spreadsheets/d/1G_-N5x0dHFu2eFPDoAg8Fs-m-tS9T4PK8k9VXMcwyo4/edit?usp=sharing)
 - Each week's report is found in a separate tab on this Google Sheet
+
 # [Repository Link](https://github.com/benlewisalex/FantasyLeagueManager)
 
 # [Org Chart](https://www.lucidchart.com/publicSegments/view/53353d14-26bb-4e58-a3b4-722017016e25)
 
 # [Requirements Document](https://docs.google.com/document/d/1_jugzd3_7gV5qeC-ByvavzzBzqJHtTQNq28cN9VXlsk/edit?usp=sharing)
 
-# [Gantt and PERT Charts] (https://drive.google.com/open?id=1ettwYMEFaqt4ITO4lM6QrTeT1Wvm1Nk9)
+# [Gantt and PERT Charts](https://drive.google.com/open?id=1ettwYMEFaqt4ITO4lM6QrTeT1Wvm1Nk9)
 
 # Roles
 - **Project Manager - Madeline Brown**
