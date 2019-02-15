@@ -27,6 +27,9 @@ Our app will solve these problems by:
 
 [Status Report 3](https://docs.google.com/spreadsheets/d/1qU-3uspAwY6aKpDrjKJyw-vbWVWMYUzieAq72vNDaWo/edit?usp=sharing)
 
+[Backend PERT Chart](https://www.lucidchart.com/invitations/accept/fa87b09f-292f-487f-a024-ba672a773989)
+[Frontend PERT Chart](https://www.lucidchart.com/invitations/accept/aa76b1ca-a30b-4ee3-9360-27aead85dc62)
+
 Chief Architect/Django Specialist (Tyler Stephens)
 - Final decision on feature inclusion
 - Designing harmony between UI and backend functionality
