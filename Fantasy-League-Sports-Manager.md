@@ -14,7 +14,7 @@ The most involved portion of this project will be writing the algorithms that wi
 
 # [Requirements Document](https://docs.google.com/document/d/1_jugzd3_7gV5qeC-ByvavzzBzqJHtTQNq28cN9VXlsk/edit?usp=sharing)
 
-# [Gantt and PERT Charts](https://drive.google.com/open?id=1ettwYMEFaqt4ITO4lM6QrTeT1Wvm1Nk9)
+# [Gantt and PERT Charts](https://drive.google.com/drive/folders/1DQOD9dGVe0PTZX9qMFZnrphtt2-RqBP0?usp=sharing)
 
 # Roles
 - **Project Manager - Madeline Brown**
