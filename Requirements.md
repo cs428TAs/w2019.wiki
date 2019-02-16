@@ -15,13 +15,14 @@
 - A lackluster environment and collision detection
 - Level Selection System
 - 2-3 levels to pick from 
-- Enemies
+- Basic Static Enemies
 - Credits
 
 # Final Demo
 
 - Functional Game with more substance:
-- a few more levels to choose from (3-5 total)
+- Animated Enemies
+- A few more levels to choose from (3-5 total)
 - Final Boss
 - Levels more fleshed out and nicer looking
 
