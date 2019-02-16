@@ -30,4 +30,5 @@ https://docs.google.com/spreadsheets/d/1yiu9g_reLuL56yrjKOh3ydD5NDMj1HK00iUc6lAv
 https://docs.google.com/spreadsheets/d/1KviJwS6cyvnOb3J_mp9E8QEzpEVVaC3B_-axtFB78N8/edit?usp=sharing
 
 ### PERT and Gantt Charts
-TODO
+PERT Chart -- TODO
+[Gantt Chart](https://drive.google.com/open?id=11tBENZYXWivqk62B0JNF89vrk37wCff9)
