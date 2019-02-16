@@ -26,9 +26,9 @@ Each of the requirements, user stories, and dates are subject to change.
 | 3a | For version 1, student can manually enter the name, author, and ISBN number for the book they are selling _(March 18th)_ |
 | 3b | Student can set the price for the book they are selling _(March 18th)_ |
 | 3c | Student can set the condition of the book they are selling _(March 18th)_ |
-| 3d | Student can set the class that uses the book they are selling _(March 18th)_ |
-| 3e | Student can write additional notes concerning the book _(March 18th)_ |
-| 3f | Student is able to remove books they posted _(March 18th)_ |
+| 3d | Student can set the class that uses the book they are selling _(April 15th)_ |
+| 3e | Student can write additional notes concerning the book _(April 15th)_ |
+| 3f | Student is able to remove books they posted _(April 15th)_ |
 | 3g | For version 2, student should be able to enter one of the pieces of information and the app autofills the remaining pieces (first searches our app's database, then searches an external database) _(April 15th)_ |
 | 3h | Books are automatically removed one month from the post date _(April 15th)_ |
 | 3i | Student can repost the book at any time and it updates the post date _(April 15th)_ |
