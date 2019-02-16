@@ -46,6 +46,11 @@ order to further the project as a whole.
 ## 2/9 Deliverable: Project Requirements
 [Project Requirements](https://docs.google.com/document/d/1b2m-xFUzi9NoL5cb1ihCWZvxzJzBhFRHODxSZiSvhkc/edit?usp=sharing)
 
+## 2/16 Deliverable: GANTT/PERT Chart
+PERT: https://imgur.com/a/Yoz58MP
+
+GANTT: https://docs.google.com/spreadsheets/d/1rAaaF0Yi7i11L6wCqA5OFGab7C7y1QIyTUFBpCYA5J0/edit#gid=0
+
 ## Latest Status Report
 Please go to the appropriate sheet tab for the week.
 [Status Reports](https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428)
