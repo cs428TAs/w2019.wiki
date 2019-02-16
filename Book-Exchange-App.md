@@ -23,3 +23,11 @@ https://docs.google.com/spreadsheets/d/1yiu9g_reLuL56yrjKOh3ydD5NDMj1HK00iUc6lAv
 
 ### Project Requirements
 [[Book Exchange App: Project Requirements]]
+
+# Week 3 (Feb 16)
+
+### Weekly Report
+https://docs.google.com/spreadsheets/d/1KviJwS6cyvnOb3J_mp9E8QEzpEVVaC3B_-axtFB78N8/edit?usp=sharing
+
+### PERT and Gantt Charts
+TODO
