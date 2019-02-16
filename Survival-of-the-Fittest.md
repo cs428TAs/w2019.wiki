@@ -7,14 +7,17 @@ The game will be a 2d top-down game where the creatures move around and interact
 
 We will be making the game in Python using Pygame.
 
-[Project Requirements](https://docs.google.com/document/d/1QHDGAvOFyCraud7YbBev8c1yE0XemHPsg5B4Jt_vhuU/edit?usp=sharing)
-
-![PERT Chart - Phase 1](https://students.cs.byu.edu/~tcnied/PERTChart-Phase1.png)
-![PERT Chart - Phase 2](https://students.cs.byu.edu/~tcnied/PERTChart-Phase2.png)
-
 # Weekly Status Reports
 - [Status Report #1: Feb 2, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb2.xlsx)
 - [Status Report #2: Feb 9, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb9.xlsx)
+- [Status Report #3: Feb 16, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb16.xlsx)
+
+# Docs & Charts
+
+- [Project Requirements](https://docs.google.com/document/d/1QHDGAvOFyCraud7YbBev8c1yE0XemHPsg5B4Jt_vhuU/edit?usp=sharing)
+
+![PERT Chart - Phase 1](https://students.cs.byu.edu/~tcnied/PERTChart-Phase1.png)
+![PERT Chart - Phase 2](https://students.cs.byu.edu/~tcnied/PERTChart-Phase2.png)
 
 # Roles
 
