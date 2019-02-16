@@ -29,3 +29,8 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 
 ## Specifications
 [Project Specifications](https://github.com/cs428TAs/w2019/wiki/2-d-Platformer-3-Specifications)
+
+## PERT and Gantt Charts
+[Gantt Chart](https://github.com/jeffting/js-platformer/blob/master/CS%20428%20Gantt%20Chart.pdf)
+
+[PERT Chart](https://github.com/jeffting/js-platformer/blob/master/PERT%20chart.png)
