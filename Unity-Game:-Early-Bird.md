@@ -7,7 +7,7 @@
 * [Requirement Document](https://docs.google.com/document/d/1okULBBRJ5szcjJmrTYgt6ZHTqgIIX_A-j4ppSHt10A4/edit?usp=sharing)
 * [Status report #2](https://docs.google.com/spreadsheets/d/1otPCLyoPJSityKdo5oAumkpRDC-3kKqQhHQl1cwV9GY/edit?usp=sharing)
 
-# Deliverables - Feb 3
+# Deliverables - Feb 16
 * [PERT Chart](https://drive.google.com/file/d/1natr818gwQvyyrku-OIxDj-H38xTT_7X/view?usp=sharing)
 * [Gantt Chart*](https://drive.google.com/file/d/1Oq0wC3KQsNj-MbDXclps01aap0nstE15/view?usp=sharing)
 * [Status report #3](https://docs.google.com/spreadsheets/d/1i8lt1hGhlXjxzn58LaCM6xM4ar9bGwgO4SCdLwCdSgs/edit?usp=sharing)
