@@ -5,8 +5,9 @@ Of course, we'd want to restart from scratch, since the original code is very me
 ## Requirements Document
 - [Requirements](https://docs.google.com/document/d/1KGUcvNyttym07OEpoA1ZkouQA3-fH4yzJhViqCxBf3E/edit?usp=sharing)
 
-## Pert Chart
+## PERT & Gantt Charts
 ![](https://cdn.discordapp.com/attachments/216004380703457281/546154660608606219/unknown.png)
+[Gant Chart](https://docs.google.com/spreadsheets/d/1sgq5YMfoJvNbs9T2UFEdfGZp3MMfvKb9m6nWk05ampM/edit#gid=0)
 
 ## Weekly Reports
  - [2/9/19](https://drive.google.com/file/d/1dSkOZ8Xy1ysGKtkHfqwyNVCEU2_6OFRu/view?usp=sharing)
