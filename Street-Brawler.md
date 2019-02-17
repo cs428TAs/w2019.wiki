@@ -40,6 +40,13 @@ https://docs.google.com/document/d/1pVfFiq__VxhOMbqotQRI2X1lgKdc1my6ZUyAUpS7sQA
 Requirements Doc
 https://docs.google.com/document/d/16i2kQrB1EmSgD3W79ontzw6PvrJyb-XXdHyrcsUTwQI/edit?usp=sharing
 
+Pert Chart
+https://docs.google.com/drawings/d/1xYYVvaQC1J4-kD6Q4ceowxIRev0vB6s0E1GE3x0jJmM/edit?usp=sharing
+
+Gantt Chart
+https://docs.google.com/spreadsheets/d/1H1x9BRjU1PyrPF4nUz-mHVvI8NDaRLKWVrFFJb7p_gI/edit?usp=sharing
+
+
 
 ## Status Reports
 SR1
@@ -47,3 +54,6 @@ https://docs.google.com/spreadsheets/d/1k2WAOsnQM9VzUwEBQgT3dAO0nnuGzonXYPZP-2U_
 
 SR2
 https://docs.google.com/spreadsheets/d/1PZCeUtrofH6NuyckMJqXuPtbEuyEh-fUDRRrsxlPxgI/edit?usp=sharing
+
+SR3
+https://docs.google.com/spreadsheets/d/1QXGqHXg4AST2acqARvrDZCWtBvSKvIDw-YmmcyGJksw/edit?usp=sharing
