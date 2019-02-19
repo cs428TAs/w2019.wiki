@@ -16,7 +16,7 @@ This wiki hosts our Kickstarters. Below are the links to each project's Github p
 1   | [Revengeance](https://github.com/musitive/Revengeance/wiki)    | 4
 2   | [Working Title: "Mayham"](https://github.com/cs428TAs/w2019/wiki/Working-Title-"Mayham") | 6
 3   | [Fantasy Sports League Manager](https://github.com/cs428TAs/w2019/wiki/Fantasy-League-Sports-Manager) | 8
-4   | [2D Platformer 2](https://github.com/cs428TAs/w2019/wiki/2D-Platformer-2)| 6
+4   | [2D Platformer 2](https://github.com/JosephKoetting/Platformer)| 6
 5   | [[Book Exchange App]] | 7
 6   | [[Survival of the Fittest]] | 6
 7   | [[Meal Planner]] | 6
@@ -56,4 +56,3 @@ Notes
 1 Please keep the example line at the bottom of the list, update its number.
 
 2 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/jmh010).
-
