@@ -18,11 +18,11 @@ We will be making the game in Python using Pygame.
 
 # Charts
 
-## PERT Charts
+### PERT Charts
 ![PERT Chart - Phase 1](https://students.cs.byu.edu/~tcnied/PERTChart-Phase1.png)
 ![PERT Chart - Phase 2](https://students.cs.byu.edu/~tcnied/PERTChart-Phase2.png)
 
-## Gantt Chart
+### Gantt Chart
 ![Gantt Chart](https://students.cs.byu.edu/~tcnied/GanttChart.png)
 
 # Roles
