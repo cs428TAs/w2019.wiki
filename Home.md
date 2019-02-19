@@ -16,7 +16,7 @@ This wiki hosts our Kickstarters. Below are the links to each project's Github p
 1   | [Revengeance](https://github.com/musitive/Revengeance/wiki)    | 4
 2   | [Working Title: "Mayham"](https://github.com/cs428TAs/w2019/wiki/Working-Title-"Mayham") | 6
 3   | [Fantasy Sports League Manager](https://github.com/cs428TAs/w2019/wiki/Fantasy-League-Sports-Manager) | 8
-4   | [2D Platformer 2](https://github.com/JosephKoetting/Platformer)| 6
+4   | [2D Platformer 2](https://github.com/JosephKoetting/Platformer/wiki)| 6
 5   | [[Book Exchange App]] | 7
 6   | [[Survival of the Fittest]] | 6
 7   | [[Meal Planner]] | 6
