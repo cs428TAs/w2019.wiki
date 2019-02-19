@@ -1,18 +1,18 @@
-# Deliverables - Feb 2
-* [Org chart](https://drive.google.com/file/d/1uEWFXkXnKA46m0h4lGr7I1y-r1yaZ_M2/view?usp=sharing)
-* [Role document](https://docs.google.com/document/d/1TnlW8vMUUF-nMuqpYybikkYnjcAS45CZKeTXcc9MXZM/edit?usp=sharing)
-* [Status report #1](https://docs.google.com/spreadsheets/d/1EPXCTdSEqn-IA0R-stK7KKpxQF3WuxOw9ZoapIVK77E/edit?usp=sharing)
-
-# Deliverables - Feb 9
-* [Requirement Document](https://docs.google.com/document/d/1okULBBRJ5szcjJmrTYgt6ZHTqgIIX_A-j4ppSHt10A4/edit?usp=sharing)
-* [Status report #2](https://docs.google.com/spreadsheets/d/1otPCLyoPJSityKdo5oAumkpRDC-3kKqQhHQl1cwV9GY/edit?usp=sharing)
-
 # Deliverables - Feb 16
 * [PERT Chart](https://drive.google.com/file/d/1natr818gwQvyyrku-OIxDj-H38xTT_7X/view?usp=sharing)
 * [Gantt Chart*](https://drive.google.com/file/d/1Oq0wC3KQsNj-MbDXclps01aap0nstE15/view?usp=sharing)
 * [Status report #3](https://docs.google.com/spreadsheets/d/1i8lt1hGhlXjxzn58LaCM6xM4ar9bGwgO4SCdLwCdSgs/edit?usp=sharing)
 
 *Demo #2's block isn't visible unless you open the [file in Excel](https://drive.google.com/file/d/1IDiV0EBs_dvBApuzl6ZuRX0JE-_MO-cV/view?usp=sharing)
+
+# Deliverables - Feb 9
+* [Requirement Document](https://docs.google.com/document/d/1okULBBRJ5szcjJmrTYgt6ZHTqgIIX_A-j4ppSHt10A4/edit?usp=sharing)
+* [Status report #2](https://docs.google.com/spreadsheets/d/1otPCLyoPJSityKdo5oAumkpRDC-3kKqQhHQl1cwV9GY/edit?usp=sharing)
+
+# Deliverables - Feb 2
+* [Org chart](https://drive.google.com/file/d/1uEWFXkXnKA46m0h4lGr7I1y-r1yaZ_M2/view?usp=sharing)
+* [Role document](https://docs.google.com/document/d/1TnlW8vMUUF-nMuqpYybikkYnjcAS45CZKeTXcc9MXZM/edit?usp=sharing)
+* [Status report #1](https://docs.google.com/spreadsheets/d/1EPXCTdSEqn-IA0R-stK7KKpxQF3WuxOw9ZoapIVK77E/edit?usp=sharing)
 
 # Concept
 Early Bird will be a 3D platformer where you play as a young robin, just learning how to fly. The level(s) will be Mario 64/Mario Odyssey style, where there are large worlds to explore. In exploring you search for and collect worms. You will be able to double jump/flap once while in the air, as well as glide. The camera will be 3rd person fixed behind the bird. 
