@@ -16,6 +16,8 @@ The most involved portion of this project will be writing the algorithms that wi
 
 # [Gantt and PERT Charts](https://drive.google.com/drive/folders/1DQOD9dGVe0PTZX9qMFZnrphtt2-RqBP0?usp=sharing)
 
+# [Architecture & Design Doc](https://www.lucidchart.com/publicSegments/view/94ccf805-4897-4c71-9150-305fc35e4d88)
+
 # Roles
 - **Project Manager - Madeline Brown**
   * Plan and define project goals and activity sequence
