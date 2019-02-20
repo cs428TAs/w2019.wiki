@@ -74,4 +74,9 @@ Requirements doc: https://docs.google.com/document/d/10lXc-ILluxjbwXrrw_x17PAYrR
 PERT: https://drive.google.com/file/d/1UiXYNQUg-aWS8f9-eGTsi8LOXYv9D1ra/view?usp=sharing
 GANTT: https://docs.google.com/spreadsheets/d/1KQanaTWl3m5jaD5PuUcwz2ENEZaG0PbqcTw_lGBuFkE/edit?usp=sharing
 
+### Deliverable 4
+***
+
+Architecture and design docs: https://drive.google.com/file/d/1l9OgF02xqS2FaI9Ar2WM4TNokxoMPLca/view?usp=sharing
+
 
