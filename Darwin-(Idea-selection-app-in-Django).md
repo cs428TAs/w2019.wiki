@@ -33,6 +33,8 @@ Our app will solve these problems by:
 
 [Gantt Chart](https://docs.google.com/spreadsheets/d/1FGepf3I2NBhT-AtdUM6Ip23Fe4fBzKX6UD8SaUC7ol0/edit?usp=sharing)
 
+[Status Report 4](https://docs.google.com/spreadsheets/d/17enqwPr6v2xeGFwau5G_MtaK4q0HvP9NUtBAWmWys3s/edit?usp=sharing)
+
 Chief Architect/Django Specialist (Tyler Stephens)
 - Final decision on feature inclusion
 - Designing harmony between UI and backend functionality
