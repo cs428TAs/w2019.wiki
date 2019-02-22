@@ -30,7 +30,7 @@ The following may be added, depending on the completion of Key Features:
 * Platform fighting mode
 
 ## Design and Architecture Document
-Click [here](https://docs.google.com/document/d/1bZC6-2hWDKbk1VEL8PkCKB5HMr5NLBcJomO78fVIQm8) to access the document
+Click [here](https://docs.google.com/document/d/1bZC6-2hWDKbk1VEL8PkCKB5HMr5NLBcJomO78fVIQm8/edit?usp=sharing) to access the document
 
 ## Deliverables
 Organization Chart 
