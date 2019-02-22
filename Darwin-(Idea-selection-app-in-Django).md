@@ -33,6 +33,8 @@ Our app will solve these problems by:
 
 [Status Report 4](https://docs.google.com/spreadsheets/d/17enqwPr6v2xeGFwau5G_MtaK4q0HvP9NUtBAWmWys3s/edit?usp=sharing)
 
+[Architecture And Design Document](https://docs.google.com/document/d/1AzZ8LCW1zPsi08AZikjgnY3tb78CPifNXSfpzV3YJHs/edit?usp=sharing)
+
 ## Team Organization
 
 Chief Architect/Django Specialist (Tyler Stephens)
