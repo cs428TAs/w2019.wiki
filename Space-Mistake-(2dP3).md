@@ -1,7 +1,7 @@
 # Our Epic Idea
 
 ## Description
-We are creating a 2D platformer for the ages. One of (somewhat) epic proportions. Here's the gist: there's a guy. He moves in a 2D, side-on view (like Mario) that can shoot things. Story line? It will be found along the way. We will focus on getting a simple, single player game with gravity, basic controls, and ai enemies, etc. There could be several levels or one continuous scrolling level. TBD by the expert team behind the project (...us).
+We are creating Space Mistake, 2D platformer for the ages. One of (somewhat) epic proportions. Here's the gist: there's a guy. He moves in a 2D, side-on view (like Mario) that can shoot things. Story line? It will be found along the way. We will focus on getting a simple, single player game with gravity, basic controls, and ai enemies, etc. There could be several levels or one continuous scrolling level. TBD by the expert team behind the project (...us).
 
 ## Technologies
 * JavaScript
