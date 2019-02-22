@@ -1,12 +1,16 @@
 # Project Specifications
 **March:**
+
+Completed:
 * Player can move left and right
-* The view port scrolls to reveal more of the level if the player is at the edge of the view port
 * Player can jump and fall, experiencing gravity
-* Projectiles can be fired by player or AI.
 * Player has infinite projectiles to fire, which may have limitations (reload time, etc.)
-* Collisions are detected between projectiles, player, and AI, causing damage
 * Game has at least 1 level
+
+To Do:
+* The view port scrolls to reveal more of the level if the player is at the edge of the view port
+* Projectiles can be fired by player or AI.
+* Collisions are detected between projectiles, player, and AI, causing damage
 * At least 3 types of AI enemies (ideas: shooter, rusher/melee, invisibility/teleporter)
 * Player, AI enemies, Objects and Objectives are made of blocks
 * Player has more than 1 hit point (hits usually don't mean instant death)
