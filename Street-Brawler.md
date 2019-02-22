@@ -29,6 +29,7 @@ The following may be added, depending on the completion of Key Features:
 * Unlockable Characters
 * Platform fighting mode
 
+Design and Architecture Document
 
 ## Deliverables
 Organization Chart 
