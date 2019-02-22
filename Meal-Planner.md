@@ -25,6 +25,7 @@ Technologies:
 ## Deliverables
 3. [Requirements Document](https://docs.google.com/document/d/19OHLxPy_A3QPsLKIe-EonFdUMOFBS2Ifce_7TVcnPVU/edit?usp=sharing)
 4. [PERT Chart](https://drive.google.com/file/d/1td6gNrv1uK55pESa9rB1y6aIgCFjbwsn/view?usp=sharing) & [Gantt Chart](https://docs.google.com/spreadsheets/d/1M-ToZceaM4qgrvNxyk8lKcxCzudKYHa101lDhdf1od8/edit?usp=sharing)
+5. [Architecture and Design Document](https://docs.google.com/document/d/1kvfkQXI7XIROA4ZIsj4fYxGIynQw8deWLo3swEA3JKI/edit?usp=sharing)
 
 ## Team Members
 1. Gaven Finch
