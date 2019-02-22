@@ -30,7 +30,7 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 [Status Report 4](https://docs.google.com/spreadsheets/d/1B8b0475i6bKr-fSyxM1Vj40FJLx53TUbQqQ4b3rltyw/edit?usp=sharing)
 
 ## Specifications
-[Project Specifications](https://github.com/cs428TAs/w2019/wiki/2-d-Platformer-3-Specifications)
+[Project Specifications](https://github.com/cs428TAs/w2019/wiki/Space-Mistake-(2dP3)-Specifications)
 
 ## PERT and Gantt Charts
 [Gantt Chart](https://github.com/jeffting/js-platformer/blob/master/CS%20428%20Gantt%20Chart.pdf)
