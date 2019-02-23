@@ -35,6 +35,8 @@ Our app will solve these problems by:
 
 [Architecture And Design Document](https://docs.google.com/document/d/1AzZ8LCW1zPsi08AZikjgnY3tb78CPifNXSfpzV3YJHs/edit?usp=sharing)
 
+[UI/UX Design, part of Architecture Document](https://drive.google.com/file/d/1Pi1PVxig3vuEekgxr-12L2DOvrWQ4VtQ/view?usp=sharing)
+
 ## Team Organization
 
 Chief Architect/Django Specialist (Tyler Stephens)
