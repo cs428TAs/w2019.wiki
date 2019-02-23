@@ -17,7 +17,7 @@ We will be making the game in Python using Pygame.
 - [Project Requirements](https://docs.google.com/document/d/1QHDGAvOFyCraud7YbBev8c1yE0XemHPsg5B4Jt_vhuU/edit?usp=sharing)
 
 ### Architecture
-[Link](https://students.cs.byu.edu/~tcnied/ClassDiagram.svg)
+[Link to Architecture/Design](https://students.cs.byu.edu/~tcnied/ClassDiagram.svg)
 ![UML](https://students.cs.byu.edu/~tcnied/ClassDiagram.svg)
 
 # Charts
