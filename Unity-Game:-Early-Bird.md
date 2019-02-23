@@ -1,7 +1,6 @@
-# Deliverables - Feb 9
-* [Architecture Diagram]()
-* [Design Document]()
-* [Status report #4]()
+# Deliverables - Feb 23
+* [Architecture and Design Document](https://docs.google.com/document/d/1joSGkB2EGytlu693tYFMJPVbXGS3SaYFZzIlloFsN8w/edit?usp=sharing)
+* [Status report #4](https://docs.google.com/spreadsheets/d/1O4quWo-DfhtKzbnuipnf9VOqZ7mY5IuAeob7K3LzbKc/edit?usp=sharing)
 
 # Deliverables - Feb 16
 * [PERT Chart](https://drive.google.com/file/d/1natr818gwQvyyrku-OIxDj-H38xTT_7X/view?usp=sharing)
