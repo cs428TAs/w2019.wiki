@@ -43,3 +43,7 @@ https://docs.google.com/spreadsheets/d/1Fi8G2gUxGGyJnV2qHXDTeyEmn0Z2R4sNj7L4FDhf
 Deliverable: https://drive.google.com/open?id=1ydnT2AmeOVG3eLbzgMYRQppsjCKub6Tf
 
 UML: https://drive.google.com/open?id=1v4rPK5LpVgKLxeMTFG_Y8jKL67HBLtry
+
+Initial Database Structure: https://drive.google.com/open?id=1Dug20zhy0bqj1RjktO4AJgeKzR0BiJX6
+
+Basic App Diagram: https://drive.google.com/open?id=1zAYqVzFNas8l6Mx6NU9G6fTYDIJvEbkY
