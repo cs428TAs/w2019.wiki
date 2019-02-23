@@ -1,3 +1,5 @@
+- [[storygen-syntax-definitions][Syntax Definitions]]
+
 * Syntax Definitions
   - ~;~ :: Denotes a comment, it will ignore the rest of the line
            after the '~;~'
@@ -6,7 +8,7 @@
                 define its possible phrases. Every time the definition
                 is polled, it will return a different random result.
 
-  - ~![text]~ :: A static token definition. Every occurrance of this
+  - ~![text]~ :: A static token definition. Every occurrence of this
                  token will contain the same phrase and the same
                  expansion of that phrase, as opposed to a random one
                  each time. Keep in mind that due to the nature of
