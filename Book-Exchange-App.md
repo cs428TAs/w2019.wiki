@@ -33,3 +33,13 @@ https://docs.google.com/spreadsheets/d/1KviJwS6cyvnOb3J_mp9E8QEzpEVVaC3B_-axtFB7
 [PERT Chart](https://drive.google.com/open?id=1mhk5VnA0WpcPcFJBJhl35VxAQTYSHZAZ)
 
 [Gantt Chart](https://drive.google.com/open?id=11tBENZYXWivqk62B0JNF89vrk37wCff9)
+
+# Week 4 (Feb 23)
+
+### Weekly Report
+https://docs.google.com/spreadsheets/d/1Fi8G2gUxGGyJnV2qHXDTeyEmn0Z2R4sNj7L4FDhfDR0/edit?usp=sharing
+
+### Architecture and Design Document
+Deliverable: https://drive.google.com/open?id=1ydnT2AmeOVG3eLbzgMYRQppsjCKub6Tf
+
+UML: https://drive.google.com/open?id=1v4rPK5LpVgKLxeMTFG_Y8jKL67HBLtry
