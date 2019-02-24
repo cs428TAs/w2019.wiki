@@ -51,6 +51,9 @@ PERT: https://imgur.com/a/Yoz58MP
 
 GANTT: https://docs.google.com/spreadsheets/d/1rAaaF0Yi7i11L6wCqA5OFGab7C7y1QIyTUFBpCYA5J0/edit#gid=0
 
+## 2/23 Deliverable: Architecture
+https://docs.google.com/document/d/1XKiVP5NWlneI5wkW4VuB5PwFxfsB5yMirolp2ghawy4/edit?usp=sharing
+
 ## Latest Status Report
 Please go to the appropriate sheet tab for the week.
 [Status Reports](https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428)
