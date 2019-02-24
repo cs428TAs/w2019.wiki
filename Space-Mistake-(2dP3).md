@@ -39,4 +39,4 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 
 ## Architecture/Design Document
 
-[Design doc] ()
+[Design doc] (https://docs.google.com/document/d/1Wg3TLuEaj6n8sJbdoDNA7tZ9ceUzqwAeFal0EKlq7-4/edit?usp=sharing)
