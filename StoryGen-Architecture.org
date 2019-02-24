@@ -1,1 +1,2 @@
 - [[storygen-syntax-definitions][Syntax Definitions]]
+- [[https://docs.google.com/drawings/d/10UxnJYwr3XdCPus72oHo3hVAew8-suDtg-HymUUtXI4/edit?usp=sharing][Architecture]]
