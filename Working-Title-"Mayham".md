@@ -18,6 +18,7 @@ For a theme, we are developing the idea of "sci-fi barn animals". The apocalypse
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1zhH7dZ6dsEjFsvRaDC5hgI8T70WvowazHHEkR7d_hc4/edit?usp=sharing)
 - [Architecture & State Diagram](https://www.lucidchart.com/invitations/accept/2b83cc27-bc5b-492e-a70f-f6fa68bf25a8)
 - [Design Document](https://docs.google.com/document/d/1yKIrIUtj74oQxA60cxWni-p3mXMZYlWMQo8WIz7kves/edit?usp=sharing)
+- [Test Plan](https://docs.google.com/document/d/1PM2mIDSz82987GSlzH4vjWLHaVLU-Hsg2WuV7uUy1j0/edit?usp=sharing)
 
 # Team Members
 
