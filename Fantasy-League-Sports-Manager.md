@@ -18,7 +18,7 @@ The most involved portion of this project will be writing the algorithms that wi
 
 # [Architecture & Design Doc](https://www.lucidchart.com/publicSegments/view/94ccf805-4897-4c71-9150-305fc35e4d88)
 
-# [Test Plan](https://docs.google.com/document/d/1JNOMFkNY8TntGXXKOFSEl5BM6T7MMAI48Wo8LfCXMxM/edit?usp=sharing)
+# [Test Plan](https://github.com/cs428TAs/w2019/wiki/Fantasy-League-Test-Plan)
 
 # Roles
 - **Project Manager - Madeline Brown**
