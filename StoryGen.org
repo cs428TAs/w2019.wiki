@@ -12,6 +12,7 @@ meta-programming.
 
 * Wiki
 
+  - [[https://docs.google.com/document/d/182dWtCS9v2jMM8PvPK29hJ38GQAqDg8vMGQ-pJgSjnU/edit?usp=sharing][Test Plan]]
   - [[https:StoryGen-Organization-Chart-and-Role-Requirements][Org
     Chart and Role Requirements]]
   - [[https:StoryGen-Pert-Charts][Pert Charts]]
