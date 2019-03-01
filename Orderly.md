@@ -54,6 +54,9 @@ GANTT: https://docs.google.com/spreadsheets/d/1rAaaF0Yi7i11L6wCqA5OFGab7C7y1QIyT
 ## 2/23 Deliverable: Architecture
 https://docs.google.com/document/d/1XKiVP5NWlneI5wkW4VuB5PwFxfsB5yMirolp2ghawy4/edit?usp=sharing
 
+## 3/2 Deliverable: Test Plan
+[Test Plan](https://docs.google.com/document/d/1RercM8XpO7q7Fb77jV_2fAm-hC6MiE9JkyhBdujt1KE/edit?usp=sharing)
+
 ## Latest Status Report
 Please go to the appropriate sheet tab for the week.
 [Status Reports](https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428)
