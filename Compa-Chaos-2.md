@@ -10,6 +10,8 @@ Of course, we'd want to restart from scratch, since the original code is very me
 ![](https://cdn.discordapp.com/attachments/216004380703457281/546154660608606219/unknown.png)
 [Gant Chart](https://docs.google.com/spreadsheets/d/1sgq5YMfoJvNbs9T2UFEdfGZp3MMfvKb9m6nWk05ampM/edit#gid=0)
 
+## [Test Plan](https://docs.google.com/document/d/1s7Q-UO_bzQ_n7T6P7SkYVCi-4vYv3rgJeGh5xMOCvbU/edit?usp=sharing)
+
 ## Weekly Reports
  - [2/23/19](https://drive.google.com/file/d/1FCd0bHzY-E_05lA3O6Ily_7BjGucv3zm/view?usp=sharing)
  - [2/16/19](https://drive.google.com/file/d/1l1BA9o7JguphifFcOUV2vg4FUiAyjDK2/view?usp=sharing)
