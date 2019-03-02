@@ -1,4 +1,4 @@
-[HOME](https://github.com/cs428TAs/w2019/wiki/Survival-of-the-Fittest)
+[<-- HOME](https://github.com/cs428TAs/w2019/wiki/Survival-of-the-Fittest)
 
 # Docs & Charts
 
