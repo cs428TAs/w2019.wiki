@@ -1,1 +1,5 @@
-# Status Reports
+# Weekly Status Reports
+- [Status Report #1: Feb 2, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb2.xlsx)
+- [Status Report #2: Feb 9, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb9.xlsx)
+- [Status Report #3: Feb 16, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb16.xlsx)
+- [Status Report #4: Feb 23, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb23.xlsx)
