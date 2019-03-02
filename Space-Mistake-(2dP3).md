@@ -40,3 +40,6 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 ## Architecture/Design Document
 
 [Design doc](https://docs.google.com/document/d/1Wg3TLuEaj6n8sJbdoDNA7tZ9ceUzqwAeFal0EKlq7-4/edit?usp=sharing)
+
+## Test Plan
+[Test Plan](https://github.com/cs428TAs/w2019/wiki/Space-Mistake-Test-Plan)
