@@ -3,6 +3,7 @@
 # Docs & Charts
 
 - [Project Requirements](https://docs.google.com/document/d/1QHDGAvOFyCraud7YbBev8c1yE0XemHPsg5B4Jt_vhuU/edit?usp=sharing)
+- [Test & SQA Doc](https://docs.google.com/document/d/1LRZt5oMC9NZkZ5bBPHyJrom-Rqi7rwsZq30Zjsv2pM0/edit?usp=sharing)
 
 ### Architecture
 [Link to Architecture/Design](https://students.cs.byu.edu/~tcnied/ClassDiagram.svg)
