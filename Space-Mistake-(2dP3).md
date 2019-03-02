@@ -29,6 +29,8 @@ This will be hosted online and accessed through a web browser like Chrome. Use c
 
 [Status Report 4](https://docs.google.com/spreadsheets/d/1B8b0475i6bKr-fSyxM1Vj40FJLx53TUbQqQ4b3rltyw/edit?usp=sharing)
 
+[Status Report 5](https://docs.google.com/spreadsheets/d/12M98yhs5PslVxWEYy2DuG-Vxt6glqyqYHd2iOWpP_80/edit?usp=sharing)
+
 ## Specifications
 [Project Specifications](https://github.com/cs428TAs/w2019/wiki/Space-Mistake-(2dP3)-Specifications)
 
