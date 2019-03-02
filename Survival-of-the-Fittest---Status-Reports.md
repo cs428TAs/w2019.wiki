@@ -1,4 +1,4 @@
-[<-- HOME](https://github.com/cs428TAs/w2019/wiki/Survival-of-the-Fittest)
+[< HOME](https://github.com/cs428TAs/w2019/wiki/Survival-of-the-Fittest)
 
 # Weekly Status Reports
 - [Status Report #1: Feb 02, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb02.xlsx)
