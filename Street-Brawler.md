@@ -29,8 +29,6 @@ The following may be added, depending on the completion of Key Features:
 * Unlockable Characters
 * Platform fighting mode
 
-## Design and Architecture Document
-Click [here](https://docs.google.com/document/d/1bZC6-2hWDKbk1VEL8PkCKB5HMr5NLBcJomO78fVIQm8/edit?usp=sharing) to access the document
 
 ## Deliverables
 Organization Chart 
@@ -48,6 +46,11 @@ https://docs.google.com/drawings/d/1xYYVvaQC1J4-kD6Q4ceowxIRev0vB6s0E1GE3x0jJmM/
 Gantt Chart
 https://docs.google.com/spreadsheets/d/1H1x9BRjU1PyrPF4nUz-mHVvI8NDaRLKWVrFFJb7p_gI/edit?usp=sharing
 
+Design and Architecture Doc
+Click [here](https://docs.google.com/document/d/1bZC6-2hWDKbk1VEL8PkCKB5HMr5NLBcJomO78fVIQm8/edit?usp=sharing) to access the document
+
+Testing Document
+https://docs.google.com/document/d/1gL43NKjKxOcnC_CgkNBRiAkVVI5JJYOspfBm82jceo4/edit?usp=sharing
 
 
 ## Status Reports
@@ -62,3 +65,6 @@ https://docs.google.com/spreadsheets/d/1QXGqHXg4AST2acqARvrDZCWtBvSKvIDw-YmmcyGJ
 
 SR4
 https://docs.google.com/spreadsheets/d/1DLK_oXFprt0GbCi-Y5Ljhgjvx1YTDveQ94Ftdsihbjs/edit?usp=sharing
+
+SR5
+https://docs.google.com/spreadsheets/d/1veSRS-Iv39ozIj91LgCqS4FJDCdrkRd1b0NY9cBFFDM/edit?usp=sharing
