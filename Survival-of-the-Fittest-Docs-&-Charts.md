@@ -6,7 +6,8 @@
 - [Test & SQA Doc](https://docs.google.com/document/d/1LRZt5oMC9NZkZ5bBPHyJrom-Rqi7rwsZq30Zjsv2pM0/edit?usp=sharing)
 
 ### Gantt Chart
-![Gantt Chart](https://docs.google.com/spreadsheets/d/1YB2oxoQY6KG8xSTViU9weslfBmaIhMKQ25t0Kwpvops/edit?usp=sharing)
+- [Gantt Chart](https://docs.google.com/spreadsheets/d/1YB2oxoQY6KG8xSTViU9weslfBmaIhMKQ25t0Kwpvops/edit?usp=sharing)
+![Gantt Chart](https://students.cs.byu.edu/~tcnied/GanttChart.png)
 
 ### Architecture
 [Link to Architecture/Design](https://students.cs.byu.edu/~tcnied/ClassDiagram.svg)
