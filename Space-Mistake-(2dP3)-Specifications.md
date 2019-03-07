@@ -6,16 +6,18 @@ Completed:
 * Player can jump and fall, experiencing gravity
 * Player has infinite projectiles to fire, which may have limitations (reload time, etc.)
 * Game has at least 1 level
+* The view port scrolls to reveal more of the level if the player is at the edge of the view port
+* Player, AI enemies, Objects and Objectives are visible (changed from "are made of blocks")
+
+Mostly completed(some bugs):
+* Stationary background and platforms to jump onto
+* Projectiles can be fired by player or AI.
 
 To Do:
-* The view port scrolls to reveal more of the level if the player is at the edge of the view port
-* Projectiles can be fired by player or AI.
 * Collisions are detected between projectiles, player, and AI, causing damage
 * At least 3 types of AI enemies (ideas: shooter, rusher/melee, invisibility/teleporter)
-* Player, AI enemies, Objects and Objectives are made of blocks
 * Player has more than 1 hit point (hits usually don't mean instant death)
 * Enemies have hit points, which may vary
-* Stationary background and platforms to jump onto
 * Basic sounds for projectiles and collisions
 * Game's basic objective is to get an object and bring it to the end of the level (ex: key opens door)
 
