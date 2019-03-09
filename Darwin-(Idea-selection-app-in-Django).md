@@ -41,6 +41,8 @@ Our app will solve these problems by:
 
 [Testing Document](https://docs.google.com/document/d/1S_Mqz1DUijLIPNuZZrcK8Pm3Oy5V3-LdMfcuMM8e1QA/edit?usp=sharing)
 
+[Status Report 6](https://docs.google.com/spreadsheets/d/1f_bvLjZDuzHC_GnAHEoJSXa39BNBWVmPdSMfR3K_GgE/edit?usp=sharing)
+
 ## Team Organization
 
 Chief Architect/Django Specialist (Tyler Stephens)
