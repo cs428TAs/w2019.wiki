@@ -11,7 +11,7 @@ Completed:
 * Projectiles can be fired by player or AI.
 
 Mostly completed(some bugs):
-* Stationary background and platforms to jump onto (Spider-man bug)
+* Stationary background and platforms to jump onto (edge of platform bug)
 * Basic sounds for projectiles and collisions (limit AI/Bullet collision sound)
 
 To Do:
