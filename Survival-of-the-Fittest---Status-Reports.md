@@ -6,3 +6,4 @@
 - [Status Report #3: Feb 16, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb16.xlsx)
 - [Status Report #4: Feb 23, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Feb23.xlsx)
 - [Status Report #5: Mar 02, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Mar02.xlsx)
+- [Status Report #6: Mar 09, 2019](https://students.cs.byu.edu/~tcnied/CS428WeeklyStatusReport-Mar09.xlsx)
