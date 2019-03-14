@@ -8,23 +8,24 @@ Completed:
 * Game has at least 1 level
 * The view port scrolls to reveal more of the level if the player is at the edge of the view port
 * Player, AI enemies, Objects and Objectives are visible (changed from "are made of blocks")
-* Projectiles can be fired by player or AI.
-
-Mostly completed(some bugs):
-* Stationary background and platforms to jump onto (edge of platform bug)
-* Basic sounds for projectiles and collisions (limit AI/Bullet collision sound)
-
-To Do:
+* Projectiles can be fired by player (AI that can fire postponed to April or beyond)
 * Collisions are detected between projectiles, player, and AI, causing damage
-* At least 3 types of AI enemies (ideas: shooter, rusher/melee, invisibility/teleporter)
+* At least 1 type of AI enemy (reduced from 3)
 * Player has more than 1 hit point (hits usually don't mean instant death)
-* Enemies have hit points, which may vary
+* Enemies have hit points, which may vary (only 1 enemy at this point)
 * Game's basic objective is to get an object and bring it to the end of the level (ex: key opens door)
+* Basic sounds for projectiles and collisions
+* Stationary background and platforms to jump onto 
+
+Bugs:
+* Edge of platform bug
+* Sound echo(limit Player/Gate collision sound)
 
 **Bonus Features (April or Never):**
+* Projectiles can be fired by some AI enemies (depending on AI type)
 * Multiplayer mode - Co-op or competition (1 keyboard)
 * Multiple levels
-* Extra enemy types
+* Extra enemy types (more than one - reduced from 3+; ideas: shooter, rusher/melee, invisibility/teleporter)
 * Varying difficulty levels (Easy, Normal, Hard, etc.)
 * Character animations/sprites (or 7-up)
 * Level ups/power ups/weapon, armor, ability upgrades
