@@ -22,6 +22,12 @@ Bugs:
 * Sound echo(limit Player/Gate collision sound)
 
 **Bonus Features (April or Never):**
+
+Completed:
+* Game music
+* Cutscenes / explanatory text/backstory
+
+To Do:
 * Projectiles can be fired by some AI enemies (depending on AI type)
 * Multiplayer mode - Co-op or competition (1 keyboard)
 * Multiple levels
@@ -31,9 +37,7 @@ Bugs:
 * Level ups/power ups/weapon, armor, ability upgrades
 * Change game speed (Regular, turbo)
 * Background changes to reflect time of day/weather changes
-* Game music
 * Players can create custom levels using a level editor, then play the level
 * Funky features (ex: everything stops when player is not moving, floor changes color when player steps over it, etc.)
-* Cutscenes / explanatory text/backstory
 * Customizable theme of game (ex: forest, space, etc.)
 * Game menu/loop and allow restart
