@@ -7,7 +7,7 @@
 
 ### Gantt Chart
 - [Gantt Chart](https://docs.google.com/spreadsheets/d/1YB2oxoQY6KG8xSTViU9weslfBmaIhMKQ25t0Kwpvops/edit?usp=sharing)
-![Gantt Chart](https://students.cs.byu.edu/~tcnied/GanttChart.png)
+![Gantt Chart](https://students.cs.byu.edu/~tcnied/GanttChartMar16.png)
 
 ### Architecture
 [Link to Architecture/Design](https://students.cs.byu.edu/~tcnied/ClassDiagram.svg)
