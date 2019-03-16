@@ -20,6 +20,7 @@ Completed:
 Bugs:
 * Edge of platform bug
 * Sound echo(limit Player/Gate collision sound)
+* Flyer AI embeds itself in the right wall
 
 **Bonus Features (April or Never):**
 
