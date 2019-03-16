@@ -14,5 +14,9 @@
 ![UML](https://students.cs.byu.edu/~tcnied/ClassDiagram.svg)
 
 ### PERT Charts
+
+*  PHASE I
 ![PERT Chart - Phase 1](https://students.cs.byu.edu/~tcnied/PERTChart-Phase1.png)
+
+*  PHASE II
 ![PERT Chart - Phase 2](https://students.cs.byu.edu/~tcnied/PERTChart-Phase2.png)
