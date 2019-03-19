@@ -2,16 +2,20 @@
 ** backend
    - syntax expansion
    - 1 template token expansion tree
-   - command line in out
 
 * Final Demo
 ** backend
    - http and/or tcp API
+*** syntax
+    - links
 ** frontend
-   - website
-*** user interface
-    - what do you want to generate buttons
-    - display the results in a readable format
+*** style
+    - show the link information that got you there
+    - partchment background
+    - ye old english stlye font
+*** capabilities
+** content
+   - token definitions
 * maybe
   - customized Markov chains
   - custom lists to expand from
@@ -25,4 +29,4 @@
    - drop down token selection
      Ability to choose the starting expansion token, e.g. event, story
 * do not do
-  nothing for now
+   - command line in out
