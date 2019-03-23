@@ -59,4 +59,4 @@ https://docs.google.com/document/d/1XKiVP5NWlneI5wkW4VuB5PwFxfsB5yMirolp2ghawy4/
 
 ## Latest Status Report
 Please go to the appropriate sheet tab for the week.
-[Status Reports](https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=239322428)
+[Status Reports](https://docs.google.com/spreadsheets/d/17KQhyDQ8tirk_xx8oaqJA0mzIf8lSn-6PCKgxbHqMS8/edit#gid=1589734654)
