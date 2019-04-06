@@ -22,23 +22,25 @@ Bugs:
 * Sound echo(limit Player/Gate collision sound)
 * Flyer AI embeds itself in the right wall
 
-**Bonus Features (April or Never):**
+**Bonus Features (April or Beyond):**
 
 Completed:
 * Game music
-* Cutscenes / explanatory text/backstory
-
-To Do:
-* Projectiles can be fired by some AI enemies (depending on AI type)
-* Multiplayer mode - Co-op or competition (1 keyboard)
+* Cutscene or explanatory text/backstory
 * Multiple levels
 * Extra enemy types (more than one - reduced from 3+; ideas: shooter, rusher/melee, invisibility/teleporter)
-* Varying difficulty levels (Easy, Normal, Hard, etc.)
-* Character animations/sprites (or 7-up)
+* Game menu/loop and allow restart
+
+To Do:
 * Level ups/power ups/weapon, armor, ability upgrades
+* Character animations/sprites (or 7-up)
+* Varying difficulty levels (Easy, Normal, Hard, etc.)
+
+Optional:
+* Projectiles can be fired by some AI enemies (depending on AI type)
+* Multiplayer mode - Co-op or competition (1 keyboard)
 * Change game speed (Regular, turbo)
 * Background changes to reflect time of day/weather changes
 * Players can create custom levels using a level editor, then play the level
 * Funky features (ex: everything stops when player is not moving, floor changes color when player steps over it, etc.)
 * Customizable theme of game (ex: forest, space, etc.)
-* Game menu/loop and allow restart
