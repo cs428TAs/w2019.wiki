@@ -25,7 +25,7 @@ Technologies:
 6. [Mar 9](https://docs.google.com/spreadsheets/d/1G6yT1xFUpsJg3xSn3NYNsAbrCYOAnMbHqipI8AKD-Hw/edit?usp=sharing)
 7. [Mar 16](https://docs.google.com/spreadsheets/d/1FrxqgV2B3ulPOUYNbZ3pFEovEb2-uNg27yF4MwBI1_4/edit?usp=sharing)
 8. [Mar 23](https://docs.google.com/spreadsheets/d/1TmrH1Tp8m4jzTVxypfjvFUxqFqd5K6AnyDKH5RE0OkI/edit?usp=sharing)
-9. [Apr 6] (https://docs.google.com/spreadsheets/d/1soUnvqmGZLiIT-BMw9eGUCEdRPGWI_vhQlAHW6UXlng/edit?usp=sharing)
+9. [Apr 6](https://docs.google.com/spreadsheets/d/1soUnvqmGZLiIT-BMw9eGUCEdRPGWI_vhQlAHW6UXlng/edit?usp=sharing)
 
 ## Deliverables
 3. [Requirements Document](https://docs.google.com/document/d/19OHLxPy_A3QPsLKIe-EonFdUMOFBS2Ifce_7TVcnPVU/edit?usp=sharing)
