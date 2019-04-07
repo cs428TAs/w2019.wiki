@@ -18,7 +18,7 @@ Relative Finder is a website that allows users to see their relationships with f
 
 ### Status Report
 ***
-Current Status Report (Sheet 8): https://docs.google.com/spreadsheets/d/1M8Emz_GjNoZGTMgmlgjypdgG59Bk-JbCn5eW4PioPQA/edit?usp=sharing
+Current Status Report (Sheet 9): https://docs.google.com/spreadsheets/d/1M8Emz_GjNoZGTMgmlgjypdgG59Bk-JbCn5eW4PioPQA/edit?usp=sharing
 
 ### Deliverable 2
 ***
