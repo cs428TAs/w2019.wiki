@@ -69,3 +69,7 @@ https://docs.google.com/spreadsheets/d/1aLv4KC0wX4wfni2PKSIwiHdGitEpK9xrcQEQ5F6e
 # Week 8 (Mar 23)
 ### Weekly Report
 https://docs.google.com/spreadsheets/d/1o4LNgdFfAPbF9j_CvPzI1NMAObEnawYkrmcGJM9Gz4w/edit?usp=sharing
+
+# Week 9 (Apr 6)
+### Weekly Report
+https://docs.google.com/spreadsheets/d/1nHusETmm7k0-H7254GN2kHQFZUt7cb8N8phj_fhdQBE/edit?usp=sharing
