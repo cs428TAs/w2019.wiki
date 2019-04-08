@@ -1,4 +1,5 @@
 * Status Reports in Reverse Chronological Order
+  - [[http://cs428.broldmen.com/weekly-reports/status-report-2019-04-05.xlsx][2019-04-05]]
   - [[http://cs428.broldmen.com/weekly-reports/status-report-2019-03-29.xlsx][2019-03-29]]
   - [[http://cs428.broldmen.com/weekly-reports/status-report-2019-03-23.xlsx][2019-03-23]]
   - [[http://cs428.broldmen.com/weekly-reports/status-report-2019-03-16.xlsx][2019-03-16]]
