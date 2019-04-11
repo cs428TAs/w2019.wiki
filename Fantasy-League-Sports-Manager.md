@@ -5,6 +5,8 @@ Our application will allow the user to indicate the level of aggressiveness with
 
 The most involved portion of this project will be writing the algorithms that will determine "correct" trade techniques. As such, a large portion of our team will be dedicated towards conceptualizing and implementing those algorithms.
 
+# [Final Demo Video](https://drive.google.com/file/d/1P_YKn9a1iPQCrwYjmsdjUnMMAUgJIHKA/view)
+
 # [Status Reports](https://docs.google.com/spreadsheets/d/1G_-N5x0dHFu2eFPDoAg8Fs-m-tS9T4PK8k9VXMcwyo4/edit?usp=sharing)
 - Each week's report is found in a separate tab on this Google Sheet
 
