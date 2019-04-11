@@ -21,7 +21,7 @@ Bugs:
 * Edge of platform bug
 * Sound echo(limit Player/Gate collision sound)
 * Flyer AI embeds itself in the right wall
-* Some previous map elements may remain on game restart
+* Some previous map elements may remain on game restart (not all previous map blocks are deleted)
 
 **Bonus Features (April or Beyond):**
 
